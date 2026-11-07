@@ -88,7 +88,7 @@ class VieNeuTTSEngine(BaseTTSEngine):
 
     @property
     def name(self) -> str:
-        return "VieNeu-TTS-v4-Locked-Candidate"
+        return "VieNeu-TTS-v5.2-Expressive-Studio"
 
     @property
     def sample_rate(self) -> int:

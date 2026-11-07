@@ -211,11 +211,28 @@ def extract_pitch_and_energy_curves(audio: np.ndarray, sr: int) -> Tuple[List[Li
     else:
         dyn_db = 0.0
 
+    # 3. Tính Pitch Depth (Octaves) & Acoustic Expressiveness Score (AES 0-100)
+    if len(valid_f0) > 10:
+        f0_min = float(np.percentile(valid_f0, 5))
+        f0_max = float(np.percentile(valid_f0, 95))
+        pitch_depth_oct = float(np.log2(max(f0_max, 1.0) / max(f0_min, 1.0)))
+    else:
+        pitch_depth_oct = 0.5
+
+    aes = float(np.clip(
+        pitch_depth_oct * 40.0 +
+        (f0_std / 35.0) * 35.0 +
+        (dyn_db / 20.0) * 25.0,
+        0.0, 100.0
+    ))
+
     stats = {
         "f0_mean": round(f0_mean, 2),
         "f0_std": round(f0_std, 2),
         "f0_range": round(f0_range, 2),
-        "dynamic_range_db": round(dyn_db, 2)
+        "pitch_depth_octaves": round(pitch_depth_oct, 2),
+        "dynamic_range_db": round(dyn_db, 2),
+        "acoustic_expressiveness_score": round(aes, 1)
     }
 
     return f0_points, rms_points, stats
