@@ -1,0 +1,1094 @@
+{
+  "scope": "English train, source-native labels and unclipped audio only; no validation/test fit",
+  "native_labeled_rows": 1999,
+  "three_control_values_for_future_pilot": {
+    "mild": 0.25,
+    "medium": 0.55,
+    "strong": 1.0
+  },
+  "controls_calibrated_by_human": false,
+  "low_median_high_definition": "q10/q50/q90 after 5–95% trimming, descriptive only",
+  "warning": "RMS/duration do not measure perceived emotion. CREMA-D and RAVDESS scales remain separate; no Vietnamese emotion labels are inferred.",
+  "groups": [
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "female",
+      "native_level": "medium",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0253479,
+        "median_q50": 0.0484964,
+        "high_q90": 0.1124196
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 2.035375,
+        "median_q50": 2.302313,
+        "high_q90": 2.635969
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "female",
+      "native_level": "mild",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0224228,
+        "median_q50": 0.0347937,
+        "high_q90": 0.0553949
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.835187,
+        "median_q50": 2.1521255,
+        "high_q90": 2.3190005
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 29,
+        "trimmed_n": 25,
+        "low_q10": 0.1056178,
+        "median_q50": 0.1597056,
+        "high_q90": 0.2283527
+      },
+      "duration_s": {
+        "n": 29,
+        "trimmed_n": 26,
+        "low_q10": 2.1521255,
+        "median_q50": 2.5025,
+        "high_q90": 2.7193755
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "male",
+      "native_level": "medium",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.04562,
+        "median_q50": 0.0753236,
+        "high_q90": 0.149584
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 37,
+        "low_q10": 1.835187,
+        "median_q50": 2.268937,
+        "high_q90": 2.716038
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "male",
+      "native_level": "mild",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0191383,
+        "median_q50": 0.0447227,
+        "high_q90": 0.0842087
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.75175,
+        "median_q50": 2.06875,
+        "high_q90": 2.3856875
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "angry",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 33,
+        "trimmed_n": 29,
+        "low_q10": 0.1049372,
+        "median_q50": 0.2044323,
+        "high_q90": 0.245588
+      },
+      "duration_s": {
+        "n": 33,
+        "trimmed_n": 30,
+        "low_q10": 2.09545,
+        "median_q50": 2.5525625,
+        "high_q90": 3.0463812
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "female",
+      "native_level": "medium",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0106263,
+        "median_q50": 0.0254422,
+        "high_q90": 0.0505591
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.8518435,
+        "median_q50": 2.275562,
+        "high_q90": 2.736063
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "female",
+      "native_level": "mild",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0080495,
+        "median_q50": 0.0105076,
+        "high_q90": 0.0205279
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 2.0186875,
+        "median_q50": 2.2722495,
+        "high_q90": 2.619281
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0103554,
+        "median_q50": 0.0293699,
+        "high_q90": 0.0655922
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 2.0520625,
+        "median_q50": 2.5859375,
+        "high_q90": 3.25325
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "male",
+      "native_level": "medium",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0132328,
+        "median_q50": 0.0326401,
+        "high_q90": 0.0609785
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 2.002,
+        "median_q50": 2.3856875,
+        "high_q90": 2.7694375
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "male",
+      "native_level": "mild",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0083237,
+        "median_q50": 0.0132913,
+        "high_q90": 0.0206002
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.8518435,
+        "median_q50": 2.06875,
+        "high_q90": 2.5692185
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "disgust",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0148354,
+        "median_q50": 0.0356329,
+        "high_q90": 0.1000443
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.93525,
+        "median_q50": 2.535875,
+        "high_q90": 2.902875
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "female",
+      "native_level": "medium",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.008196,
+        "median_q50": 0.0130151,
+        "high_q90": 0.0371761
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 28,
+        "low_q10": 1.8151623,
+        "median_q50": 2.4024065,
+        "high_q90": 2.9128875
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "female",
+      "native_level": "mild",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0074155,
+        "median_q50": 0.0111734,
+        "high_q90": 0.017667
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.8851875,
+        "median_q50": 2.218875,
+        "high_q90": 2.635969
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0467812,
+        "median_q50": 0.0847109,
+        "high_q90": 0.160922
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.8018125,
+        "median_q50": 2.2522495,
+        "high_q90": 2.4524375
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "male",
+      "native_level": "medium",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0089476,
+        "median_q50": 0.0150564,
+        "high_q90": 0.0571206
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 37,
+        "low_q10": 2.002,
+        "median_q50": 2.335688,
+        "high_q90": 2.7560876
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "male",
+      "native_level": "mild",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0085208,
+        "median_q50": 0.0131632,
+        "high_q90": 0.018884
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.735063,
+        "median_q50": 2.06875,
+        "high_q90": 2.4190625
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "fear",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 38,
+        "trimmed_n": 34,
+        "low_q10": 0.033878,
+        "median_q50": 0.0873345,
+        "high_q90": 0.1885646
+      },
+      "duration_s": {
+        "n": 38,
+        "trimmed_n": 35,
+        "low_q10": 1.8952372,
+        "median_q50": 2.202187,
+        "high_q90": 2.522525
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "female",
+      "native_level": "medium",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0137689,
+        "median_q50": 0.0238691,
+        "high_q90": 0.0485441
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 27,
+        "low_q10": 1.741738,
+        "median_q50": 2.002,
+        "high_q90": 2.46245
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "female",
+      "native_level": "mild",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0143719,
+        "median_q50": 0.0207379,
+        "high_q90": 0.0295456
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.651625,
+        "median_q50": 1.835187,
+        "high_q90": 2.202187
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0357206,
+        "median_q50": 0.0645936,
+        "high_q90": 0.1244015
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.7016875,
+        "median_q50": 1.901875,
+        "high_q90": 2.43575
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "male",
+      "native_level": "medium",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0138352,
+        "median_q50": 0.0259235,
+        "high_q90": 0.0509743
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 37,
+        "low_q10": 1.795137,
+        "median_q50": 2.102125,
+        "high_q90": 2.635937
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "male",
+      "native_level": "mild",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0120377,
+        "median_q50": 0.0198337,
+        "high_q90": 0.0304724
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.6850005,
+        "median_q50": 1.9185625,
+        "high_q90": 2.1187815
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "happy",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0335074,
+        "median_q50": 0.0690796,
+        "high_q90": 0.1486514
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.8518435,
+        "median_q50": 2.102125,
+        "high_q90": 2.4524375
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "female",
+      "native_level": "medium",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0065959,
+        "median_q50": 0.0082677,
+        "high_q90": 0.0110503
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 2.2722495,
+        "median_q50": 2.5025,
+        "high_q90": 2.9195625
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "female",
+      "native_level": "mild",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0066495,
+        "median_q50": 0.008461,
+        "high_q90": 0.0105622
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 1.901875,
+        "median_q50": 2.0854375,
+        "high_q90": 2.6192815
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 0.0069972,
+        "median_q50": 0.0091304,
+        "high_q90": 0.0166934
+      },
+      "duration_s": {
+        "n": 30,
+        "trimmed_n": 26,
+        "low_q10": 2.0854065,
+        "median_q50": 2.5191875,
+        "high_q90": 3.303281
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "male",
+      "native_level": "medium",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0072,
+        "median_q50": 0.0096441,
+        "high_q90": 0.0142674
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 2.135438,
+        "median_q50": 2.335688,
+        "high_q90": 2.8194995
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "male",
+      "native_level": "mild",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0067963,
+        "median_q50": 0.0097826,
+        "high_q90": 0.0133807
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 1.8518745,
+        "median_q50": 2.1521255,
+        "high_q90": 2.4858125
+      }
+    },
+    {
+      "source_dataset": "CREMA-D",
+      "emotion": "sad",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 0.0064125,
+        "median_q50": 0.0097506,
+        "high_q90": 0.0259226
+      },
+      "duration_s": {
+        "n": 40,
+        "trimmed_n": 36,
+        "low_q10": 2.1187815,
+        "median_q50": 2.56925,
+        "high_q90": 3.269938
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "angry",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0096039,
+        "median_q50": 0.0141489,
+        "high_q90": 0.0227915
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 3.603604,
+        "median_q50": 3.737062,
+        "high_q90": 4.0340186
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "angry",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0333972,
+        "median_q50": 0.0609391,
+        "high_q90": 0.0952569
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.783783,
+        "median_q50": 4.137458,
+        "high_q90": 4.404417
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "angry",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.008842,
+        "median_q50": 0.0159669,
+        "high_q90": 0.0246668
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 41,
+        "low_q10": 3.370021,
+        "median_q50": 3.603604,
+        "high_q90": 4.004
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "angry",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0525273,
+        "median_q50": 0.0804581,
+        "high_q90": 0.104184
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 3.5268625,
+        "median_q50": 3.803812,
+        "high_q90": 4.337667
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "disgust",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.003407,
+        "median_q50": 0.0073729,
+        "high_q90": 0.0104885
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 34,
+        "low_q10": 3.670333,
+        "median_q50": 3.837167,
+        "high_q90": 4.0940915
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "disgust",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0059836,
+        "median_q50": 0.0125909,
+        "high_q90": 0.023226
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 3.870521,
+        "median_q50": 4.087406,
+        "high_q90": 4.4277606
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "disgust",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0028921,
+        "median_q50": 0.0056474,
+        "high_q90": 0.0105782
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 3.4267585,
+        "median_q50": 3.6369685,
+        "high_q90": 3.9773084
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "disgust",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.005292,
+        "median_q50": 0.012003,
+        "high_q90": 0.0188673
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 39,
+        "low_q10": 3.5235124,
+        "median_q50": 4.037354,
+        "high_q90": 4.4844918
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "fear",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0036788,
+        "median_q50": 0.0124952,
+        "high_q90": 0.0175643
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.370021,
+        "median_q50": 3.57025,
+        "high_q90": 3.9372668
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "fear",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0288045,
+        "median_q50": 0.0452272,
+        "high_q90": 0.0892477
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.5035,
+        "median_q50": 3.670333,
+        "high_q90": 3.9306002
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "fear",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0051597,
+        "median_q50": 0.0075385,
+        "high_q90": 0.0119959
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 39,
+        "low_q10": 3.136479,
+        "median_q50": 3.370042,
+        "high_q90": 3.670333
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "fear",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0192153,
+        "median_q50": 0.031028,
+        "high_q90": 0.050172
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 3.236562,
+        "median_q50": 3.5035,
+        "high_q90": 3.857192
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "happy",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.006142,
+        "median_q50": 0.0085658,
+        "high_q90": 0.0162699
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 3.436771,
+        "median_q50": 3.5035,
+        "high_q90": 3.703688
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "happy",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0189581,
+        "median_q50": 0.0305328,
+        "high_q90": 0.0485735
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.5702332,
+        "median_q50": 3.737083,
+        "high_q90": 3.8972252
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "happy",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 43,
+        "trimmed_n": 37,
+        "low_q10": 0.0045875,
+        "median_q50": 0.0067928,
+        "high_q90": 0.012638
+      },
+      "duration_s": {
+        "n": 43,
+        "trimmed_n": 37,
+        "low_q10": 3.236562,
+        "median_q50": 3.403396,
+        "high_q90": 3.703708
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "happy",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0140988,
+        "median_q50": 0.0244052,
+        "high_q90": 0.0325743
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 3.3933898,
+        "median_q50": 3.7537495,
+        "high_q90": 4.0373603
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "sad",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0017632,
+        "median_q50": 0.0039579,
+        "high_q90": 0.0073378
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.436771,
+        "median_q50": 3.603604,
+        "high_q90": 3.830492
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "sad",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.0049657,
+        "median_q50": 0.0077214,
+        "high_q90": 0.021217
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 33,
+        "low_q10": 3.670333,
+        "median_q50": 3.770437,
+        "high_q90": 4.2042038
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "sad",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0013573,
+        "median_q50": 0.0034598,
+        "high_q90": 0.0068668
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 39,
+        "low_q10": 3.3299962,
+        "median_q50": 3.536875,
+        "high_q90": 3.7303838
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "sad",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0025479,
+        "median_q50": 0.0086732,
+        "high_q90": 0.0159761
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 40,
+        "low_q10": 3.3333295,
+        "median_q50": 3.6870205,
+        "high_q90": 4.1408144
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "surprise",
+      "gender": "female",
+      "native_level": "normal",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.004489,
+        "median_q50": 0.0110844,
+        "high_q90": 0.0165194
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 3.236562,
+        "median_q50": 3.453448,
+        "high_q90": 3.603604
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "surprise",
+      "gender": "female",
+      "native_level": "strong",
+      "rms": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 0.009963,
+        "median_q50": 0.0168955,
+        "high_q90": 0.0343207
+      },
+      "duration_s": {
+        "n": 36,
+        "trimmed_n": 32,
+        "low_q10": 3.4067335,
+        "median_q50": 3.670333,
+        "high_q90": 3.80381
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "surprise",
+      "gender": "male",
+      "native_level": "normal",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0051014,
+        "median_q50": 0.0079124,
+        "high_q90": 0.0175518
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 39,
+        "low_q10": 3.1231164,
+        "median_q50": 3.403396,
+        "high_q90": 3.6369622
+      }
+    },
+    {
+      "source_dataset": "RAVDESS",
+      "emotion": "surprise",
+      "gender": "male",
+      "native_level": "strong",
+      "rms": {
+        "n": 44,
+        "trimmed_n": 38,
+        "low_q10": 0.0084161,
+        "median_q50": 0.0137785,
+        "high_q90": 0.0247135
+      },
+      "duration_s": {
+        "n": 44,
+        "trimmed_n": 39,
+        "low_q10": 3.269938,
+        "median_q50": 3.43675,
+        "high_q90": 3.670333
+      }
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+TP. Hồ Chí Minh, 2026
+
+MỤC LỤC
+MỤC LỤC      	i
+Danh mục các chữ viết tắt	iv
+Danh mục các bảng	v
+Danh mục các hình	vi
+MỞ ĐẦU        	1
+CHƯƠNG 1.	TỔNG QUAN ĐỀ TÀI	3
+1.1.	Tổng quan	3
+1.2.	Lý do chọn đề tài	3
+1.3.	Nghiên cứu liên quan	4
+1.3.1.	Các nghiên cứu quốc tế	4
+1.3.2.	Các nghiên cứu tại Việt Nam	4
+1.3.3.	Ứng dụng trong giáo dục và xuất bản nội dung số	4
+1.4.	Mục tiêu đề tài	5
+1.4.1.	Mục tiêu chung	5
+1.4.2.	Mục tiêu cụ thể	5
+1.5.	Ý nghĩa đề tài	5
+1.5.1.	Ý nghĩa khoa học	5
+1.5.2.	Ý nghĩa thực tiễn	5
+1.6.	Định hướng giải pháp	5
+1.6.1.	Định hướng chung	5
+1.6.2.	Quy trình thực thi dự kiến	6
+1.6.3.	Định hướng đảm bảo phù hợp văn phong và mức độ hiểu	6
+1.6.4.	Công cụ và môi trường phát triển	6
+1.7.	Cấu trúc và tóm tắt nội dung đề tài	6
+CHƯƠNG 2.	CƠ SỞ LÝ THUYẾT	8
+2.1.	Tổng quan về công nghệ chuyển văn bản thành giọng nói	8
+2.2.	Kiến trúc mô hình âm học AR và NAR	9
+2.3.	Tổng hợp tiếng nói có cảm xúc và bài toán chuyển giao biểu cảm	12
+2.4.	Lý thuyết Cổ chai thông tin và cơ chế tách biệt đặc trưng	13
+2.5.	Mô hình CLAP và cơ chế điều khiển giọng nói bằng văn bản	14
+2.6.	Huấn luyện đối kháng trong chuyển văn bản thành giọng nói	15
+2.7.	Tổng hợp tiếng nói tiếng Việt: hiện trạng và thách thức	16
+2.8.	Khoảng trống nghiên cứu và hướng tiếp cận đề xuất	17
+CHƯƠNG 3.	ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU	19
+3.1.	Thiết kế nghiên cứu	19
+3.2.	Thời gian và địa điểm nghiên cứu	20
+3.3.	Đối tượng nghiên cứu	23
+3.4.	Nguồn dữ liệu thu thập	23
+3.5.	Các chỉ số đánh giá	25
+3.6.	Phương pháp và công cụ đo lường, thu thập số liệu	26
+3.6.1.	Nghiên cứu tài liệu và khảo sát	26
+3.6.2.	Phân tích và so sánh	26
+3.6.3.	Phân tích đặc trưng	26
+3.6.4.	Thu thập và phân loại dữ liệu	26
+3.6.5.	Các chỉ số đo lường	27
+3.6.6.	Thiết kế và lập trình	27
+3.7.	Quy trình nghiên cứu	27
+3.8.	Phương pháp phân tích dữ liệu	29
+3.9.	Đạo đức trong nghiên cứu	29
+CHƯƠNG 4.	DỰ KIẾN KẾT QUẢ	30
+4.1.	Dự kiến kết quả Nội dung tương ứng Mục tiêu 1	30
+4.1.1.	Kết quả thu thập bộ dữ liệu và huấn luyện Emotion Adapter	30
+4.1.2.	Các chỉ số đo đạc chất lượng âm thanh sinh ra	30
+4.2.	Dự kiến kết quả Nội dung tương ứng Mục tiêu 2	30
+4.2.1.	Ứng dụng web quản trị kịch bản sách nói	30
+4.2.2.	Các chỉ số đo đạc chất lượng âm thanh sinh ra (MCD, điểm MOS)	30
+4.3.	Dự kiến kết quả Nội dung tương ứng Mục tiêu 3	31
+CHƯƠNG 5.	KẾ HOẠCH THỰC HIỆN	32
+5.1.	Nhân lực thực hiện	32
+5.2.	Phương tiện thực hiện	32
+5.3.	Dự trù kinh phí thực hiện	32
+5.4.	Thời gian biểu các hoạt động	32
+5.5.	Dự trù những khó khăn và cách giải quyết	35
+TÀI LIỆU THAM KHẢO	36
+
+
+Danh mục các chữ viết tắt
+
+Danh mục các bảng
+Bảng 2.1: So sánh các kiến trúc mô hình học sâu hiện đại	11
+Bảng 2.2: Các công trình nghiên cứu liên quan và khoảng trống nghiên cứu	17
+Bảng 3.1: Lộ trình nghiên cứu 6 giai đoạn (13/07/2026 – 25/01/2027)	20
+Bảng 3.2: Thông số kỹ thuật các bộ dữ liệu sử dụng trong nghiên cứu	24
+Bảng 5.1: Lộ trình thực hiện đề tài trong 6 tháng	32
+Bảng 5.2: Dự trù những khó khăn và cách giải quyết	35
+
+Danh mục các hình
+Hình 2.1: Sơ đồ quy trình tổng hợp giọng nói hai giai đoạn	9
+Hình 2.2: So sánh luồng xử lý giữa mô hình AR và NAR	12
+Hình 2.3: Nguyên lý Cổ chai thông tin (Information Bottleneck)	14
+Hình 2.4: Kiến trúc hai nhánh song song của mô hình CLAP	15
+Hình 3.1: Kiến trúc tổng thể hệ thống đề xuất	20
+Hình 3.3: Quy trình nghiên cứu tổng quát	28
+
+
+MỞ ĐẦU
+Trong những năm gần đây, sự phát triển nhanh chóng của nền kinh tế số cùng sự thay đổi sâu sắc trong thói quen tiếp nhận thông tin đã thúc đẩy nhu cầu tiêu thụ nội dung âm thanh số tăng vượt bậc. Tại thị trường Việt Nam, xu hướng chuyển dịch từ đọc sách giấy truyền thống sang nghe sách nói thông qua các nền tảng phân phối như Fonos hay Voiz FM đang diễn ra vô cùng mạnh mẽ. Tuy nhiên, việc sản xuất sách nói chất lượng cao theo phương pháp thủ công truyền thống đang đối mặt với những rào cản rất lớn về chi phí và tài nguyên nhân lực. Quy trình này đòi hỏi phải thuê phòng thu chuyên nghiệp, kỹ thuật viên âm thanh cùng đội ngũ nghệ sĩ lồng tiếng giàu kinh nghiệm. Đối với các tác phẩm truyện dài, tiểu thuyết nhiều nhân vật hoặc tài liệu giáo dục có tính tương tác cao, chi phí sản xuất trở thành gánh nặng tài chính không nhỏ đối với các nhà xuất bản.
+Công nghệ chuyển văn bản thành giọng nói (Text-to-Speech, viết tắt TTS) đã được nghiên cứu và ứng dụng rộng rãi nhằm giải quyết bài toán tối ưu chi phí sản xuất nội dung âm thanh. Tuy nhiên, phần lớn các hệ thống chuyển văn bản thành giọng nói tiếng Việt thương mại hiện nay vẫn chỉ tập trung vào việc đọc tin tức hoặc thông báo dịch vụ với giọng điệu trung tính, thiếu biểu cảm cảm xúc và nhịp điệu tự nhiên. Khi áp dụng các hệ thống này vào sách nói, người nghe nhanh chóng cảm thấy nhàm chán do sự đơn điệu của âm sắc, đồng thời không thể phân biệt được lời thoại giữa các nhân vật khác nhau trong tác phẩm. Nghiên cứu khảo sát của Wang và các cộng sự  tại Google năm 2018 đã chỉ ra rằng, việc trích xuất và điều khiển các đặc trưng phong cách, biểu cảm cảm xúc trong mô hình tổng hợp giọng nói là một trong những thách thức cốt lõi do tính chất phức tạp và thiếu hụt dữ liệu gán nhãn biểu cảm. Bên cạnh đó, đối với các ngôn ngữ có thanh điệu phức tạp như tiếng Việt, việc áp đặt cảm xúc còn dễ gây ra hiện tượng méo tiếng và san phẳng thanh điệu. Mặt khác, các công trình gần đây như CosyVoice của Du và các cộng sự  năm 2024 hay StyleTTS 2 của Li và các cộng sự  năm 2023 đã đạt được chất lượng tiệm cận giọng nói con người, nhưng chưa giải quyết triệt để bài toán rò rỉ âm sắc khi chuyển giao cảm xúc chéo ngôn ngữ và chưa hỗ trợ ngôn ngữ tiếng Việt. Để tái tạo tín hiệu âm thanh chất lượng cao từ phổ Mel, nhiều hệ thống hiện đại sử dụng bộ tạo sóng HiFi-GAN , giúp giảm méo tiếng và tăng tốc độ suy luận so với các phương pháp truyền thống. Tuy nhiên, khi áp dụng vào tiếng Việt, việc kết hợp bộ tạo sóng này với cơ chế điều khiển cảm xúc vẫn còn nhiều hạn chế về tính nhất quán âm sắc và biểu cảm.
+Giả thuyết nghiên cứu của đề tài đặt ra là: bằng việc xây dựng một bộ Emotion Adapter tích hợp cơ chế Cổ chai thông tin (Information Bottleneck) kết hợp huấn luyện đối kháng (Adversarial Training) và mô hình liên kết đa phương tiện CLAP (Contrastive Language-Audio Pretraining), ta có thể trích xuất đặc trưng biểu cảm cảm xúc thuần túy từ tệp âm thanh tham chiếu tiếng Anh, loại bỏ hoàn toàn thông tin âm sắc của người nói mẫu, sau đó truyền tải vào giọng đọc tiếng Việt của mô hình cơ sở VieNeu-TTS nhằm tạo ra giọng đọc tiếng Việt tự nhiên, có biểu cảm sâu và giữ vững tính nhất quán của nhân vật gốc.
+Về mặt định hướng kiến trúc mô hình, đối với các mô hình cơ sở lớn như VieNeu-TTS hay CLAP. Thay vào đó, đề tài tập trung thiết kế và lập trình Module Emotion Adapter đóng vai trò như một thành phần chưng cất và tách đặc trưng cảm xúc (module chưng cất đặc trưng): nén và lọc lấy phần đặc trưng biểu cảm cảm xúc từ không gian biểu diễn CLAP, loại bỏ hoàn toàn âm sắc người nói mẫu tiếng Anh, trước khi truyền tín hiệu điều khiển vào mô hình cơ sở VieNeu-TTS được giữ đóng băng hoàn toàn (mô hình cơ sở đóng băng). Đây là điểm mấu chốt phân biệt hướng tiếp cận của đề tài với bài toán chưng cất tri thức kinh điển.
+Mục tiêu nghiên cứu cụ thể bao gồm:
+Nghiên cứu kiến trúc lai (AR-NAR) kết hợp với mô hình ngôn ngữ lớn (LLM) để xây dựng hệ thống chuyển văn bản thành giọng nói tiếng Việt có cảm xúc, tập trung cải thiện độ tự nhiên và tốc độ sinh âm thanh.
+Thiết kế và xây dựng giải pháp phân tích ngữ cảnh cảm xúc từ văn bản, kết hợp mô hình ngôn ngữ lớn để xác định cảm xúc và điều khiển tham số tổng hợp giọng nói, hỗ trợ thể hiện nhiều cảm xúc khác nhau. 
+Xây dựng và đánh giá ứng dụng hỗ trợ chuyển văn bản thành giọng nói tiếng Việt có cảm xúc phục vụ cho sách nói và các nội dung nghe thực tế (hội thoại, giáo dục).
+
+ TỔNG QUAN ĐỀ TÀI
+Tổng quan
+Lĩnh vực trí tuệ nhân tạo (AI) trong xử lý ngôn ngữ tự nhiên và âm thanh đang trải qua bước chuyển mình mạnh mẽ. Công nghệ chuyển văn bản thành giọng đã chuyển từ các mô hình tham số thống kê truyền thống sang các mô hình học sâu (Deep Learning) tạo sinh (Generative AI) chất lượng cao. Trong bối cảnh xuất bản số và giáo dục điện tử tại Việt Nam, sách nói (Audiobook) đang trở thành một phương thức tiếp cận tri thức phổ biến. Tuy nhiên, việc sản xuất sách nói đòi hỏi sự tham gia của nhiều nghệ sĩ lồng tiếng để thể hiện các sắc thái biểu cảm và phân biệt thoại nhân vật. Sự xuất hiện của hệ thống  chuyển văn bản thành giọng nói có khả năng điều khiển biểu cảm cảm xúc mang lại tiềm năng tự động hóa quy trình sản xuất nội dung âm thanh đa nhân vật với chi phí tối ưu.
+Lý do chọn đề tài
+Mặc dù công nghệ chuyển văn bản thành giọng nói đã đạt được nhiều thành tựu lớn trên thế giới với các mô hình tiên tiến như StyleTTS 2 , CosyVoice , việc áp dụng trực tiếp các công nghệ này vào thị trường Việt Nam gặp phải hai rào cản cốt lõi:
+Thiếu hụt dữ liệu âm thanh cảm xúc tiếng Việt: Các bộ dữ liệu tiếng Việt hiện có (như VieNeu-TTS-140h ) chủ yếu là giọng đọc đọc tin trung tính, không chứa các trường âm cảm xúc đa dạng (vui, buồn, giận dữ, hồi hộp).
+Hiện tượng rò rỉ âm sắc: Khi chuyển giao cảm xúc từ bộ dữ liệu tiếng Anh sang giọng đọc tiếng Việt, mô hình dễ bị lẫn âm sắc của diễn viên nước ngoài, làm mất đi đặc trưng giọng đọc nhân vật tiếng Việt và gây ra hiện tượng san phẳng thanh điệu .
+Thiếu bộ điều khiển đa thuộc tính có cấu trúc: Hầu hết các hệ thống chuyển văn bản thành giọng nói tiếng Việt hiện tại chỉ cho phép chọn một lớp cảm xúc cố định (7 cảm xúc cơ bản), chưa hỗ trợ điều khiển tinh chỉnh cường độ cảm xúc theo mức mạnh/nhẹ, chưa có cơ chế gắn nhãn giới tính người đọc như một trục điều khiển chính thức, và chưa hỗ trợ mô tả phong cách giọng nói bằng ngôn ngữ tự nhiên điều khiển bằng câu mô tả văn bản.
+Xuất phát từ những thách thức trên, đề tài "Xây dựng ứng dụng hỗ trợ chuyển văn bản thành giọng nói tiếng Việt có cảm xúc cho sách nói" được lựa chọn nhằm phát triển mô hình Emotion Adapter tích hợp lý thuyết Cổ chai thông tin kết hợp mạng CLAP , giúp trích xuất cảm xúc thuần túy chéo ngôn ngữ và ứng dụng vào bài toán sản xuất sách nói tự động tại Việt Nam.
+Nghiên cứu liên quan
+Các nghiên cứu quốc tế
+Trên thế giới, bài toán chuyển văn bản thành giọng nói biểu cảm đã chuyển dịch mạnh mẽ từ các mô hình truyền thống như Tacotron 2  và FastSpeech 2  sang các mô hình sinh dựa trên Flow Matching và Diffusion như StyleTTS 2  và CosyVoice . Để điều khiển phong cách giọng nói, mô hình CLAP  đã thiết lập tiêu chuẩn mới trong việc kết nối biểu diễn âm thanh và mô tả văn bản tự nhiên (câu mô tả văn bản). Ngoài ra, lý thuyết Cổ chai thông tin (Deep Variational Information Bottleneck) được phát triển bởi Alemi và các cộng sự  tại Google Research đã chứng minh hiệu quả trong việc loại bỏ thông tin nhiễu không mong muốn, tạo tiền đề cho việc tách biệt đặc trưng cảm xúc và đặc trưng âm sắc người nói.
+Các nghiên cứu tại Việt Nam
+Tại Việt Nam, nghiên cứu về chuyển văn bản thành giọng nói tiếng Việt đã có những đóng góp quan trọng từ các công trình như Trịnh Văn Loan và các cộng sự  về xây dựng bộ dữ liệu và đánh giá chất lượng chuyển văn bản thành giọng nói tiếng Việt. Bộ dữ liệu VieNeu-TTS-140h  do Phạm Nguyễn Ngọc Bảo và các cộng sự  công bố đã tạo bước ngoặt về dữ liệu tiếng Việt chuẩn hóa. Nghiên cứu của Từ Hữu Tường và các cộng sự   tại Interspeech 2023 đã phân tích sâu về đặc trưng cao độ (pitch) và thanh điệu tiếng Việt trong xử lý tiếng nói. Gần đây nhất, Huỳnh Nguyễn Hiếu Nghĩa và các cộng sự  tại FPT Software AI Center đã đề xuất kiến trúc Flamed-TTS dựa trên Flow Matching giúp sinh tiếng nói NAR nhanh chóng, tuy nhiên chưa tập trung giải quyết bài toán điều khiển cảm xúc chuyên sâu và rò rỉ âm sắc.
+Ứng dụng trong giáo dục và xuất bản nội dung số
+Việc tích hợp chuyển văn bản thành giọng nói biểu cảm mang lại giá trị lớn trong xuất bản sách nói đa nhân vật và giáo dục tiểu học. Giọng đọc có cảm xúc, ngắt nghỉ hợp lý theo ngữ cảnh kịch bản giúp tăng cường sự tập trung, kích thích trí tưởng tượng và khả năng tiếp thu ngôn ngữ của người nghe, đặc biệt là đối tượng học sinh và độc giả tiếp cận tri thức qua kênh thính giác.
+Mục tiêu đề tài
+Mục tiêu chung
+Xây dựng thành công hệ thống chuyển văn bản thành giọng nói tiếng Việt có khả năng điều khiển biểu cảm cảm xúc linh hoạt, bảo toàn âm sắc nhân vật đích và tích hợp thành ứng dụng web hoàn chỉnh hỗ trợ sản xuất sách nói tự động.
+Mục tiêu cụ thể
+Nghiên cứu kiến trúc lai (AR-NAR) kết hợp với mô hình ngôn ngữ lớn (LLM) để xây dựng hệ thống chuyển văn bản thành giọng nói tiếng Việt có cảm xúc, tập trung cải thiện độ tự nhiên và tốc độ sinh âm thanh.
+Thiết kế và xây dựng giải pháp phân tích ngữ cảnh cảm xúc từ văn bản, kết hợp mô hình ngôn ngữ lớn để xác định cảm xúc và điều khiển tham số tổng hợp giọng nói, hỗ trợ thể hiện nhiều cảm xúc khác nhau.
+Xây dựng và đánh giá ứng dụng hỗ trợ chuyển văn bản thành giọng nói tiếng Việt có cảm xúc phục vụ cho sách nói và các nội dung nghe thực tế (hội thoại, giáo dục).
+Ý nghĩa đề tài
+Ý nghĩa khoa học
+Đóng góp giải pháp toán học và kiến trúc học sâu mới trong việc giải bài toán chuyển giao cảm xúc chéo ngôn ngữ đối với ngôn ngữ có thanh điệu như tiếng Việt. Đồng thời đánh giá thực nghiệm hiệu quả của lý thuyết Cổ chai thông tin trong việc triệt tiêu hiện tượng rò rỉ âm sắc khi điều khiển biểu cảm trên mô hình cơ sở tiếng Việt.
+Ý nghĩa thực tiễn
+Giúp giảm chi phí và thời gian sản xuất sách nói đa nhân vật so với phương pháp thu âm thủ công truyền thống. Cung cấp công cụ hỗ trợ các nhà xuất bản, tác giả độc lập và nền tảng sách nói số hóa tác phẩm nhanh chóng, góp phần mở rộng kho nội dung âm thanh số tại Việt Nam.
+Định hướng giải pháp
+Định hướng chung
+Đề tài đề xuất giải pháp kiến trúc mô-đun hóa, kết hợp giữa mô hình ngôn ngữ lớn (module phân tích kịch bản) đóng vai trò phân tích kịch bản vĩ mô, bộ Emotion Adapter chịu trách nhiệm điều khiển biểu cảm vi mô, và mô hình cơ sở VieNeu-TTS đảm nhận nhiệm vụ tổng hợp âm thanh tiếng Việt đạt độ tự nhiên cao.
+Quy trình thực thi dự kiến
+Quy trình xử lý của hệ thống gồm các bước nối tiếp:
+Tiền xử lý kịch bản: Mô hình ngôn ngữ lớn phân tích văn bản kịch bản sách nói, trích xuất tên nhân vật và phân loại cảm xúc đa nhãn (vui, buồn, giận dữ, hồi hộp...).
+Trích xuất Vector cảm xúc: Vector phong cách được trích xuất thông qua mô hình CLAP từ audio mẫu hoặc câu mô tả văn bản, sau đó được đưa qua lớp cổ chai thông tin biến phân trong Emotion Adapter để nén và loại bỏ âm sắc người mẫu.
+Nhúng & Tổng hợp: Vector cảm xúc đã được lọc sạch âm sắc được nhúng vào lớp điều kiện hóa của VieNeu-TTS để sinh phổ Mel.
+Giải mã dạng sóng: Vocoder HiFi-GAN tái tạo sóng âm thanh (.wav) chất lượng cao 24kHz.
+Định hướng đảm bảo phù hợp văn phong và mức độ hiểu
+Để giọng đọc tự nhiên và giữ đúng cấu trúc ngôn điệu tiếng Việt, mô hình được tích hợp các ràng buộc bảo toàn quỹ đạo cao độ F₀, tránh hiện tượng áp đặt cảm xúc làm san phẳng thanh điệu đặc trưng của tiếng Việt.
+Công cụ và môi trường phát triển
+Ngôn ngữ: Python 3.11, TypeScript.
+Frameworks Deep Learning: PyTorch, Hugging Face Transformers, Torchaudio.
+Backend & Frontend: FastAPI, ReactJS, TailwindCSS.
+Cơ sở dữ liệu & Quản lý: MySQL 8.0, Windows 11.
+Cấu trúc và tóm tắt nội dung đề tài 
+Báo cáo khóa luận hoàn chỉnh dự kiến gồm 5 chương:
+Chương 1. Tổng quan
+Giới thiệu lý do lựa chọn đề tài, bối cảnh nghiên cứu, mục tiêu, phạm vi nghiên cứu, phương pháp nghiên cứu và ý nghĩa khoa học, thực tiễn của đề tài. Đồng thời trình bày cấu trúc tổng quát của luận văn.
+Chương 2. Cơ sở lý thuyết
+Trình bày các kiến thức nền tảng về công nghệ chuyển văn bản thành giọng nói, kiến trúc mô hình âm học tự hồi quy và không tự hồi quy, tổng hợp tiếng nói có cảm xúc và bài toán chuyển giao biểu cảm chéo ngôn ngữ. Chương cũng giới thiệu lý thuyết cổ chai thông tin, mô hình CLAP, huấn luyện đối kháng và hiện trạng tổng hợp tiếng nói tiếng Việt.
+Chương 3. Đối tượng và phương pháp nghiên cứu
+Mô tả thiết kế nghiên cứu, đối tượng nghiên cứu, nguồn dữ liệu thu thập, các chỉ số đánh giá (độ méo phổ cepstral Mel, độ tương đồng người nói, điểm ý kiến trung bình), phương pháp và công cụ đo lường, quy trình nghiên cứu cùng các vấn đề đạo đức liên quan.
+Chương 4. Kết quả và thảo luận
+Trình bày kết quả thu thập dữ liệu và huấn luyện Emotion Adapter, kết quả đánh giá chất lượng âm thanh sinh ra, kết quả xây dựng ứng dụng web hỗ trợ sản xuất sách nói, đồng thời phân tích ưu điểm, hạn chế và hiệu quả của hệ thống đề xuất.
+Chương 5. Kết luận và hướng phát triển
+Tổng kết các kết quả đạt được của đề tài, những đóng góp chính, các hạn chế còn tồn tại và đề xuất các hướng nghiên cứu, phát triển trong tương lai nhằm nâng cao chất lượng biểu cảm và khả năng ứng dụng của hệ thống.
+
+ CƠ SỞ LÝ THUYẾT
+
+Tổng quan về công nghệ chuyển văn bản thành giọng nói
+Công nghệ chuyển văn bản thành giọng nói là một nhánh nghiên cứu quan trọng nằm ở giao điểm giữa lĩnh vực xử lý ngôn ngữ tự nhiên và xử lý tín hiệu tiếng nói. Nhiệm vụ cốt lõi của một hệ thống chuyển văn bản thành giọng nói là chuyển đổi chuỗi ký tự văn bản đầu vào thành tín hiệu sóng âm thanh có thể nghe được, sao cho giọng đọc sinh ra phải đạt được độ rõ ràng về mặt ngữ âm, tính tự nhiên về mặt ngôn điệu và khả năng truyền tải cảm xúc phù hợp với ngữ cảnh của nội dung văn bản. Theo công trình nghiên cứu tổng quan kinh điển của tác giả Taylor  tại Đại học Edinburgh năm 2009, lịch sử phát triển của công nghệ chuyển văn bản thành giọng nói có thể được phân chia thành ba giai đoạn chính: giai đoạn tổng hợp dựa trên quy tắc (rule-based synthesis), giai đoạn tổng hợp ghép nối và tham số thống kê (concatenative and statistical parametric synthesis), và giai đoạn tổng hợp dựa trên mạng nơ-ron sâu (neural speech synthesis) đang chiếm ưu thế hiện nay.
+Trong giai đoạn trước kỷ nguyên học sâu, hai phương pháp chuyển văn bản thành giọng nói chính được sử dụng rộng rãi nhất là tổng hợp ghép nối (Concatenative Synthesis) và tổng hợp tham số thống kê sử dụng mô hình Markov ẩn (HMM-based Statistical Parametric Synthesis). Phương pháp ghép nối tạo ra giọng nói bằng cách lựa chọn và ghép nối các đoạn âm thanh ngắn (gọi là unit) đã được thu âm sẵn từ cơ sở dữ liệu lớn. Ưu điểm của phương pháp này là âm sắc giọng nói rất tự nhiên do sử dụng trực tiếp các mẫu âm thanh thực, tuy nhiên nhược điểm là đòi hỏi cơ sở dữ liệu thu âm cực kỳ lớn (hàng chục gigabyte) và thiếu tính linh hoạt khi cần thay đổi phong cách nói hoặc cảm xúc, bởi mỗi phong cách đòi hỏi một cơ sở dữ liệu riêng biệt. Ngược lại, phương pháp tổng hợp tham số thống kê HMM xây dựng các mô hình thống kê để dự đoán các tham số âm học (bao gồm tần số cơ bản F₀, phổ năng lượng và các hệ số cepstral) từ đặc trưng ngôn ngữ của văn bản, sau đó sử dụng bộ giải mã vocoder để tái tạo tín hiệu âm thanh. Phương pháp này giải quyết được vấn đề dung lượng lưu trữ và cho phép điều chỉnh một số tham số giọng nói, nhưng âm thanh sinh ra thường bị rè, mờ và mang đặc trưng "giọng robot" do quá trình mô hình hóa thống kê đã làm mất đi nhiều chi tiết tinh tế trong tín hiệu âm thanh gốc.
+Bước ngoặt quan trọng nhất trong lịch sử phát triển công nghệ chuyển văn bản thành giọng nói đến từ sự ra đời của mô hình WaveNet, được công bố bởi tác giả Oord và các cộng sự  tại Google DeepMind vào năm 2016. WaveNet là một mạng nơ-ron tích chập nhân quả sâu (deep causal convolutional neural network) có khả năng sinh trực tiếp dạng sóng âm thanh thô theo cơ chế AR. Nghiên cứu này đã chứng minh một cách thuyết phục rằng mạng nơ-ron sâu có thể sinh ra giọng nói có chất lượng vượt trội so với mọi phương pháp chuyển văn bản thành giọng nói truyền thống trước đó, với điểm đánh giá MOS (điểm ý kiến trung bình) tiệm cận với giọng nói tự nhiên của con người. Kết quả này đã mở ra một kỷ nguyên mới cho toàn bộ lĩnh vực chuyển văn bản thành giọng nói, thúc đẩy sự ra đời của hàng loạt kiến trúc mạng nơ-ron tiên tiến trong những năm tiếp theo.
+Một hệ thống chuyển văn bản thành giọng nói học sâu tiêu chuẩn hiện nay thường được cấu tạo bởi hai thành phần chính hoạt động nối tiếp nhau. Thành phần thứ nhất là mô hình âm học (Acoustic Model), chịu trách nhiệm ánh xạ chuỗi âm vị (phoneme sequence) được chuyển đổi từ văn bản đầu vào thông qua module G2P (Grapheme-to-Phoneme) thành biểu diễn phổ trung gian, thường là phổ Mel. Phổ Mel là một biểu diễn hai chiều của tín hiệu âm thanh theo miền thời gian và tần số, trong đó trục tần số được ánh xạ lên thang đo Mel nhằm mô phỏng đặc tính cảm nhận tần số phi tuyến tính của thính giác con người. Thành phần thứ hai là bộ giải mã dạng sóng (Vocoder), làm nhiệm vụ tái tạo tín hiệu âm thanh dạng sóng từ phổ Mel đó. Các vocoder hiện đại dựa trên mạng đối sinh (GAN) như HiFi-GAN của tác giả Kong và các cộng sự tại Viện Nghiên cứu Kakao năm 2020 đã đạt được chất lượng tái tạo âm thanh gần như hoàn hảo với tốc độ sinh nhanh hơn thời gian thực, trở thành tiêu chuẩn ngành cho thành phần vocoder trong các hệ thống chuyển văn bản thành giọng nói hiện đại.
+
+Hình 2.1: Sơ đồ quy trình tổng hợp giọng nói hai giai đoạn
+Kiến trúc mô hình âm học AR và NAR
+Về mặt kiến trúc mô hình âm học, sự phân tách giữa hai trường phái Tự hồi quy (Autoregressive, viết tắt AR) và Không tự hồi quy (Non-Autoregressive, viết tắt NAR) là chủ đề nghiên cứu trọng tâm trong những năm gần đây. Mỗi trường phái có những ưu điểm và hạn chế riêng biệt, và việc hiểu rõ bản chất của chúng là nền tảng thiết yếu để xây dựng giải pháp kiến trúc lai tối ưu cho đề tài.
+Các mô hình chuyển văn bản thành giọng nói AR hoạt động theo cơ chế sinh tuần tự, trong đó khung phổ Mel tại bước thời gian t được dự đoán dựa trên văn bản đầu vào và toàn bộ chuỗi các khung phổ đã được sinh ra từ bước thời gian 1 đến t-1. Mô hình Tacotron 2 của tác giả Shen và các cộng sự  tại Google Brain năm 2018 là đại diện tiêu biểu và có ảnh hưởng sâu rộng nhất của trường phái này. Tacotron 2 sử dụng kiến trúc mã hóa - giải mã dựa trên cơ chế chú ý để trực tiếp ánh xạ chuỗi ký tự văn bản thành phổ Mel, sau đó sử dụng WaveNet làm vocoder để tái tạo dạng sóng. Ưu điểm nổi bật của các mô hình AR là khả năng nắm bắt được các đặc trưng ngôn điệu (prosody) rất tự nhiên, bao gồm nhịp điệu nói, độ ngắt nghỉ giữa các cụm từ, và sự biến thiên tông giọng theo ngữ cảnh câu, bởi mỗi khung phổ được sinh ra đều có điều kiện phụ thuộc vào toàn bộ lịch sử các khung trước đó. Tuy nhiên, hạn chế lớn nhất của cơ chế AR là tốc độ suy luận rất chậm do phải sinh tuần tự từng khung một, không thể tận dụng khả năng tính toán song song của GPU hiện đại. Ngoài ra, cơ chế attention trong Tacotron 2 còn dễ gặp các lỗi nghiêm trọng như bỏ sót từ (skipping), lặp từ (repeating) hoặc sụp đổ attention (attention collapse) khi xử lý các câu văn dài, gây ra chất lượng đầu ra không ổn định.
+Để khắc phục những hạn chế của mô hình AR, các mô hình NAR đã được phát triển. Công trình FastSpeech 2 của tác giả Ren và các cộng sự  tại Đại học Chiết Giang và Microsoft Research Asia năm 2021 là đại diện nổi bật nhất. FastSpeech 2 loại bỏ hoàn toàn cơ chế sinh tuần tự bằng cách sử dụng một mô-đun dự đoán thời lượng để ước lượng số khung phổ tương ứng với mỗi âm vị đầu vào, cho phép sinh toàn bộ chuỗi phổ Mel cùng một lúc thông qua tính toán song song. Bên cạnh đó, FastSpeech 2 còn tích hợp thêm các mô-đun dự đoán biến thể bao gồm bộ dự đoán cao độ và bộ dự đoán năng lượng để tăng cường khả năng kiểm soát ngôn điệu đầu ra. Tốc độ sinh âm thanh của FastSpeech 2 vượt trội đáng kể so với các mô hình AR, đồng thời hoàn toàn loại bỏ các lỗi bỏ từ và lặp từ do không sử dụng cơ chế attention tuần tự. Tuy nhiên, do giả định các khung phổ được sinh ra độc lập với nhau, đặc trưng ngôn ngữ sinh ra từ mô hình NAR thường bị đều đều, phẳng lặng và kém biểu cảm hơn đáng kể so với mô hình AR, đặc biệt trong các ngữ cảnh đòi hỏi sự biểu cảm cảm xúc phong phú.
+Sự đối lập giữa hai trường phái AR và NAR đã thúc đẩy xu hướng nghiên cứu kiến trúc lai nhằm kết hợp ưu điểm của cả hai. Xu hướng hiện đại là sử dụng mô hình ngôn ngữ lớn (LLM) mang tính AR để xử lý ngữ nghĩa cấp cao và dự đoán phong cách nói vĩ mô, sau đó chuyển giao cho mạng NAR (như Diffusion Model hoặc Flow Matching) để sinh âm thanh ở tốc độ cao. Hệ thống CosyVoice của tác giả Du và các cộng sự  năm 2024 là một minh chứng cụ thể cho kiến trúc lai này, đạt được chất lượng chuyển văn bản thành giọng nói đa ngôn ngữ zero-shot (nhân bản giọng nói không cần huấn luyện trước trên người nói đích) ở mức rất cao, mặc dù vẫn yêu cầu tài nguyên tính toán lớn và chưa tối ưu cho triển khai trên thiết bị AI biên.
+Bảng 2.1: So sánh các kiến trúc mô hình học sâu hiện đại
+
+
+
+Hình 2.2: So sánh luồng xử lý giữa mô hình AR và NAR
+Tổng hợp tiếng nói có cảm xúc và bài toán chuyển giao biểu cảm
+Tổng hợp tiếng nói có cảm xúc (Emotional TTS) là một nhánh nghiên cứu chuyên sâu nhằm tạo ra giọng nói tổng hợp có khả năng thể hiện các trạng thái cảm xúc khác nhau như vui vẻ, buồn bã, giận dữ, lo sợ hoặc ngạc nhiên. Đây là yếu tố then chốt để nâng cao trải nghiệm người nghe trong các ứng dụng thực tế như sách nói, trợ lý ảo, robot đồng hành và hệ thống hội thoại tương tác.
+Trong các bài toán chuyển văn bản thành giọng nói đa nhân vật có biểu cảm, việc truyền tải cảm xúc từ một đoạn âm thanh tham chiếu vào giọng đọc của một nhân vật khác là một hướng nghiên cứu đầy hứa hẹn. Ý tưởng cốt lõi là trích xuất "phong cách nói" từ một đoạn audio mẫu đã có sẵn cảm xúc mong muốn (như mô hình token phong cách toàn cục - GST của Wang và các cộng sự  tại Google năm 2018) rồi "áp đặt" phong cách đó lên giọng đọc của nhân vật đích. Tuy nhiên, các mô hình học sâu thông thường khi cố gắng sao chép biểu cảm cảm xúc từ file mẫu thường gặp phải hiện tượng rò rỉ âm sắc. Do thông tin đặc trưng âm sắc (timbre) bao gồm các yếu tố sinh học như cấu trúc thanh quản, giới tính, độ tuổi liên kết chặt chẽ với thông tin cảm xúc trong tín hiệu âm thanh, bộ mã hóa phong cách thông thường thường vô tình trích xuất cả thông tin nhận dạng người nói lẫn thông tin cảm xúc. Kết quả là giọng nói đầu ra bị biến đổi sang âm sắc của người đọc mẫu thay vì giữ nguyên giọng nói nhân vật đích, gây ra hiện tượng "lẫn giọng" giữa các nhân vật trong ứng dụng sách nói.
+Vấn đề rò rỉ âm sắc trở nên nghiêm trọng hơn trong bối cảnh chuyển giao cảm xúc chéo ngôn ngữ, cụ thể là sử dụng các bộ dữ liệu cảm xúc tiếng Anh phong phú như RAVDESS , TESS , CREMA-D , SAVEE  hay ESD  để điều khiển biểu cảm giọng nói tiếng Việt. Do sự khác biệt căn bản giữa tiếng Anh ngôn ngữ không có thanh điệu và tiếng Việt ngôn ngữ có 6 thanh điệu, việc áp đặt vector cảm xúc có cường độ mạnh từ tiếng Anh có thể lấn áp các thanh điệu tiếng Việt, gây ra hiện tượng san phẳng thanh điệu và làm méo cấu trúc ngữ âm đặc thù của tiếng Việt. Nghiên cứu của Từ Hữu Tường và các cộng sự   tại Interspeech 2023 về chẩn đoán lỗi phát âm trong ngôn ngữ có thanh điệu đã khẳng định tầm quan trọng của việc bảo vệ quỹ đạo F₀ nguyên bản khi thực hiện bất kỳ biến đổi nào lên tín hiệu tiếng nói tiếng Việt.
+Lý thuyết Cổ chai thông tin và cơ chế tách biệt đặc trưng
+Để giải quyết triệt để hiện tượng rò rỉ âm sắc, đề tài áp dụng lý thuyết Cổ chai thông tin. Khung lý thuyết này được phát triển bởi Tishby và các cộng sự trong lĩnh vực lý thuyết thông tin, và được chuyển hóa thành phương pháp Cổ chai thông tin biến phân (Variational Information Bottleneck) ứng dụng trong học sâu bởi Alemi và các cộng sự  tại Google Research, công bố tại Hội nghị quốc tế về Biểu diễn Học máy (ICLR 2017).
+Nguyên lý cốt lõi của Cổ chai thông tin có thể được diễn giải trực quan như sau: cho trước một biến ngẫu nhiên đầu vào X chứa toàn bộ thông tin âm thanh tham chiếu bao gồm cả âm sắc và cảm xúc, và một biến mục tiêu Y là nhãn cảm xúc cần trích xuất. Phương pháp cổ chai thông tin tìm kiếm một biểu diễn nén trung gian Z sao cho tối thiểu hóa lượng thông tin tương hỗ I(X; Z) giữa đầu vào gốc X và biểu diễn nén Z, đồng thời tối đa hóa lượng thông tin tương hỗ I(Z; Y) giữa biểu diễn nén Z và nhãn mục tiêu Y. Trong thực tế triển khai, mục tiêu tối ưu này được thực hiện bằng cách ép vector đặc trưng đi qua một lớp "cổ chai" có số chiều cực nhỏ, ví dụ nén từ 1024 chiều xuống còn 16 chiều. Khi số chiều biểu diễn bị giới hạn khắt khe như vậy, mô hình buộc phải "hy sinh" thông tin có dung lượng lớn và phức tạp (chính là thông tin nhận dạng âm sắc người nói, vốn cần nhiều chiều để biểu diễn), chỉ giữ lại thông tin cảm xúc cô đọng có tính phân biệt cao (chỉ cần vài chiều để phân loại các trạng thái cảm xúc cơ bản). Bằng cơ chế nén có chọn lọc này, vector Z đầu ra của lớp cổ chai thông tin sẽ chứa gần như thuần túy thông tin cảm xúc mà không còn chứa thông tin nhận dạng người nói, giải quyết triệt để hiện tượng rò rỉ âm sắc.
+Phiên bản biến phân (cổ chai thông tin biến phân) do Alemi đề xuất  sử dụng kỹ thuật tham số hóa lại (reparameterization trick) để cho phép lan truyền ngược gradient qua lớp nén ngẫu nhiên, giúp toàn bộ mạng có thể được huấn luyện đầu-cuối (end-to-end) bằng phương pháp hạ gradient ngẫu nhiên (SGD) thông thường. Đây chính là nền tảng toán học và kỹ thuật mà đề tài sử dụng để xây dựng lớp nén trong khối Emotion Adapter.
+
+Hình 2.3: Nguyên lý Cổ chai thông tin (Information Bottleneck)
+Mô hình CLAP và cơ chế điều khiển giọng nói bằng văn bản
+Khả năng điều khiển phong cách giọng đọc thông qua các câu mô tả bằng văn bản tự nhiên đang trở thành một tiêu chuẩn mới cho các ứng dụng chuyển văn bản thành giọng nói biểu cảm thế hệ mới. Giải pháp này cho phép người dùng cuối (ví dụ: nhà sản xuất sách nói) mô tả phong cách giọng nói mong muốn bằng ngôn ngữ tự nhiên như "giọng đàn ông trung niên khàn khàn, nói buồn" hoặc "giọng bé gái trong trẻo vui tươi, hồn nhiên" mà không cần chuẩn bị sẵn tệp âm thanh mẫu tương ứng. Cơ chế kỹ thuật cho phép thực hiện điều này dựa trên mô hình CLAP (Contrastive Language-Audio Pretraining) được phát triển bởi Elizalde và các cộng sự  tại Đại học Carnegie Mellon, công bố trên tạp chí IEEE/ACM Transactions on Audio, Speech, and Language Processing năm 2023.
+Mô hình CLAP hoạt động dựa trên cấu trúc hai nhánh mã hóa song song. Nhánh thứ nhất là bộ mã hóa âm thanh, sử dụng mạng Transformer để biến đổi đoạn âm thanh đầu vào thành một vector biểu trưng trong không gian tiềm ẩn có số chiều cố định (thường là 1024 chiều). Nhánh thứ hai là bộ mã hóa văn bản, cũng sử dụng mạng Transformer để biến đổi câu mô tả văn bản thành một vector biểu trưng cùng kích thước trong cùng không gian tiềm ẩn đó. Trong quá trình huấn luyện, CLAP được đào tạo trên tập dữ liệu hàng triệu cặp âm thanh và văn bản mô tả tương ứng, sử dụng hàm mất mát đối chiếu để kéo các cặp tương ứng lại gần nhau và đẩy các cặp không tương ứng ra xa nhau trong không gian vector. Kết quả là, sau khi huấn luyện, một câu mô tả "giọng nói buồn bã, chậm rãi" sẽ được ánh xạ đến một vùng trong không gian vector rất gần với vùng chứa vector trích xuất từ các đoạn âm thanh có phong cách buồn bã, chậm rãi tương ứng.
+Tận dụng đặc tính liên kết đa phương tiện này, khối Emotion Adapter trong hệ thống đề xuất có thể nhận đầu vào là vector CLAP được trích xuất từ một trong hai nguồn: hoặc từ tệp âm thanh tham chiếu tiếng Anh có sẵn cảm xúc mong muốn, hoặc từ câu mô tả phong cách bằng văn bản do người dùng nhập trực tiếp. Cả hai nguồn đầu vào đều được ánh xạ về cùng một không gian vector tiềm ẩn chung, cho phép hệ thống hoạt động linh hoạt ở cả hai chế độ điều khiển mà không cần thay đổi kiến trúc mô hình.
+
+Hình 2.4: Kiến trúc hai nhánh song song của mô hình CLAP
+Huấn luyện đối kháng trong chuyển văn bản thành giọng nói
+Bên cạnh cơ chế Cổ chai thông tin, đề tài còn tích hợp phương pháp huấn luyện đối kháng nhằm nâng cao chất lượng và độ tự nhiên của giọng nói tổng hợp. Ý tưởng cốt lõi của huấn luyện đối kháng trong bối cảnh chuyển văn bản thành giọng nói biểu cảm là sử dụng một mạng phân biệt (Discriminator) được huấn luyện đồng thời với mạng sinh (Generator, ở đây là Emotion Adapter). Mạng Discriminator có nhiệm vụ phân biệt giữa vector phong cách được trích xuất từ giọng nói thật và vector phong cách được sinh ra bởi Emotion Adapter. Áp lực cạnh tranh từ Discriminator buộc Adapter phải sinh ra các vector phong cách có phân phối thống kê giống với phân phối của vector phong cách thật, giúp giọng nói tổng hợp đầu ra mượt mà, tự nhiên và khó phân biệt với giọng nói có cảm xúc thực tế.
+Nghiên cứu của tác giả Li và các cộng sự  tại NeurIPS 2023 với hệ thống StyleTTS 2 đã chứng minh hiệu quả vượt trội của phương pháp huấn luyện đối kháng kết hợp mô hình khuếch tán (style diffusion) trong việc tổng hợp giọng nói đạt chất lượng tiệm cận con người. StyleTTS 2 sử dụng mô hình khuếch tán để tạo ra phong cách nói đa dạng và tự nhiên, đồng thời huấn luyện đối kháng với các mô hình ngôn ngữ lớn về tiếng nói để đánh giá và cải thiện chất lượng. Kết quả thực nghiệm cho thấy StyleTTS 2 đã đạt được điểm MOS vượt trội so với các mô hình trước đó trên các bộ dữ liệu chuẩn, chứng minh rằng huấn luyện đối kháng là thành phần không thể thiếu trong hệ thống chuyển văn bản thành giọng nói biểu cảm chất lượng cao.
+Tổng hợp tiếng nói tiếng Việt: hiện trạng và thách thức 
+Tại Việt Nam, lĩnh vực chuyển văn bản thành giọng nói đã có những bước tiến đáng kể trong những năm gần đây nhưng vẫn còn nhiều thách thức cần giải quyết. Công trình nghiên cứu của Trịnh Văn Loan và các cộng sự  công bố trên Tạp chí CNTT & TT đã đóng góp quan trọng trong việc xây dựng cơ sở dữ liệu tiếng nói tiếng Việt chuẩn và thiết lập hệ thống đánh giá chất lượng tiếng nói tổng hợp.
+Về mặt dữ liệu, bộ dữ liệu VieNeu-TTS-140h  của Phạm Nguyễn Ngọc Bảo và các cộng sự  năm 2024 là bước tiến quan trọng trong việc xây dựng nguồn dữ liệu huấn luyện chất lượng cao cho chuyển văn bản thành giọng nói tiếng Việt. Bộ dữ liệu này gồm 140 giờ ghi âm tiếng Việt ở chế độ đọc trung tính (neutral reading style) với tốc độ lấy mẫu 24kHz, cung cấp nền tảng vững chắc cho việc huấn luyện mô hình cơ sở chuyển văn bản thành giọng nói tiếng Việt. Tuy nhiên, VieNeu-TTS-140h   chỉ chứa dữ liệu giọng đọc trung tính, thiếu vắng dữ liệu giọng đọc có biểu cảm cảm xúc, buộc các nghiên cứu về chuyển văn bản thành giọng nói biểu cảm tiếng Việt phải tìm cách tận dụng các bộ dữ liệu cảm xúc từ tiếng Anh thông qua cơ chế chuyển giao chéo ngôn ngữ.
+Về mặt nghiên cứu kiến trúc, nghiên cứu của Từ Hữu Tường và các cộng sự   tại Interspeech 2023 đã phân tích chuyên sâu về mô hình xử lý cao độ và chẩn đoán phát âm trong ngôn ngữ có thanh điệu tiếng Việt. Gần đây nhất, Huỳnh Nguyễn Hiếu Nghĩa và các cộng sự  tại FPT Software AI Center (2025) với hệ thống Flamed-TTS đã đề xuất kiến trúc Flow Matching không sử dụng cơ chế Attention, đạt được tốc độ sinh âm thanh vượt trội và chất lượng tốt cho bài toán nhân bản giọng nói của công nghệ chuyển văn bản thành giọng nói. Tuy nhiên, Flamed-TTS chưa tích hợp cơ chế điều khiển cảm xúc chuyên sâu và cơ chế bảo vệ âm sắc nhân vật khi thực hiện chuyển giao biểu cảm chéo ngôn ngữ.
+Khoảng trống nghiên cứu và hướng tiếp cận đề xuất
+Trên cơ sở phân tích và đánh giá các công trình nghiên cứu trong và ngoài nước được trình bày ở các mục trên, đề tài xác định được khoảng trống nghiên cứu chính cần giải quyết.
+Bảng 2.2: Các công trình nghiên cứu liên quan và khoảng trống nghiên cứu
+Khoảng trống nghiên cứu lớn nhất hiện nay nằm ở việc thiếu vắng một giải pháp tích hợp đồng thời ba cơ chế sau dành riêng cho tiếng Việt: cơ chế nén Cổ chai thông tin để bảo vệ âm sắc nhân vật đích khỏi hiện tượng rò rỉ âm sắc, cơ chế liên kết đa phương tiện CLAP để hỗ trợ điều khiển song song bằng cả âm thanh mẫu và câu mô tả văn bản, và cơ chế huấn luyện đối kháng để nâng cao độ tự nhiên của biểu cảm cảm xúc.
+Để giải quyết khoảng trống này, đề tài đề xuất xây dựng một bộ Emotion Adapter độc lập hoạt động kết hợp với mô hình cơ sở VieNeu-TTS. Bộ Adapter này được thiết kế dưới dạng một mạng nơ-ron tích chập nhiều tầng, nhận đầu vào là nhúng phong cách 1024 chiều từ mô hình CLAP, nén qua lớp Cổ chai thông tin xuống còn 16 chiều để loại bỏ đặc trưng âm sắc chéo ngôn ngữ, sau đó phóng chiếu ngược thành vector phong cách 192 chiều và nhúng trực tiếp vào lớp điều kiện hóa của VieNeu-TTS. Toàn bộ pipeline được huấn luyện phối hợp với một mạng phân biệt đối kháng để đảm bảo vector phong cách sinh ra tuân theo phân phối tự nhiên.
+
+ ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU
+
+Thiết kế nghiên cứu
+Đề tài áp dụng phương pháp nghiên cứu thực nghiệm phát triển công nghệ, trong đó trọng tâm là thiết kế, xây dựng và đánh giá một thành phần mô hình học sâu mới (Emotion Adapter) có khả năng tích hợp vào mô hình cơ sở chuyển văn bản thành giọng nói tiếng Việt VieNeu-TTS để tạo ra một pipeline chuyển văn bản thành giọng nói điều khiển được. Mô hình Emotion Adapter được thiết kế dưới dạng mạng nơ-ron tích chập kết hợp lớp nén biến phân (cổ chai thông tin biến phân), hoạt động phối hợp với mô hình CLAP mã hóa đa phương tiện ở phía thượng nguồn và mô hình ngôn ngữ lớn (module phân tích kịch bản) phân tích ngữ cảnh kịch bản.
+Để đảm bảo toàn bộ pipeline từ khâu phân tích kịch bản (module phân tích kịch bản–mô hình ngôn ngữ lớn) đến khâu tổng hợp âm thanh (VieNeu-TTS) hoạt động nhất quán, đề tài chuẩn hóa một Schema đầu vào thống nhất: {"text": "<Nội dung tiếng Việt>", "emotion": "happy", "intensity": "strong", "gender": "male", "style_prompt": "Giọng nam trung niên, biểu cảm vui rõ rệt"}. Trường emotion xác định 1 trong 7 lớp cảm xúc cơ bản; intensity điều khiển cường độ theo 3 mức neutral / mild / strong; gender gắn nhãn giới tính người đọc làm điều kiện chọn âm thanh tham chiếu và conditioning; style_prompt là câu mô tả tự nhiên được CLAP Encoder chuyển thành text embedding bổ sung cho audio embedding.
+Thiết kế thực nghiệm của đề tài tuân theo phương pháp so sánh có đối chứng, trong đó kết quả của hệ thống đề xuất (tích hợp đầy đủ Cổ chai thông tin, mất mát đối kháng và CLAP Encoder) được so sánh trực tiếp với hai hệ thống đối chứng: hệ thống hệ thống cơ sở không có Emotion Adapter (chỉ sử dụng VieNeu-TTS gốc với giọng đọc trung tính) và hệ thống trung gian chỉ tích hợp Cổ chai thông tin mà không có huấn luyện đối kháng.
+
+Hình 3.1: Kiến trúc tổng thể hệ thống đề xuất
+Thời gian và địa điểm nghiên cứu
+Địa điểm nghiên cứu: tại nhà riêng (TP. Hồ Chí Minh), sử dụng máy tính cá nhân CPU Intel Core i5-13420H, RAM 32GB, GPU NVIDIA GeForce RTX 2050 (4GB VRAM). Toàn bộ thực hiện trên thiết bị cá nhân, không phát sinh chi phí phần cứng hay phần mềm. Lộ trình nghiên cứu 6 giai đoạn được trình bày trong Bảng 3.1 dưới đây.
+Bảng 3.1: Lộ trình nghiên cứu 6 giai đoạn (13/07/2026 – 25/01/2027)
+Đối tượng nghiên cứu
+Đối tượng nghiên cứu chính của đề tài bao gồm bốn thành phần cốt lõi:
+Vector biểu trưng cảm xúc: Vector trích xuất từ mô hình CLAP đại diện cho thông tin phong cách nói.
+Cơ chế nén Cổ chai thông tin: Lớp cổ chai thông tin biến phân nén đặc trưng từ 1024 chiều xuống 16 chiều nhằm lọc bỏ thông tin nhận dạng âm sắc người mẫu.
+Tham số điều khiển mô hình cơ sở VieNeu-TTS: Các lớp nhúng nhúng người nói và nhúng phong cách tiếp nhận vector cảm xúc đầu ra từ Adapter.
+Module phân tích kịch bản – mô hình ngôn ngữ lớn Đa nhiệm: Mô hình ngôn ngữ lớn đóng vai trò trích xuất thông tin ngữ cảnh từ văn bản kịch bản, bao gồm nhận dạng thực thể có tên (NER) để xác định nhân vật và phân loại cảm xúc đa nhãn (7 nhãn: neutral, happy, sad, angry, fear, surprise, disgust) cùng cường độ (3 mức: neutral/nhẹ/mạnh). Đây là thành phần trực tiếp tạo ra metadata đầu vào cho Emotion Adapter.
+Đối tượng thực nghiệm đầu ra là các tệp tin âm thanh dạng sóng (.wav) tiếng Việt có cảm xúc, được tổng hợp từ các đoạn kịch bản hội thoại đa nhân vật sách nói.
+Nguồn dữ liệu thu thập
+Nghiên cứu sử dụng sáu bộ dữ liệu âm thanh chuẩn hóa, bao gồm một bộ dữ liệu tiếng Việt và năm bộ dữ liệu cảm xúc tiếng Anh. Bộ dữ liệu tiếng Việt là VieNeu-TTS-140h   gồm 140 giờ ghi âm tiếng Việt chất lượng cao với tốc độ lấy mẫu 24kHz, chứa giọng đọc trung tính phục vụ huấn luyện mô hình cơ sở. Năm bộ dữ liệu cảm xúc tiếng Anh gồm: RAVDESS  (Ryerson Audio-Visual Database of Emotional Speech and Song) với 7.300 tệp âm thanh của 24 diễn viên (nam và nữ) thể hiện 8 trạng thái cảm xúc; TESS  (Toronto Emotional Speech Set) với 2.800 tệp âm thanh của 2 nữ diễn viên; CREMA-D  (Crowd-sourced Emotional Multimodal Actors Dataset) với 7.442 tệp âm thanh từ 91 diễn viên đa dạng sắc tộc thể hiện 6 cảm xúc cơ bản; SAVEE  (Surrey Audio-Visual Expressed Emotion) với 480 tệp âm thanh từ 4 diễn viên nam; và ESD  (Emotional Speech Dataset) – chỉ lấy phần tiếng Anh (Speaker 0011–0020, gồm 6 nam và 4 nữ, bỏ hoàn toàn Speaker 0001–0010 tiếng Trung) với khoảng 1.000 tệp âm thanh thể hiện 5 cảm xúc cơ bản.
+Đặc biệt, bộ dữ liệu RAVDESS được khai thác thuộc tính cường độ cảm xúc trực tiếp từ quy ước đặt tên file: chỉ số '01' tương ứng mức normal (mild) và '02' tương ứng mức strong. Actor ID lẻ (01, 03, 05,...) là nam và Actor ID chẵn (02, 04, 06,...) là nữ. Ngoài ra, bộ TESS chỉ chứa mẫu âm thanh của diễn viên nữ, trong khi SAVEE chỉ chứa mẫu nam, bổ sung cho kho dữ liệu phân tách giới tính. Việc phân tách này cho phép hệ thống thực hiện điều khiển giới tính (gender control) và cường độ cảm xúc (intensity control) như hai trục điều khiển độc lập trong pipeline.
+Bảng 3.2: Thông số kỹ thuật các bộ dữ liệu sử dụng trong nghiên cứu
+Tập dữ liệu đánh giá chủ quan gồm 50 câu kịch bản thử nghiệm được chọn ngẫu nhiên để sinh âm thanh đối chứng, thực hiện khảo sát lấy điểm đánh giá ý kiến trung bình (MOS) trên hội đồng 20 người nghe độc lập.
+Các chỉ số đánh giá
+Để đánh giá chất lượng hệ thống chuyển văn bản thành giọng nói tiếng Việt có cảm xúc, đề tài sử dụng kết hợp chỉ số khách quan và chỉ số chủ quan.
+Độ méo phổ cepstral Mel (Mel-Cepstral Distortion) đo mức độ khác biệt về phổ âm thanh giữa tín hiệu sinh ra và tín hiệu tham chiếu. Chỉ số này được tính bằng đơn vị decibel; giá trị càng thấp thì chất lượng phổ càng tốt.
+Độ tương đồng người nói được tính bằng độ tương đồng cosine trên vector nhúng người nói. Thang đo từ 0 đến 1; giá trị càng cao cho thấy âm sắc nhân vật đích được bảo toàn càng tốt, đồng nghĩa với việc hiện tượng rò rỉ âm sắc được kiểm soát hiệu quả.
+Điểm ý kiến trung bình (Mean Opinion Score) được thu thập trên thang 1 đến 5 theo khuyến nghị ITU-T P.800. Điểm này gồm hai thành phần: điểm về độ tự nhiên và điểm về mức độ biểu cảm. Giá trị càng cao phản ánh chất lượng cảm nhận của người nghe càng tốt.
+Ba chỉ số trên được dùng để so sánh giữa các cấu hình hệ thống (hệ thống cơ sở, hệ thống chỉ dùng cổ chai thông tin, và hệ thống đề xuất đầy đủ), làm cơ sở kết luận về hiệu quả của Emotion Adapter.
+Phương pháp và công cụ đo lường, thu thập số liệu
+Nghiên cứu tài liệu và khảo sát
+Đề tài tiến hành nghiên cứu tài liệu chuyên sâu về kiến trúc chuyển văn bản thành giọng nói, lý thuyết cổ chai thông tin, mô hình CLAP và các công trình liên quan đến chuyển văn bản thành giọng nói tiếng Việt. Đồng thời thực hiện khảo sát điểm ý kiến trung bình với 20 người nghe độc lập theo phương pháp kiểm tra mù, tuân thủ khuyến nghị ITU-T P.800.
+Phân tích và so sánh
+Phương pháp so sánh có đối chứng được áp dụng. Kết quả của hệ thống đề xuất được so sánh trực tiếp với hệ thống cơ sở (không có Emotion Adapter) và hệ thống trung gian (chỉ tích hợp cổ chai thông tin, không có huấn luyện đối kháng). Các chỉ số độ méo phổ cepstral Mel, độ tương đồng người nói và điểm ý kiến trung bình được dùng làm cơ sở phân tích.
+Phân tích đặc trưng
+Sử dụng thư viện Librosa và Torchaudio để trích xuất và phân tích các đặc trưng âm học gồm cao độ cơ bản, năng lượng và phổ Mel. Việc phân tích này hỗ trợ kiểm tra hiện tượng san phẳng thanh điệu và đánh giá mức độ bảo toàn cấu trúc ngữ âm tiếng Việt.
+Thu thập và phân loại dữ liệu
+Thu thập sáu bộ dữ liệu (VieNeu-TTS-140h và năm bộ cảm xúc tiếng Anh: RAVDESS, TESS, CREMA-D, SAVEE, ESD phần tiếng Anh). Toàn bộ âm thanh được chuẩn hóa về 24 kHz mono. Nhãn cảm xúc, cường độ và giới tính được phân tách từ tên tệp và mã người nói, sau đó gắn vào siêu dữ liệu để phục vụ huấn luyện Emotion Adapter theo ba trục điều khiển.
+Các chỉ số đo lường
+Công cụ đánh giá khách quan sử dụng thuật toán căn chỉnh thời gian động kết hợp thư viện PySPTK để tính độ méo phổ cepstral Mel và sai số cao độ cơ bản. Độ tương đồng người nói được tính bằng độ tương đồng cosine trên vector nhúng. Công cụ thu thập số liệu chủ quan là hệ thống web khảo sát trực tuyến (ReactJS), cho phép người tham gia nghe và chấm điểm ẩn danh.
+Thiết kế và lập trình
+Toàn bộ pipeline được lập trình bằng Python 3.11 và PyTorch. Emotion Adapter được thiết kế dưới dạng mạng nơ-ron tích chập kết hợp lớp cổ chai thông tin biến phân. Module phân tích kịch bản dựa trên mô hình ngôn ngữ lớn. Phía máy chủ dùng FastAPI, giao diện người dùng dùng ReactJS, cơ sở dữ liệu MySQL 8.0. Mô hình cơ sở VieNeu-TTS được giữ đóng băng trong suốt quá trình huấn luyện Adapter.
+Quy trình nghiên cứu
+Quy trình nghiên cứu được triển khai tuần tự qua 07 bước chính:
+
+Hình 3.3: Quy trình nghiên cứu tổng quát
+Bước 1: Thu thập và tiền xử lý dữ liệu: Thu thập 6 bộ dữ liệu gồm VieNeu-TTS-140h   (tiếng Việt, mô hình cơ sở chuyển văn bản thành giọng nói), RAVDESS, TESS, CREMA-D, SAVEE và ESD (chỉ lấy phần tiếng Anh, Speaker 0011–0020, loại bỏ Speaker 0001–0010 tiếng Trung). Chuẩn hóa toàn bộ audio về 24kHz mono, trích xuất phổ Mel 80 băng tần và xây dựng CSV metadata nhãn cảm xúc × intensity × gender cho 5 bộ tiếng Anh
+Bước 2: Phân tách thuộc tính Giới tính và Cường độ cảm xúc: Parse nhãn intensity từ filename RAVDESS (01=nhẹ, 02=mạnh); phân loại gender theo Actor ID lẻ/chẵn (RAVDESS, CREMA-D); SAVEE: toàn bộ là giọng nam tiếng Anh; TESS: toàn bộ là giọng nữ tiếng Anh; ESD: lọc speaker 0011–0020 (tiếng Anh), nam={0011–0014, 0019, 0020}, nữ={0015–0018}, bỏ 0001–0010 (tiếng Trung); ghép thêm cột intensity, gender vào metadata CSV để mô hình ngôn ngữ lớn và Emotion Adapter có thể điều kiện hóa theo 3 trục: emotion × intensity × gender
+Bước 3: Thiết kế kiến trúc mô hình: Lập trình lớp nén cổ chai thông tin biến phân, khối điều hòa Style Adapter và mạng Discriminator bằng PyTorch.
+Bước 4: Huấn luyện mô hình: Tiến hành huấn luyện 2 giai đoạn: Giai đoạn 1 huấn luyện mất mát phân loại + mất mát cổ chai thông tin (45 epochs); Giai đoạn 2 mở băng Discriminator để huấn luyện mất mát đối kháng.
+Bước 5: Tích hợp hệ thống: Kết nối Emotion Adapter vào VieNeu-TTS mô hình cơ sở, phát triển API Backend bằng FastAPI và tích hợp mô-đun mô hình ngôn ngữ lớn phân tích văn bản kịch bản.
+Bước 6: Đo đạc và khảo sát: Tiến hành đo đạc các chỉ số MCD, độ tương đồng người nói và tổ chức đánh giá MOS với 20 người nghe.
+Bước 7: Tổng hợp số liệu và viết báo cáo: Phân tích dữ liệu thống kê, hoàn thiện luận văn và chuẩn bị đóng bìa báo cáo.
+Phương pháp phân tích dữ liệu
+Số liệu đo đạc khách quan và chủ quan được phân tích thống kê thông qua phần mềm Python sử dụng thư viện Pandas và SciPy. Đề tài áp dụng kiểm định giả thuyết thống kê t-test hoặc ANOVA một chiều để so sánh sự khác biệt có ý nghĩa thống kê giữa điểm MOS của ba hệ thống (hệ thống cơ sở, chỉ cổ chai thông tin, và hệ thống đề xuất đầy đủ). Biểu đồ phân phối F₀ và phổ Mel được vẽ để trực quan hóa sự khác biệt về dải tần số cảm xúc giữa các mô hình. Ngoài ra, ma trận nhầm lẫn (ma trận nhầm lẫn) của phân loại cảm xúc cũng được tính toán để đánh giá khả năng phân biệt các trạng thái cảm xúc khác nhau của hệ thống.
+Đạo đức trong nghiên cứu
+Theo các quy định hiện hành về đạo đức nghiên cứu, toàn bộ các bộ dữ liệu âm thanh sử dụng trong đề tài (VieNeu-TTS-140h, RAVDESS, TESS, CREMA-D, SAVEE và ESD) đều là các bộ dữ liệu công khai, được cấp phép sử dụng cho mục đích nghiên cứu học thuật phi thương mại. Hệ thống voice cloning chỉ phục vụ mục đích nghiên cứu và tự động hóa quy trình đọc sách nói. Đề tài tuyệt đối không sử dụng giọng nói của bất kỳ cá nhân thực tế nào mà không có sự đồng ý bằng văn bản nhằm tránh các rủi ro về mạo danh hay vi phạm bản quyền giọng nói. Các sinh viên tham gia khảo sát đánh giá MOS đều được thông báo rõ mục đích và tự nguyện tham gia.
+
+ DỰ KIẾN KẾT QUẢ
+
+Dự kiến kết quả Nội dung tương ứng Mục tiêu 1
+Kết quả thu thập bộ dữ liệu và huấn luyện Emotion Adapter
+Sau khi thu thập bộ dữ liệu tiếng Anh có cảm xúc từ các nguồn Crowd Sourced Emotional Multimodal Actors Dataset, RAVDESS Emotional speech audio, TESS Toronto emotional speech set, SAVEE Surrey Audio-Visual Expressed Emotion và ESD Emotional Speech Dataset (phần tiếng Anh) và VieNeu-TTS-140h  , dự kiến hệ thống sẽ hoàn thành pipeline tiền xử lý tự động để chuẩn hóa toàn bộ dữ liệu về định dạng thống nhất. Bộ Emotion Adapter tích hợp Cổ chai thông tin sẽ đạt được trạng thái hội tụ ổn định sau quá trình huấn luyện trên GPU.
+Các chỉ số đo đạc chất lượng âm thanh sinh ra
+Dự kiến kết quả đo đạc khách quan và chủ quan sẽ được sử dụng để so sánh hệ thống đề xuất với các hệ thống đối chứng (hệ thống cơ sở và chỉ dùng Cổ chai thông tin). Các chỉ số chính gồm độ méo phổ cepstral Mel (MCD), độ tương đồng người nói và điểm ý kiến trung bình (MOS).
+Dự kiến kết quả Nội dung tương ứng Mục tiêu 2
+Ứng dụng web quản trị kịch bản sách nói
+Dự kiến xây dựng hoàn chỉnh ứng dụng web chạy Frontend bằng ReactJS giao diện quản trị kịch bản và Backend bằng FastAPI cung cấp API tổng hợp giọng nói thời gian thực. Mô-đun mô hình ngôn ngữ lớn phân tích văn bản tự động gán nhân vật và cảm xúc và mô-đun tổng hợp giọng nói tiếng Việt đa nhân vật biểu cảm sẽ được tích hợp hoàn chỉnh.
+Các chỉ số đo đạc chất lượng âm thanh sinh ra (MCD, điểm MOS)
+Dự kiến hệ thống sẽ được đánh giá thông qua điểm ý kiến trung bình (MOS) về độ tự nhiên và mức độ biểu cảm, cùng chỉ số độ méo phổ cepstral Mel (MCD) để kiểm tra chất lượng phổ âm thanh. Mục tiêu hướng tới là đạt chất lượng giọng nói tiếng Việt có biểu cảm tự nhiên và giữ vững tính nhất quán âm sắc nhân vật.
+Dự kiến kết quả Nội dung tương ứng Mục tiêu 3
+Ứng dụng hỗ trợ chuyển văn bản thành giọng nói tiếng Việt có cảm xúc phục vụ sách nói được xây dựng hoàn chỉnh dưới dạng hệ thống web. Hệ thống tích hợp module phân tích kịch bản, Emotion Adapter điều khiển biểu cảm và mô hình cơ sở VieNeu-TTS tổng hợp âm thanh đa nhân vật. Kết quả đầu ra dự kiến gồm giao diện quản trị kịch bản, API tổng hợp giọng nói và bộ số liệu đánh giá chất lượng (MCD, độ tương đồng người nói, MOS) để minh chứng tính khả thi của giải pháp trong điều kiện tài nguyên hạn chế.
+
+KẾ HOẠCH THỰC HIỆN
+
+Nhân lực thực hiện
+Sinh viên thực hiện: Nguyễn Tấn Đức (MSSV: 2311110116), chịu trách nhiệm toàn bộ việc nghiên cứu lý thuyết, lập trình mô hình học sâu Emotion Adapter, thiết kế cơ sở dữ liệu, xây dựng Backend API (FastAPI) và Frontend Dashboard (ReactJS), thực hiện thực nghiệm đánh giá và viết báo cáo khóa luận.
+Giảng viên hướng dẫn: Th.S Hoàng Ngọc Long, chịu trách nhiệm định hướng nghiên cứu lý thuyết, kiểm tra phương pháp thực nghiệm và sửa bản thảo báo cáo.
+Phương tiện thực hiện
+Đề tài thực hiện trên laptop cá nhân.
+Công cụ phần mềm: Ngôn ngữ lập trình Python 3.11, JavaScript/TypeScript. Các framework: PyTorch 2.x, Hugging Face Transformers (mô hình ngôn ngữ lớn), FastAPI, ReactJS, MySQL 8.0. Công cụ quản lý: Git/GitHub, Jupyter Notebook, VSCode. Thư viện: librosa (xử lý audio), torchaudio, scikit-learn, pandas, SciPy.
+Dự trù kinh phí thực hiện
+Khóa luận không phát sinh kinh phí, được thực hiện hoàn toàn trên thiết bị cá nhân của sinh viên.
+Thời gian biểu các hoạt động 
+Để đảm bảo tiến độ thực hiện đề tài trong thời gian sáu tháng, các công việc được chia thành sáu giai đoạn liên tiếp với mục tiêu và sản phẩm đầu ra rõ ràng. Bảng dưới đây trình bày chi tiết từng giai đoạn, thời gian thực hiện, nội dung công việc chính và kết quả đầu ra dự kiến, giúp theo dõi và điều chỉnh kịp thời khi cần thiết.
+Bảng 5.1: Lộ trình thực hiện đề tài trong 6 tháng
+Dự trù những khó khăn và cách giải quyết
+Trong quá trình thực hiện đề tài, một số khó khăn kỹ thuật và tài nguyên có thể phát sinh do giới hạn phần cứng và đặc thù của bài toán chuyển giao cảm xúc chéo ngôn ngữ. Bảng dưới đây tổng hợp các khó khăn dự kiến cùng hướng giải quyết tương ứng, nhằm chủ động phòng ngừa và xử lý kịp thời khi gặp sự cố.
+Bảng 5.2: Dự trù những khó khăn và cách giải quyết
+
+
+TÀI LIỆU THAM KHẢO
+Tiếng Việt
+[5] N. N. B. Phạm và các cộng sự (2024), "VieNeu: A High-Quality Vietnamese Dataset for Neutral TTS Synthesis", Hugging Face Repository & Open-source Speech Corpus, URL: https://huggingface.co/datasets/vieneu-tts.
+[6] H. T. Từ, V. T. Phan, D. T. Lại, T. T. T. Nguyễn (2023), "Mispronunciation detection and diagnosis model for tonal language, applied to Vietnamese", Proceedings of INTERSPEECH 2023, pp. 4504-4508, Dublin, Ireland.
+[11] V. L. Trịnh, T. T. T. Nguyễn, N. T. Phạm, T. T. Vũ (2020), "Xây dựng cơ sở dữ liệu và đánh giá chất lượng hệ thống TTS tiếng Việt", Tạp chí Công nghệ Thông tin và Truyền thông.
+[12] N. H. N. Huỳnh, H. N. Đặng, N. S. Nguyễn, V. Nguyễn (2025), "Flamed-TTS: Flow Matching Attention-Free Models for Efficient Generating and Dynamic Pacing Zero-shot Text-to-Speech", Proceedings of INTERSPEECH 2025, Rotterdam, The Netherlands.
+Tiếng Anh
+[1] Y. Wang, D. Stanton, Y. Zhang, R. J. Skerry-Ryan, E. Battenberg, J. Shor, Y. Xiao, F. Ren, R. A. Saurous (2018), "Style Tokens: Unsupervised Style Modeling, Control and Transfer in End-to-End Speech Synthesis", Proceedings of the 35th International Conference on Machine Learning (ICML), pp. 5180-5189, Stockholm, Sweden.
+[2] C. Du, Y. Guo, X. Chen, K. Yu (2024), "CosyVoice: A Scalable Multilingual Zero-shot Text-to-Speech Synthesizer based on Flow Matching", arXiv preprint arXiv:2407.05407, Ithaca, NY.
+[3] Y. Li, J. Cong, L. Dai, X. Liu (2023), "StyleTTS 2: Towards Human-Level Text-to-Speech with Style Diffusion and Adversarial Training with Large Speech Language Models", Advances in Neural Information Processing Systems (NeurIPS), New Orleans, LA, USA.
+[4] J. Kong, J. Kim, J. Bae (2020), "HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis", Advances in Neural Information Processing Systems (NeurIPS), pp. 17022-17033, Vancouver, BC, Canada.
+[7] B. Elizalde, S. Deshmukh, M. Alminaei, H. Wang (2023), "CLAP: Contrastive Language-Audio Pretraining for General Audio Representations", IEEE/ACM Transactions on Audio, Speech, and Language Processing, Piscataway, NJ.
+[8] J. Shen, R. Pang, R. J. Weiss, M. Nguyen, T. C. Nguyen, A. Bapna, P. Steiner, Y. Zhang, Y. Wu (2018), "Natural TTS synthesis by conditioning WaveNet on Mel-spectrogram predictions", Proceedings of IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pp. 4779-4783, Calgary, AB, Canada.
+[9] Y. Ren, C. Hu, X. Tan, T. Qin, S. Zhao, Z. Zhao, T. Y. Liu (2021), "FastSpeech 2: Fast and High-Quality End-to-End Text to Speech", Proceedings of the International Conference on Learning Representations (ICLR), Vienna, Austria.
+[10] A. A. Alemi, I. Fischer, J. V. Dillon, K. Murphy (2017), "Deep Variational Information Bottleneck", Proceedings of the International Conference on Learning Representations (ICLR), Toulon, France.
+[13] P. Taylor (2009), TTS Synthesis, Cambridge University Press, Cambridge, UK.
+[14] A. v. d. Oord, S. Dieleman, H. Zen, K. Simonyan, O. Vinyals, A. Graves, N. Kalchbrenner, A. Senior, K. Kavukcuoglu (2016), "WaveNet: A generative model for raw audio", arXiv preprint arXiv:1609.03499, Ithaca, NY.
+[15] S. R. Livingstone, F. A. Russo (2018), "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions of emotion", PLOS ONE, vol. 13, no. 5, pp. e0196391, San Francisco, CA.
+[16] K. Dupuis, M. K. Pichora-Fuller (2010), "Toronto Emotional Speech Set (TESS)", University of Toronto, Department of Psychology, Toronto, ON, Canada. URL: https://tspace.library.utoronto.ca.
+[17] H. Cao, D. G. Cooper, M. K. Keutmann, R. C. Gur, A. Nenkova, R. Verma (2014), "CREMA-D: Crowd-sourced Emotional Multimodal Actors Dataset", IEEE Transactions on Affective Computing, vol. 5, no. 4, pp. 377-390, Piscataway, NJ.
+[18] P. Jackson, S. Haq (2014), "Surrey Audio-Visual Expressed Emotion (SAVEE) Database", University of Surrey, Guildford, UK. URL: http://personal.ee.surrey.ac.uk/Personal/P.Jackson/SAVEE/.
+[19] K. Zhou, B. Sisman, R. Liu, H. Li (2022), "Emotional Voice Conversion: Theory, Databases and ESD", Speech Communication, vol. 137, pp. 1-18, Amsterdam, The Netherlands.
+
+Chữ viết tắt | Thuật ngữ đầy đủ (Tiếng Anh) | Ý nghĩa tiếng Việt
+TTS | Text-to-Speech | Chuyển đổi văn bản thành giọng nói
+AR | Autoregressive | Tự hồi quy
+NAR | Non-Autoregressive | Không tự hồi quy
+IB | Information Bottleneck | Cổ chai thông tin
+CLAP | Contrastive Language-Audio Pretraining | Học tương phản Ngôn ngữ - Âm thanh
+GAN | Generative Adversarial Network | Mạng đối sinh
+MCD | Mel Cepstral Distortion | Độ méo phổ cepstral Mel
+MOS | Mean Opinion Score | Điểm ý kiến trung bình
+RTF | Real-Time Factor | Hệ số thời gian thực
+VRAM | Video Random Access Memory | Bộ nhớ card đồ họa
+API | Application Programming Interface | Giao diện lập trình ứng dụng
+G2P | Grapheme-to-Phoneme | Chuyển đổi chữ viết sang âm vị
+STFT | Short-Time Fourier Transform | Biến đổi Fourier thời gian ngắn
+STT | Tiêu chí so sánh | Mô hình AR (Tacotron 2) | Mô hình NAR (FastSpeech 2) | Kiến trúc Lai (đề xuất)
+1 | Tốc độ suy luận | Chậm (sinh tuần tự) | Rất nhanh (sinh song song) | Nhanh (kết hợp)
+2 | Chất lượng đặc trưng ngôn ngữ | Tự nhiên, phong phú | Phẳng, đơn điệu | Tự nhiên, linh hoạt
+3 | Độ ổn định | Thấp (lỗi attention) | Rất cao | Cao
+4 | Khả năng biểu cảm | Tốt | Hạn chế | Rất tốt (CLAP + Cổ chai thông tin)
+5 | Yêu cầu tài nguyên | Trung bình | Thấp | Trung bình - Cao
+STT | Công trình | Năm | Điểm mạnh | Hạn chế | Khoảng trống
+1 | Tacotron 2 (Shen ) | 2018 | đặc trưng ngôn ngữ tự nhiên | Chậm, lỗi attention | Không hỗ trợ biểu cảm
+2 | FastSpeech 2 (Ren ) | 2020 | Nhanh, ổn định | đặc trưng ngôn ngữ phẳng | Không điều khiển cảm xúc
+3 | HiFi-GAN (Kong) | 2020 | Vocoder chất lượng cao | Chỉ là vocoder | Không có mô hình âm học
+4 | Deep VIB (Alemi ) | 2016 | Nén đặc trưng hiệu quả | Lý thuyết thuần túy | Chưa áp dụng
+5 | CLAP (Elizalde ) | 2023 | Liên kết audio-text | Chưa tích hợp | Chưa có Adapter chuyên biệt
+6 | StyleTTS 2 (Li) | 2023 | Tiệm cận giọng người | Chưa hỗ trợ tiếng Việt | Chưa có cổ chai thông tin chống rò rỉ âm sắc
+7 | CosyVoice (Du ) | 2024 | Đa ngôn ngữ nhân bản giọng | Tài nguyên lớn | Chưa tối ưu Edge AI
+8 | Flamed-TTS (Huỳnh ) | 2025 | Nhân bản giọng nhanh | Chưa có cảm xúc | Chưa có Emotion Adapter
+STT | Giai đoạn | Thời gian | Nội dung công việc chính | Kết quả đầu ra
+1 | Giai đoạn 1 | Tuần 1–4 13/07–09/08/2026 | • Nghiên cứu lý thuyết: CLAP, cổ chai thông tin biến phân, VieNeu-TTS • Thiết lập môi trường: Python 3.11, PyTorch, CUDA • Thu thập & tiền xử lý 5 bộ dữ liệu EN: RAVDESS, TESS, CREMA-D, SAVEE, ESD (lọc Speaker 0011–0020, bỏ ZH) • Parse nhãn intensity (01=nhẹ, 02=mạnh) và gender | Môi trường sẵn sàng; 5 bộ dữ liệu EN đã chuẩn hóa và có nhãn intensity + gender
+2 | Giai đoạn 2 | Tuần 5–10 10/08–20/09/2026 | • Thiết kế cổ chai thông tin biến phân (VIB) • Xây dựng Emotion Adapter v2 (Emotion/Intensity/Gender Head) • Tích hợp mạng phân biệt đối kháng • Tích hợp câu mô tả văn bản (CLAP nhánh văn bản) • Huấn luyện giai đoạn 1: Classification + mất mát cổ chai thông tin | Module Emotion Adapter v2 đầy đủ: CLAP → Cổ chai thông tin biến phân → 3 Head; hội tụ ổn định trên RTX 2050
+3 | Giai đoạn 3 | Tuần 11–16 21/09–01/11/2026 | • Tích hợp Adapter vào VieNeu-TTS (đóng băng) • Xây dựng mô hình ngôn ngữ lớn (module phân tích kịch bản) • Huấn luyện mô hình ngôn ngữ lớn: NER + phân loại cảm xúc đa nhãn • Huấn luyện giai đoạn 2: mở mất mát đối kháng • Kiểm tra rò rỉ âm sắc & san phẳng thanh điệu | Hệ thống chuyển văn bản thành giọng nói cảm xúc hoàn chỉnh; mô hình ngôn ngữ lớn đạt F1 chấp nhận được; không rò rỉ âm sắc
+4 | Giai đoạn 4 | Tuần 17–21 02/11–06/12/2026 | • Backend API bằng FastAPI (pipeline module phân tích kịch bản + VieNeu-TTS) • Frontend Dashboard ReactJS (EmoVoice Studio) • Cơ sở dữ liệu MySQL 8.0 (kịch bản, nhân vật, session) • Tối ưu pipeline song song mô hình ngôn ngữ lớn & VieNeu-TTS trên 4GB VRAM • Kiểm thử đầu-cuối (đầu-cuối) toàn bộ pipeline | EmoVoice Studio hoàn chỉnh: mô hình ngôn ngữ lớn phân tích kịch bản → Adapter → Chuyển văn bản thành giọng nói đa nhân vật
+5 | Giai đoạn 5 | Tuần 22–26 07/12/2026–11/01/2027 | • Đo đạc MCD, độ tương đồng người nói (Cosine) • Khảo sát MOS với 20 người nghe độc lập • Phân tích thống kê: t-test / ANOVA • Viết báo cáo khóa luận tốt nghiệp | Số liệu đánh giá đầy đủ (MCD, độ tương đồng người nói, MOS); bản thảo báo cáo hoàn chỉnh
+6 | Giai đoạn 6 | Tuần 27–29 12/01–25/01/2027 | • Chỉnh sửa báo cáo theo nhận xét GVHD • In ấn và đóng bìa quyển khóa luận • Thiết kế slide thuyết trình bảo vệ (25–30 slides) • Quay video demo sản phẩm | Nộp quyển khóa luận; bảo vệ khóa luận trước Hội đồng 25/01/2027
+STT | Bộ dữ liệu | Ngôn ngữ | Số lượng mẫu | Số diễn giả | Cảm xúc | Vai trò
+1 | VieNeu-TTS-140h | Tiếng Việt | 140 giờ | Đa diễn giả | Trung tính | Mô hình cơ sở chuyển văn bản thành giọng nói
+2 | RAVDESS | Tiếng Anh | 7.300 tệp | 24 diễn viên | 8 cảm xúc | Huấn luyện Emotion Encoder
+3 | TESS | Tiếng Anh | 2.800 tệp | 2 nữ | 7 cảm xúc | Huấn luyện Emotion Encoder
+4 | CREMA-D | Tiếng Anh | 7.442 tệp | 91 diễn viên | 6 cảm xúc | Huấn luyện Emotion Encoder
+5 | SAVEE | Tiếng Anh | 480 tệp | 4 diễn viên nam | 7 cảm xúc | Huấn luyện Emotion Encoder (chỉ giọng nam)
+6 | ESD (English) | Tiếng Anh (lọc Speaker 0011–0020) | ~1.000 tệp | 10 diễn giả EN (Nam: 0011-0014,0019,0020 Nữ: 0015-0018) | 5 cảm xúc | Huấn luyện Emotion Encoder (lọc EN, bỏ ZH 0001-0010)
+STT | Giai đoạn | Thời gian | Nội dung công việc chính | Kết quả đầu ra
+1 | Giai đoạn 1 | Tuần 1–4 (13/07 – 09/08/2026) | 1. Nghiên cứu lý thuyết: CLAP, cổ chai thông tin biến phân, Tacotron 2, FastSpeech 2, StyleTTS 2, CosyVoice 2. Thiết lập môi trường: Python 3.11, PyTorch 2.x, CUDA 3. Thu thập & tiền xử lý dữ liệu RAVDESS/TESS/CREMA-D 4. Parse nhãn intensity (01=nhẹ, 02=mạnh) & gender từ RAVDESS 5. Trích xuất CLAP embedding thử nghiệm. | Môi trường cài đặt sẵn sàng; bộ dữ liệu đã chuẩn hóa và có nhãn intensity + gender; CLAP embedding pipeline chạy được.
+2 | Giai đoạn 2 | Tuần 5–10 (10/08 – 20/09/2026) | 1. Thiết kế và lập trình cổ chai thông tin biến phân layer. 2. Xây dựng Emotion Adapter (cổ chai thông tin + mất mát phân loại). 3. Tích hợp mạng phân biệt đối kháng. 4. Tích hợp câu mô tả văn bản (CLAP nhánh văn bản). 5. Huấn luyện thử nghiệm giai đoạn 1 (Classification + mất mát cổ chai thông tin). | Module Emotion Adapter đầy đủ: CLAP → Cổ chai thông tin biến phân → Adapter; huấn luyện hội tụ ổn định trên GPU RTX 2050.
+3 | Giai đoạn 3 | Tuần 11–16 (21/09 – 01/11/2026) | 1. Tích hợp Emotion Adapter vào VieNeu-TTS (đóng băng). 2. Xây dựng mô hình ngôn ngữ lớn (LLM) làm module phân tích kịch bản. 3. Huấn luyện mô hình ngôn ngữ lớn: NER nhận diện nhân vật + phân loại cảm xúc đa nhãn (7 nhãn) + dự đoán cường độ. 4. Huấn luyện giai đoạn 2 Emotion Adapter (mở mất mát đối kháng). 5. Kiểm tra hiện tượng rò rỉ âm sắc và san phẳng thanh điệu; tinh chỉnh siêu tham số. | Hệ thống chuyển văn bản thành giọng nói tiếng Việt có cảm xúc hoàn chỉnh; mô hình ngôn ngữ lớn nhận diện đúng nhân vật và cảm xúc với F1 đạt mức chấp nhận được; không rò rỉ âm sắc người nói mẫu.
+4 | Giai đoạn 4 | Tuần 17–21 (02/11 – 06/12/2026) | 1. Xây dựng Backend API bằng FastAPI (inference pipeline tích hợp module phân tích kịch bản + VieNeu-TTS). 2. Phát triển Frontend Dashboard bằng ReactJS (EmoVoice Studio). 3. Thiết kế cơ sở dữ liệu MySQL 8.0 (kịch bản, nhân vật, session). 4. Tối ưu hóa pipeline suy luận song song mô hình ngôn ngữ lớn và VieNeu-TTS trên 4GB VRAM. 5. Kiểm thử đầu-cuối toàn bộ pipeline. | Ứng dụng web EmoVoice Studio chạy hoàn chỉnh: mô hình ngôn ngữ lớn phân tích kịch bản → Emotion Adapter điều khiển → tổng hợp giọng nói đa nhân vật.
+5 | Giai đoạn 5 | Tuần 22–26 (07/12/2026 – 11/01/2027) | 1. Đo đạc chỉ số khách quan: MCD, độ tương đồng người nói (Cosine). 2. Tổ chức khảo sát với 20 người nghe. 3. Phân tích thống kê: t-test / ANOVA. 4. Viết báo cáo khóa luận tốt nghiệp. 5. Gặp GVHD góp ý và chỉnh sửa bản thảo. | Bộ số liệu đánh giá đầy đủ, bản thảo báo cáo hoàn chỉnh.
+6 | Giai đoạn 6 | Tuần 27–29 (12/01 – 25/01/2027) | 1. Chỉnh sửa báo cáo theo nhận xét GVHD; 2. In ấn và đóng bìa quyển khóa luận; 3. Thiết kế slide thuyết trình bảo vệ (25-30 slides); 4. Quay video demo hệ thống EmoVoice Studio; 5. Luyện tập thuyết trình và chuẩn bị trả lời phản biện. | Nộp quyển khóa luận; bảo vệ khóa luận trước Hội đồng ngày 25/01/2027.
+STT | Khó khăn | Mô tả | Cách giải quyết
+1 | Huấn luyện đối kháng không ổn định | Dễ gặp mất ổn định hoặc sụp đổ mode (sụp đổ chế độ) | Huấn luyện theo giai đoạn, đóng băng Discriminator 30 epochs đầu
+2 | Tràn bộ nhớ GPU (tràn bộ nhớ) | GPU 4GB VRAM dễ tràn khi nạp nhiều mô hình lớn | Dùng mô hình ngôn ngữ tiền huấn luyện làm module phân tích kịch bản
+3 | San phẳng thanh điệu tiếng Việt | Áp cảm xúc mạnh từ tiếng Anh có thể làm mất thanh điệu | Giới hạn biên độ vector phong cách + ràng buộc F₀

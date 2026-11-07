@@ -1,0 +1,1612 @@
+{
+  "Minh Quân": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 87.46,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 82.11,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 86.71,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 96.08,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 88.39,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 82.47,
+        "cer_percent": 7.55,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 93.78,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Minh Đức": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 90.82,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 86.03,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 99.81,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 92.92,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 30.02,
+        "cer_percent": 89.09,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 87.75,
+        "cer_percent": 7.55,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 97.99,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Phạm Tuyên": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Deep Bass",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 80.83,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.3,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 79.7,
+        "cer_percent": 2.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.2,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 88.7,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.15,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 82.28,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.38,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 87.36,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 80.18,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 88.76,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      }
+    }
+  },
+  "Thái Sơn": {
+    "gender": "male",
+    "region": "Nam",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 74.18,
+        "cer_percent": 16.98,
+        "grade": "NEEDS_TUNING"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 22.66,
+        "cer_percent": 96.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 87.03,
+        "cer_percent": 6.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 84.39,
+        "cer_percent": 2.08,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 81.58,
+        "cer_percent": 1.82,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 85.21,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 94.21,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Xuân Vĩnh": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Deep Bass",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 76.79,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.3,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 73.99,
+        "cer_percent": 2.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.2,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 25.18,
+        "cer_percent": 94.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.15,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 27.95,
+        "cer_percent": 89.58,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.38,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 77.55,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 36.36,
+        "cer_percent": 54.72,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 84.79,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      }
+    }
+  },
+  "Thanh Bình": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 82.83,
+        "cer_percent": 20.75,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 28.11,
+        "cer_percent": 96.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 33.09,
+        "cer_percent": 84.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 77.9,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 97.45,
+        "cer_percent": 3.64,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 80.0,
+        "cer_percent": 13.21,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 26.18,
+        "cer_percent": 58.18,
+        "grade": "REJECT_TRUNCATED"
+      }
+    }
+  },
+  "Trúc Ly": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 58.96,
+        "cer_percent": 47.17,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 41.23,
+        "cer_percent": 62.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 98.94,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 85.24,
+        "cer_percent": 2.08,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 40.51,
+        "cer_percent": 89.09,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 93.91,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 71.2,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      }
+    }
+  },
+  "Ngọc Linh": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Melodic Mezzo-Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.45,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 87.58,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 79.35,
+        "cer_percent": 4.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.3,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 88.49,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.25,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 86.7,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.48,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 91.34,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.32,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 80.04,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 97.27,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Đoan Trang": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 96.13,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 85.45,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 98.04,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 30.32,
+        "cer_percent": 75.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 51.88,
+        "cer_percent": 94.55,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 90.71,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 95.52,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Mai Anh": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 100.0,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 88.54,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 95.61,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 99.09,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 89.86,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 90.64,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 91.38,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Thục Đoan": {
+    "gender": "female",
+    "region": "Nam",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 94.72,
+        "cer_percent": 7.55,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 93.24,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 95.01,
+        "cer_percent": 4.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 99.31,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 35.67,
+        "cer_percent": 89.09,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 94.49,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 78.8,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      }
+    }
+  },
+  "Minh Triết": {
+    "gender": "male",
+    "region": "Nam",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 80.82,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 80.41,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 79.85,
+        "cer_percent": 6.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 76.13,
+        "cer_percent": 6.25,
+        "grade": "NEEDS_TUNING"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 78.78,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 80.02,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 72.78,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      }
+    }
+  },
+  "Thùy Dung": {
+    "gender": "female",
+    "region": "Nam",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 98.68,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 85.71,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 90.9,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 99.6,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 87.7,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 84.43,
+        "cer_percent": 7.55,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 75.37,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      }
+    }
+  },
+  "Quang Sơn": {
+    "gender": "male",
+    "region": "Nam",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 38.74,
+        "cer_percent": 50.94,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 83.8,
+        "cer_percent": 4.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 83.54,
+        "cer_percent": 18.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 45.28,
+        "cer_percent": 83.33,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 51.88,
+        "cer_percent": 92.73,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 46.03,
+        "cer_percent": 60.38,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 53.25,
+        "cer_percent": 54.55,
+        "grade": "REJECT_TRUNCATED"
+      }
+    }
+  },
+  "Ngọc Trân": {
+    "gender": "female",
+    "region": "Trung",
+    "archetype": "Melodic Mezzo-Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.45,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 81.38,
+        "cer_percent": 11.32,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 30.05,
+        "cer_percent": 96.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.3,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 87.83,
+        "cer_percent": 2.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.25,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 30.23,
+        "cer_percent": 87.5,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.48,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 47.49,
+        "cer_percent": 89.09,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.32,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 88.81,
+        "cer_percent": 9.43,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 91.47,
+        "cer_percent": 10.91,
+        "grade": "GOOD_STABLE"
+      }
+    }
+  },
+  "Mỹ Duyên": {
+    "gender": "female",
+    "region": "Nam",
+    "archetype": "Bright High Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.38,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 85.47,
+        "cer_percent": 16.98,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 88.96,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 94.65,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 48.0,
+        "cer_percent": 81.25,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 97.27,
+        "cer_percent": 1.82,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 89.92,
+        "cer_percent": 7.55,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 72.96,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      }
+    }
+  },
+  "Quỳnh Anh": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Melodic Mezzo-Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.45,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 93.83,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 86.85,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.3,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 90.46,
+        "cer_percent": 12.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.25,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 91.43,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.48,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 95.69,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.32,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 93.96,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 94.95,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Đức Trí": {
+    "gender": "male",
+    "region": "Nam",
+    "archetype": "Deep Bass",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 39.38,
+        "cer_percent": 47.17,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.3,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 28.19,
+        "cer_percent": 96.0,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.2,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 88.94,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.15,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 30.32,
+        "cer_percent": 81.25,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.38,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 83.71,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 79.44,
+        "cer_percent": 3.77,
+        "grade": "NEEDS_TUNING"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 89.48,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      }
+    }
+  },
+  "Kim Thanh": {
+    "gender": "female",
+    "region": "Nam",
+    "archetype": "Melodic Mezzo-Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.45,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 58.92,
+        "cer_percent": 47.17,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 88.6,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.3,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 98.01,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.25,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 48.64,
+        "cer_percent": 81.25,
+        "grade": "REJECT_TRUNCATED"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.48,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 95.49,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.32,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 90.09,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 91.28,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Ngọc Huyền": {
+    "gender": "female",
+    "region": "Bắc",
+    "archetype": "Melodic Mezzo-Soprano",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.45,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 92.98,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 89.76,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.3,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 99.84,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.25,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 90.18,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.48,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 89.61,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.32,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 88.96,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 98.42,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Adam": {
+    "gender": "male",
+    "region": "Nam",
+    "archetype": "Deep Bass",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 82.79,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.3,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 79.06,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.2,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 80.54,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.15,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 80.59,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.38,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 79.45,
+        "cer_percent": 0.0,
+        "grade": "NEEDS_TUNING"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 75.24,
+        "cer_percent": 3.77,
+        "grade": "NEEDS_TUNING"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 93.42,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Mạnh Dũng": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Resonant Tenor",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.4,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 83.1,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 84.33,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 92.5,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.2,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 88.22,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.42,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 89.64,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.28,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 85.5,
+        "cer_percent": 3.77,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 97.02,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  },
+  "Anh Khôi": {
+    "gender": "male",
+    "region": "Bắc",
+    "archetype": "Deep Bass",
+    "emotions": {
+      "angry": {
+        "strength": 0.85,
+        "gain": 1.35,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 83.8,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "happy": {
+        "strength": 0.85,
+        "gain": 1.3,
+        "cfg_scale": 1.25,
+        "use_energy_envelope": true,
+        "caqs": 85.1,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "sad": {
+        "strength": 0.75,
+        "gain": 1.2,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 94.14,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      },
+      "fear": {
+        "strength": 0.8,
+        "gain": 1.15,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 84.86,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "surprise": {
+        "strength": 0.8,
+        "gain": 1.38,
+        "cfg_scale": 1.2,
+        "use_energy_envelope": true,
+        "caqs": 83.63,
+        "cer_percent": 0.0,
+        "grade": "GOOD_STABLE"
+      },
+      "disgust": {
+        "strength": 0.65,
+        "gain": 1.25,
+        "cfg_scale": 1.15,
+        "use_energy_envelope": true,
+        "caqs": 82.58,
+        "cer_percent": 5.66,
+        "grade": "GOOD_STABLE"
+      },
+      "neutral": {
+        "strength": 0.0,
+        "gain": 1.0,
+        "cfg_scale": 1.0,
+        "use_energy_envelope": false,
+        "caqs": 91.8,
+        "cer_percent": 0.0,
+        "grade": "MASTER_EXCELLENT"
+      }
+    }
+  }
+}

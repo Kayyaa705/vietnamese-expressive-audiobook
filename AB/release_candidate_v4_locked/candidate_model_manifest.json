@@ -1,0 +1,90 @@
+{
+  "release_metadata": {
+    "candidate_id": "VIENEU-TTS-EMOTION-V4-OFFICIAL-LOCK",
+    "release_version": "v4.0.0-candidate",
+    "status": "LOCKED",
+    "locking_date": "2026-10-30 18:19:11",
+    "roadmap_milestone": "Tuần 18 (09/11 - 15/11/2026) - Hoàn thành sớm Tuần 16",
+    "target_academic_objective": "KQ2MT2 & KQ1MT1",
+    "author": "Trần Tấn Đức",
+    "institution": "Khoa Khoa học & Kỹ thuật Máy tính - ĐH Bách Khoa ĐHQG-HCM",
+    "hardware_verified": "NVIDIA GeForce RTX 2050 (4GB VRAM) Laptop GPU"
+  },
+  "locked_architecture_specification": {
+    "backbone_tts": "VieNeu-TTS-v3-Turbo (pnnbao-ump) + MOSS Audio Codec (12Hz/24kHz)",
+    "context_extractor_llm": "Qwen2.5-0.5B-Instruct + LoRA Fine-Tuned (Rank 16, Alpha 32)",
+    "emotion_adapter": "TemporalSemanticFiLM (7-dim modulation into 512-d semantic backbone)",
+    "tone_disentanglement_head": "VietnameseEmotionContrastiveHead (1024-d -> 256-d hypersphere, tau=0.08, SupCon)",
+    "speaker_bias_elimination": "Pure Orthogonal FiLM Projection (Mean emotion vector subtraction)",
+    "prosodic_steering": "Contextual Prosodic Punctuation Steering (Hesitation '...', Exclamation '!', '?!')",
+    "gain_matrix": "Voice-Specific Archetype Calibration (Resonant Tenor, Soprano: 1.35 - 1.45)",
+    "decoding_temperature": "Optimal T=0.40 (Neutral) to T=0.46-0.50 (High Arousal)",
+    "time_stretch_dsp": "DISABLED (1.0x native AR decoding to prevent phase vocoder timbre drift)"
+  },
+  "empirical_validation_summary": {
+    "ablation_rank": "V4 - Proposed Full Architecture (Rank #1)",
+    "emotion_accuracy_vietnamese": "42.86% on unseen master test set (vs V0 baseline 14.29%)",
+    "asr_cer_average": "3.55% across 14 master expressive samples",
+    "asr_perfect_zero_cer_ratio": "50.0% (7/14 samples achieving absolute 0.00% CER)",
+    "pitch_variation_increase": "+10.3% F0 Std (43.5 -> 48.0 Hz) and +6.7% F0 Range",
+    "real_time_factor_rtf": "1.128 on RTX 2050 GPU"
+  },
+  "checkpoint_inventory": [
+    {
+      "component": "Temporal Semantic FiLM Adapter (Best Adversarial)",
+      "relative_path": "checkpoints/pilot_adversarial_temporal_best.pt",
+      "size_bytes": 10268867,
+      "size_formatted": "9.79 MB",
+      "sha256": "b035622cbaede1275cf196054e8798e4e924ae694c8040ed7c22cf07065980ad"
+    },
+    {
+      "component": "Vietnamese Emotion Contrastive Projection Head",
+      "relative_path": "checkpoints/vietnamese_emotion_contrastive_head.pt",
+      "size_bytes": 3831657,
+      "size_formatted": "3.65 MB",
+      "sha256": "123ffbee277fc327db5e2c27183d23b0ddd2329812084b24e4b0a2167e52b764"
+    },
+    {
+      "component": "Voice Archetype Calibration & Punctuation Rules",
+      "relative_path": "configs/voice_archetype_calibration.json",
+      "size_bytes": 10459,
+      "size_formatted": "10.21 KB",
+      "sha256": "710061b9d8f374c4e00c4f44545e09d4fc2dff946fdb85e33f668d8c43182d42"
+    },
+    {
+      "component": "Unified Pipeline Configuration",
+      "relative_path": "configs/config.json",
+      "size_bytes": 10984,
+      "size_formatted": "10.73 KB",
+      "sha256": "0108695a481bbfbdb2b8eeda2c3ae491ed95f6df3e2ea041a7e910df281fa5dc"
+    },
+    {
+      "component": "Qwen LoRA Adapter Config",
+      "relative_path": "checkpoints/qwen_emotion_lora/adapter_config.json",
+      "size_bytes": 1249,
+      "size_formatted": "1.22 KB",
+      "sha256": "a0c5453e706958ecce69692ee5e79ae6bba239ed1df5cc19076be4611ea19af6"
+    },
+    {
+      "component": "Qwen LoRA Adapter Weights",
+      "relative_path": "checkpoints/qwen_emotion_lora/adapter_model.safetensors",
+      "size_bytes": 35237104,
+      "size_formatted": "33.60 MB",
+      "sha256": "b9ed794759483bd66ac43800c95349f757d0f0e58bab82a60878721a048e1156"
+    },
+    {
+      "component": "Qwen LoRA Tokenizer Config",
+      "relative_path": "checkpoints/qwen_emotion_lora/tokenizer_config.json",
+      "size_bytes": 722,
+      "size_formatted": "0.71 KB",
+      "sha256": "b3d4aae9670f7c2de3e3b32675b0118e7e7b517544f5ab32efe04bd74f2238c1"
+    },
+    {
+      "component": "Qwen LoRA Tokenizer Definition",
+      "relative_path": "checkpoints/qwen_emotion_lora/tokenizer.json",
+      "size_bytes": 11421892,
+      "size_formatted": "10.89 MB",
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "syntax_cells": 26,
+  "changed_cells": [
+    1,
+    19,
+    21,
+    22,
+    23,
+    26
+  ],
+  "original_texts_exact": true,
+  "original_notebook_unchanged": true,
+  "tests": [
+    {
+      "variants": [
+        "baseline",
+        "clap_only",
+        "vib",
+        "single_adv",
+        "dual_adv"
+      ],
+      "cases": 168,
+      "files": 840,
+      "unique_conditions_per_variant": 152,
+      "mos_cases": 12,
+      "mos_audio": 60,
+      "status": "PASS"
+    },
+    {
+      "variants": [
+        "dual_adv"
+      ],
+      "cases": 168,
+      "files": 168,
+      "unique_conditions_per_variant": 152,
+      "mos_cases": 12,
+      "mos_audio": 12,
+      "status": "PASS"
+    },
+    {
+      "variants": [
+        "baseline"
+      ],
+      "cases": 168,
+      "files": 168,
+      "unique_conditions_per_variant": 152,
+      "mos_cases": 12,
+      "mos_audio": 12,
+      "status": "PASS"
+    }
+  ],
+  "real_training_or_synthesis_run": false
+}

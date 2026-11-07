@@ -1,0 +1,1491 @@
+{
+  "standard": "IEEE/ASA Octave Band Normalized Coherence Metric",
+  "summary_by_emotion": {
+    "neutral": {
+      "ncm_mean": 0.0692,
+      "ncm_std": 0.2071,
+      "interpretation": "Tốt"
+    },
+    "happy": {
+      "ncm_mean": 0.0399,
+      "ncm_std": 0.0753,
+      "interpretation": "Tốt"
+    },
+    "sad": {
+      "ncm_mean": 0.0297,
+      "ncm_std": 0.0742,
+      "interpretation": "Tốt"
+    },
+    "angry": {
+      "ncm_mean": 0.005,
+      "ncm_std": 0.0101,
+      "interpretation": "Tốt"
+    },
+    "fear": {
+      "ncm_mean": 0.0322,
+      "ncm_std": 0.0468,
+      "interpretation": "Tốt"
+    },
+    "disgust": {
+      "ncm_mean": 0.0088,
+      "ncm_std": 0.0157,
+      "interpretation": "Tốt"
+    },
+    "surprise": {
+      "ncm_mean": 0.0526,
+      "ncm_std": 0.0618,
+      "interpretation": "Tốt"
+    }
+  },
+  "detailed_metrics": [
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "angry",
+      "duration_s": 4.06,
+      "f0_mean_hz": 264.7,
+      "rms_energy": 0.1094,
+      "dynamic_range_db": 11.0,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "disgust",
+      "duration_s": 3.82,
+      "f0_mean_hz": 228.3,
+      "rms_energy": 0.0801,
+      "dynamic_range_db": 8.7,
+      "ncm_coherence_score": 0.0014
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "fear",
+      "duration_s": 0.31,
+      "f0_mean_hz": 180.0,
+      "rms_energy": 0.0024,
+      "dynamic_range_db": 10.4,
+      "ncm_coherence_score": 0.1797
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "happy",
+      "duration_s": 4.45,
+      "f0_mean_hz": 231.7,
+      "rms_energy": 0.0918,
+      "dynamic_range_db": 9.5,
+      "ncm_coherence_score": 0.0115
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "neutral",
+      "duration_s": 4.76,
+      "f0_mean_hz": 255.3,
+      "rms_energy": 0.0881,
+      "dynamic_range_db": 11.0,
+      "ncm_coherence_score": 1.0
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "sad",
+      "duration_s": 3.74,
+      "f0_mean_hz": 230.9,
+      "rms_energy": 0.0655,
+      "dynamic_range_db": 11.5,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Doan_Trang",
+      "emotion": "surprise",
+      "duration_s": 0.67,
+      "f0_mean_hz": 316.3,
+      "rms_energy": 0.0633,
+      "dynamic_range_db": 8.6,
+      "ncm_coherence_score": 0.1599
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "angry",
+      "duration_s": 4.06,
+      "f0_mean_hz": 237.7,
+      "rms_energy": 0.0922,
+      "dynamic_range_db": 12.0,
+      "ncm_coherence_score": 0.0041
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "disgust",
+      "duration_s": 4.28,
+      "f0_mean_hz": 204.3,
+      "rms_energy": 0.0779,
+      "dynamic_range_db": 10.4,
+      "ncm_coherence_score": 0.0251
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "fear",
+      "duration_s": 4.21,
+      "f0_mean_hz": 234.1,
+      "rms_energy": 0.0782,
+      "dynamic_range_db": 10.5,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "happy",
+      "duration_s": 3.84,
+      "f0_mean_hz": 202.0,
+      "rms_energy": 0.0926,
+      "dynamic_range_db": 11.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "neutral",
+      "duration_s": 4.19,
+      "f0_mean_hz": 218.6,
+      "rms_energy": 0.0803,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "sad",
+      "duration_s": 3.76,
+      "f0_mean_hz": 187.2,
+      "rms_energy": 0.063,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Bắc_female_Mai_Anh",
+      "emotion": "surprise",
+      "duration_s": 3.71,
+      "f0_mean_hz": 200.1,
+      "rms_energy": 0.1002,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0038
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "angry",
+      "duration_s": 4.14,
+      "f0_mean_hz": 233.3,
+      "rms_energy": 0.0907,
+      "dynamic_range_db": 10.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "disgust",
+      "duration_s": 3.68,
+      "f0_mean_hz": 209.4,
+      "rms_energy": 0.0821,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "fear",
+      "duration_s": 4.0,
+      "f0_mean_hz": 220.6,
+      "rms_energy": 0.0813,
+      "dynamic_range_db": 10.4,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "happy",
+      "duration_s": 3.75,
+      "f0_mean_hz": 193.5,
+      "rms_energy": 0.0907,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0005
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "neutral",
+      "duration_s": 3.8,
+      "f0_mean_hz": 211.3,
+      "rms_energy": 0.0848,
+      "dynamic_range_db": 8.4,
+      "ncm_coherence_score": 0.0005
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "sad",
+      "duration_s": 3.54,
+      "f0_mean_hz": 209.8,
+      "rms_energy": 0.0675,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.0351
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Huyen",
+      "emotion": "surprise",
+      "duration_s": 3.71,
+      "f0_mean_hz": 202.2,
+      "rms_energy": 0.1039,
+      "dynamic_range_db": 8.1,
+      "ncm_coherence_score": 0.0552
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "angry",
+      "duration_s": 4.35,
+      "f0_mean_hz": 224.4,
+      "rms_energy": 0.1057,
+      "dynamic_range_db": 10.9,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "disgust",
+      "duration_s": 3.84,
+      "f0_mean_hz": 203.0,
+      "rms_energy": 0.0783,
+      "dynamic_range_db": 9.9,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "fear",
+      "duration_s": 4.24,
+      "f0_mean_hz": 213.2,
+      "rms_energy": 0.0812,
+      "dynamic_range_db": 9.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "happy",
+      "duration_s": 3.41,
+      "f0_mean_hz": 207.0,
+      "rms_energy": 0.0974,
+      "dynamic_range_db": 7.6,
+      "ncm_coherence_score": 0.0185
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "neutral",
+      "duration_s": 4.0,
+      "f0_mean_hz": 210.7,
+      "rms_energy": 0.0911,
+      "dynamic_range_db": 9.1,
+      "ncm_coherence_score": 0.0131
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "sad",
+      "duration_s": 3.62,
+      "f0_mean_hz": 191.1,
+      "rms_energy": 0.0649,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.0088
+    },
+    {
+      "voice": "Bắc_female_Ngoc_Linh",
+      "emotion": "surprise",
+      "duration_s": 3.84,
+      "f0_mean_hz": 222.3,
+      "rms_energy": 0.0989,
+      "dynamic_range_db": 8.6,
+      "ncm_coherence_score": 0.02
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "angry",
+      "duration_s": 4.38,
+      "f0_mean_hz": 231.4,
+      "rms_energy": 0.08,
+      "dynamic_range_db": 13.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "disgust",
+      "duration_s": 4.18,
+      "f0_mean_hz": 220.6,
+      "rms_energy": 0.0805,
+      "dynamic_range_db": 10.7,
+      "ncm_coherence_score": 0.0006
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "fear",
+      "duration_s": 4.24,
+      "f0_mean_hz": 225.4,
+      "rms_energy": 0.0799,
+      "dynamic_range_db": 10.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "happy",
+      "duration_s": 3.68,
+      "f0_mean_hz": 209.1,
+      "rms_energy": 0.0981,
+      "dynamic_range_db": 7.8,
+      "ncm_coherence_score": 0.0071
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "neutral",
+      "duration_s": 4.11,
+      "f0_mean_hz": 223.0,
+      "rms_energy": 0.0789,
+      "dynamic_range_db": 11.5,
+      "ncm_coherence_score": 0.0089
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "sad",
+      "duration_s": 3.38,
+      "f0_mean_hz": 202.3,
+      "rms_energy": 0.0687,
+      "dynamic_range_db": 8.9,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Quynh_Anh",
+      "emotion": "surprise",
+      "duration_s": 3.83,
+      "f0_mean_hz": 212.4,
+      "rms_energy": 0.1016,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0205
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "angry",
+      "duration_s": 2.19,
+      "f0_mean_hz": 281.8,
+      "rms_energy": 0.1039,
+      "dynamic_range_db": 8.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "disgust",
+      "duration_s": 4.42,
+      "f0_mean_hz": 235.3,
+      "rms_energy": 0.08,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "fear",
+      "duration_s": 4.83,
+      "f0_mean_hz": 277.6,
+      "rms_energy": 0.0761,
+      "dynamic_range_db": 11.7,
+      "ncm_coherence_score": 0.0046
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "happy",
+      "duration_s": 2.05,
+      "f0_mean_hz": 247.2,
+      "rms_energy": 0.096,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.0048
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "neutral",
+      "duration_s": 4.74,
+      "f0_mean_hz": 272.3,
+      "rms_energy": 0.0895,
+      "dynamic_range_db": 11.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "sad",
+      "duration_s": 3.94,
+      "f0_mean_hz": 232.1,
+      "rms_energy": 0.0648,
+      "dynamic_range_db": 10.5,
+      "ncm_coherence_score": 0.012
+    },
+    {
+      "voice": "Bắc_female_Truc_Ly",
+      "emotion": "surprise",
+      "duration_s": 0.65,
+      "f0_mean_hz": 262.9,
+      "rms_energy": 0.1401,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.1479
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "angry",
+      "duration_s": 3.83,
+      "f0_mean_hz": 117.5,
+      "rms_energy": 0.075,
+      "dynamic_range_db": 13.9,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "disgust",
+      "duration_s": 3.82,
+      "f0_mean_hz": 120.4,
+      "rms_energy": 0.0745,
+      "dynamic_range_db": 11.6,
+      "ncm_coherence_score": 0.0167
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "fear",
+      "duration_s": 3.76,
+      "f0_mean_hz": 123.1,
+      "rms_energy": 0.0733,
+      "dynamic_range_db": 11.9,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "happy",
+      "duration_s": 3.5,
+      "f0_mean_hz": 120.0,
+      "rms_energy": 0.0878,
+      "dynamic_range_db": 10.9,
+      "ncm_coherence_score": 0.0154
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "neutral",
+      "duration_s": 3.88,
+      "f0_mean_hz": 121.4,
+      "rms_energy": 0.083,
+      "dynamic_range_db": 10.8,
+      "ncm_coherence_score": 0.0019
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "sad",
+      "duration_s": 3.41,
+      "f0_mean_hz": 121.4,
+      "rms_energy": 0.0626,
+      "dynamic_range_db": 11.5,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Anh_Khoi",
+      "emotion": "surprise",
+      "duration_s": 3.47,
+      "f0_mean_hz": 114.6,
+      "rms_energy": 0.0906,
+      "dynamic_range_db": 12.0,
+      "ncm_coherence_score": 0.0203
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "angry",
+      "duration_s": 3.94,
+      "f0_mean_hz": 167.5,
+      "rms_energy": 0.0704,
+      "dynamic_range_db": 12.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "disgust",
+      "duration_s": 3.73,
+      "f0_mean_hz": 159.3,
+      "rms_energy": 0.0801,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.035
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "fear",
+      "duration_s": 4.16,
+      "f0_mean_hz": 154.7,
+      "rms_energy": 0.078,
+      "dynamic_range_db": 10.2,
+      "ncm_coherence_score": 0.0093
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "happy",
+      "duration_s": 3.57,
+      "f0_mean_hz": 153.6,
+      "rms_energy": 0.0947,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0035
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "neutral",
+      "duration_s": 3.7,
+      "f0_mean_hz": 172.8,
+      "rms_energy": 0.0878,
+      "dynamic_range_db": 10.8,
+      "ncm_coherence_score": 0.0042
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "sad",
+      "duration_s": 3.3,
+      "f0_mean_hz": 150.6,
+      "rms_energy": 0.0689,
+      "dynamic_range_db": 8.4,
+      "ncm_coherence_score": 0.0185
+    },
+    {
+      "voice": "Bắc_male_Manh_Dung",
+      "emotion": "surprise",
+      "duration_s": 3.67,
+      "f0_mean_hz": 174.2,
+      "rms_energy": 0.0989,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.0286
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "angry",
+      "duration_s": 4.69,
+      "f0_mean_hz": 167.9,
+      "rms_energy": 0.0978,
+      "dynamic_range_db": 11.2,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "disgust",
+      "duration_s": 4.32,
+      "f0_mean_hz": 160.9,
+      "rms_energy": 0.0774,
+      "dynamic_range_db": 9.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "fear",
+      "duration_s": 4.88,
+      "f0_mean_hz": 154.9,
+      "rms_energy": 0.0774,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0222
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "happy",
+      "duration_s": 3.92,
+      "f0_mean_hz": 156.8,
+      "rms_energy": 0.0927,
+      "dynamic_range_db": 9.2,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "neutral",
+      "duration_s": 4.55,
+      "f0_mean_hz": 165.3,
+      "rms_energy": 0.0831,
+      "dynamic_range_db": 9.2,
+      "ncm_coherence_score": 0.0122
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "sad",
+      "duration_s": 4.4,
+      "f0_mean_hz": 145.6,
+      "rms_energy": 0.062,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0013
+    },
+    {
+      "voice": "Bắc_male_Minh_Duc",
+      "emotion": "surprise",
+      "duration_s": 0.68,
+      "f0_mean_hz": 134.6,
+      "rms_energy": 0.1006,
+      "dynamic_range_db": 8.4,
+      "ncm_coherence_score": 0.069
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "angry",
+      "duration_s": 4.12,
+      "f0_mean_hz": 174.1,
+      "rms_energy": 0.0674,
+      "dynamic_range_db": 13.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "disgust",
+      "duration_s": 3.44,
+      "f0_mean_hz": 145.7,
+      "rms_energy": 0.0771,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "fear",
+      "duration_s": 3.67,
+      "f0_mean_hz": 166.7,
+      "rms_energy": 0.0657,
+      "dynamic_range_db": 12.7,
+      "ncm_coherence_score": 0.0069
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "happy",
+      "duration_s": 3.2,
+      "f0_mean_hz": 163.4,
+      "rms_energy": 0.0921,
+      "dynamic_range_db": 11.4,
+      "ncm_coherence_score": 0.0109
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "neutral",
+      "duration_s": 3.6,
+      "f0_mean_hz": 173.2,
+      "rms_energy": 0.0816,
+      "dynamic_range_db": 10.5,
+      "ncm_coherence_score": 0.02
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "sad",
+      "duration_s": 3.16,
+      "f0_mean_hz": 145.4,
+      "rms_energy": 0.067,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0285
+    },
+    {
+      "voice": "Bắc_male_Minh_Quan",
+      "emotion": "surprise",
+      "duration_s": 3.28,
+      "f0_mean_hz": 161.0,
+      "rms_energy": 0.0963,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "angry",
+      "duration_s": 3.63,
+      "f0_mean_hz": 110.3,
+      "rms_energy": 0.0605,
+      "dynamic_range_db": 11.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "disgust",
+      "duration_s": 3.78,
+      "f0_mean_hz": 113.5,
+      "rms_energy": 0.0773,
+      "dynamic_range_db": 12.3,
+      "ncm_coherence_score": 0.036
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "fear",
+      "duration_s": 4.12,
+      "f0_mean_hz": 109.3,
+      "rms_energy": 0.0808,
+      "dynamic_range_db": 10.7,
+      "ncm_coherence_score": 0.006
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "happy",
+      "duration_s": 3.92,
+      "f0_mean_hz": 116.5,
+      "rms_energy": 0.0947,
+      "dynamic_range_db": 10.2,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "neutral",
+      "duration_s": 4.18,
+      "f0_mean_hz": 112.5,
+      "rms_energy": 0.076,
+      "dynamic_range_db": 9.8,
+      "ncm_coherence_score": 0.0339
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "sad",
+      "duration_s": 3.38,
+      "f0_mean_hz": 117.4,
+      "rms_energy": 0.0676,
+      "dynamic_range_db": 8.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Pham_Tuyen",
+      "emotion": "surprise",
+      "duration_s": 3.68,
+      "f0_mean_hz": 127.4,
+      "rms_energy": 0.0981,
+      "dynamic_range_db": 11.4,
+      "ncm_coherence_score": 0.0221
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "angry",
+      "duration_s": 3.26,
+      "f0_mean_hz": 222.3,
+      "rms_energy": 0.0678,
+      "dynamic_range_db": 11.4,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "disgust",
+      "duration_s": 3.57,
+      "f0_mean_hz": 181.1,
+      "rms_energy": 0.0751,
+      "dynamic_range_db": 11.6,
+      "ncm_coherence_score": 0.014
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "fear",
+      "duration_s": 3.63,
+      "f0_mean_hz": 206.1,
+      "rms_energy": 0.0746,
+      "dynamic_range_db": 13.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "happy",
+      "duration_s": 0.62,
+      "f0_mean_hz": 108.5,
+      "rms_energy": 0.0865,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.2185
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "neutral",
+      "duration_s": 1.39,
+      "f0_mean_hz": 209.9,
+      "rms_energy": 0.1003,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "sad",
+      "duration_s": 0.35,
+      "f0_mean_hz": 162.9,
+      "rms_energy": 0.0689,
+      "dynamic_range_db": 7.4,
+      "ncm_coherence_score": 0.3673
+    },
+    {
+      "voice": "Bắc_male_Thanh_Binh",
+      "emotion": "surprise",
+      "duration_s": 3.24,
+      "f0_mean_hz": 179.1,
+      "rms_energy": 0.099,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.0197
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "angry",
+      "duration_s": 3.92,
+      "f0_mean_hz": 112.2,
+      "rms_energy": 0.0951,
+      "dynamic_range_db": 10.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "disgust",
+      "duration_s": 1.6,
+      "f0_mean_hz": 97.4,
+      "rms_energy": 0.0791,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "fear",
+      "duration_s": 0.82,
+      "f0_mean_hz": 105.8,
+      "rms_energy": 0.0909,
+      "dynamic_range_db": 8.5,
+      "ncm_coherence_score": 0.124
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "happy",
+      "duration_s": 3.36,
+      "f0_mean_hz": 106.7,
+      "rms_energy": 0.0899,
+      "dynamic_range_db": 10.0,
+      "ncm_coherence_score": 0.0068
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "neutral",
+      "duration_s": 4.08,
+      "f0_mean_hz": 111.4,
+      "rms_energy": 0.0713,
+      "dynamic_range_db": 10.9,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "sad",
+      "duration_s": 0.55,
+      "f0_mean_hz": 115.7,
+      "rms_energy": 0.0604,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0696
+    },
+    {
+      "voice": "Bắc_male_Xuan_Vinh",
+      "emotion": "surprise",
+      "duration_s": 3.28,
+      "f0_mean_hz": 106.9,
+      "rms_energy": 0.095,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.02
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "angry",
+      "duration_s": 2.59,
+      "f0_mean_hz": 277.1,
+      "rms_energy": 0.0982,
+      "dynamic_range_db": 10.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "disgust",
+      "duration_s": 4.92,
+      "f0_mean_hz": 231.5,
+      "rms_energy": 0.0796,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "fear",
+      "duration_s": 1.18,
+      "f0_mean_hz": 286.6,
+      "rms_energy": 0.1016,
+      "dynamic_range_db": 6.8,
+      "ncm_coherence_score": 0.0652
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "happy",
+      "duration_s": 4.96,
+      "f0_mean_hz": 224.9,
+      "rms_energy": 0.0918,
+      "dynamic_range_db": 9.0,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "neutral",
+      "duration_s": 5.33,
+      "f0_mean_hz": 227.2,
+      "rms_energy": 0.0851,
+      "dynamic_range_db": 10.2,
+      "ncm_coherence_score": 0.1656
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "sad",
+      "duration_s": 4.84,
+      "f0_mean_hz": 215.1,
+      "rms_energy": 0.0645,
+      "dynamic_range_db": 11.3,
+      "ncm_coherence_score": 0.0226
+    },
+    {
+      "voice": "Nam_female_Kim_Thanh",
+      "emotion": "surprise",
+      "duration_s": 5.22,
+      "f0_mean_hz": 232.8,
+      "rms_energy": 0.1008,
+      "dynamic_range_db": 9.4,
+      "ncm_coherence_score": 0.0434
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "angry",
+      "duration_s": 5.4,
+      "f0_mean_hz": 196.9,
+      "rms_energy": 0.0581,
+      "dynamic_range_db": 15.0,
+      "ncm_coherence_score": 0.0381
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "disgust",
+      "duration_s": 4.53,
+      "f0_mean_hz": 232.6,
+      "rms_energy": 0.0796,
+      "dynamic_range_db": 9.8,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "fear",
+      "duration_s": 1.05,
+      "f0_mean_hz": 260.9,
+      "rms_energy": 0.1081,
+      "dynamic_range_db": 10.8,
+      "ncm_coherence_score": 0.0669
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "happy",
+      "duration_s": 4.74,
+      "f0_mean_hz": 230.0,
+      "rms_energy": 0.0904,
+      "dynamic_range_db": 10.5,
+      "ncm_coherence_score": 0.005
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "neutral",
+      "duration_s": 5.08,
+      "f0_mean_hz": 245.5,
+      "rms_energy": 0.0831,
+      "dynamic_range_db": 11.2,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "sad",
+      "duration_s": 4.41,
+      "f0_mean_hz": 232.3,
+      "rms_energy": 0.0634,
+      "dynamic_range_db": 11.2,
+      "ncm_coherence_score": 0.0007
+    },
+    {
+      "voice": "Nam_female_My_Duyen",
+      "emotion": "surprise",
+      "duration_s": 4.87,
+      "f0_mean_hz": 258.1,
+      "rms_energy": 0.0978,
+      "dynamic_range_db": 10.9,
+      "ncm_coherence_score": 0.0279
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "angry",
+      "duration_s": 4.11,
+      "f0_mean_hz": 303.5,
+      "rms_energy": 0.0526,
+      "dynamic_range_db": 15.0,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "disgust",
+      "duration_s": 4.31,
+      "f0_mean_hz": 255.4,
+      "rms_energy": 0.0757,
+      "dynamic_range_db": 11.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "fear",
+      "duration_s": 4.39,
+      "f0_mean_hz": 260.1,
+      "rms_energy": 0.0741,
+      "dynamic_range_db": 12.2,
+      "ncm_coherence_score": 0.0054
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "happy",
+      "duration_s": 4.16,
+      "f0_mean_hz": 238.9,
+      "rms_energy": 0.0867,
+      "dynamic_range_db": 10.7,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "neutral",
+      "duration_s": 4.43,
+      "f0_mean_hz": 245.9,
+      "rms_energy": 0.0738,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "sad",
+      "duration_s": 3.66,
+      "f0_mean_hz": 246.2,
+      "rms_energy": 0.0628,
+      "dynamic_range_db": 9.8,
+      "ncm_coherence_score": 0.0297
+    },
+    {
+      "voice": "Nam_female_Thuc_Doan",
+      "emotion": "surprise",
+      "duration_s": 0.73,
+      "f0_mean_hz": 234.9,
+      "rms_energy": 0.078,
+      "dynamic_range_db": 8.6,
+      "ncm_coherence_score": 0.0844
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "angry",
+      "duration_s": 3.41,
+      "f0_mean_hz": 237.4,
+      "rms_energy": 0.1064,
+      "dynamic_range_db": 11.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "disgust",
+      "duration_s": 3.5,
+      "f0_mean_hz": 220.5,
+      "rms_energy": 0.0775,
+      "dynamic_range_db": 9.7,
+      "ncm_coherence_score": 0.0603
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "fear",
+      "duration_s": 3.92,
+      "f0_mean_hz": 244.5,
+      "rms_energy": 0.0752,
+      "dynamic_range_db": 11.2,
+      "ncm_coherence_score": 0.02
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "happy",
+      "duration_s": 3.03,
+      "f0_mean_hz": 218.3,
+      "rms_energy": 0.0902,
+      "dynamic_range_db": 10.0,
+      "ncm_coherence_score": 0.0016
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "neutral",
+      "duration_s": 3.75,
+      "f0_mean_hz": 253.5,
+      "rms_energy": 0.0797,
+      "dynamic_range_db": 12.0,
+      "ncm_coherence_score": 0.0006
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "sad",
+      "duration_s": 2.98,
+      "f0_mean_hz": 219.8,
+      "rms_energy": 0.0629,
+      "dynamic_range_db": 11.3,
+      "ncm_coherence_score": 0.0173
+    },
+    {
+      "voice": "Nam_female_Thuy_Dung",
+      "emotion": "surprise",
+      "duration_s": 3.14,
+      "f0_mean_hz": 219.0,
+      "rms_energy": 0.0936,
+      "dynamic_range_db": 12.3,
+      "ncm_coherence_score": 0.01
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "angry",
+      "duration_s": 3.8,
+      "f0_mean_hz": 119.9,
+      "rms_energy": 0.1103,
+      "dynamic_range_db": 8.8,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "disgust",
+      "duration_s": 3.92,
+      "f0_mean_hz": 103.3,
+      "rms_energy": 0.0826,
+      "dynamic_range_db": 8.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "fear",
+      "duration_s": 3.67,
+      "f0_mean_hz": 105.0,
+      "rms_energy": 0.0839,
+      "dynamic_range_db": 9.5,
+      "ncm_coherence_score": 0.0149
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "happy",
+      "duration_s": 3.37,
+      "f0_mean_hz": 109.0,
+      "rms_energy": 0.101,
+      "dynamic_range_db": 7.6,
+      "ncm_coherence_score": 0.0071
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "neutral",
+      "duration_s": 3.85,
+      "f0_mean_hz": 119.5,
+      "rms_energy": 0.0911,
+      "dynamic_range_db": 7.8,
+      "ncm_coherence_score": 0.0041
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "sad",
+      "duration_s": 3.28,
+      "f0_mean_hz": 91.0,
+      "rms_energy": 0.0712,
+      "dynamic_range_db": 7.6,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Adam",
+      "emotion": "surprise",
+      "duration_s": 3.15,
+      "f0_mean_hz": 106.8,
+      "rms_energy": 0.1059,
+      "dynamic_range_db": 9.1,
+      "ncm_coherence_score": 0.0072
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "angry",
+      "duration_s": 2.33,
+      "f0_mean_hz": 102.9,
+      "rms_energy": 0.0811,
+      "dynamic_range_db": 10.7,
+      "ncm_coherence_score": 0.0126
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "disgust",
+      "duration_s": 5.33,
+      "f0_mean_hz": 102.6,
+      "rms_energy": 0.0758,
+      "dynamic_range_db": 11.7,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "fear",
+      "duration_s": 1.07,
+      "f0_mean_hz": 100.4,
+      "rms_energy": 0.0794,
+      "dynamic_range_db": 9.9,
+      "ncm_coherence_score": 0.0503
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "happy",
+      "duration_s": 0.63,
+      "f0_mean_hz": 133.7,
+      "rms_energy": 0.1192,
+      "dynamic_range_db": 8.0,
+      "ncm_coherence_score": 0.1639
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "neutral",
+      "duration_s": 4.88,
+      "f0_mean_hz": 105.6,
+      "rms_energy": 0.079,
+      "dynamic_range_db": 10.0,
+      "ncm_coherence_score": 0.0132
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "sad",
+      "duration_s": 4.94,
+      "f0_mean_hz": 108.4,
+      "rms_energy": 0.0619,
+      "dynamic_range_db": 11.2,
+      "ncm_coherence_score": 0.0009
+    },
+    {
+      "voice": "Nam_male_Duc_Tri",
+      "emotion": "surprise",
+      "duration_s": 5.02,
+      "f0_mean_hz": 112.4,
+      "rms_energy": 0.0931,
+      "dynamic_range_db": 12.0,
+      "ncm_coherence_score": 0.0373
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "angry",
+      "duration_s": 3.84,
+      "f0_mean_hz": 153.5,
+      "rms_energy": 0.0969,
+      "dynamic_range_db": 11.5,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "disgust",
+      "duration_s": 3.66,
+      "f0_mean_hz": 160.4,
+      "rms_energy": 0.0761,
+      "dynamic_range_db": 12.1,
+      "ncm_coherence_score": 0.0127
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "fear",
+      "duration_s": 3.65,
+      "f0_mean_hz": 143.3,
+      "rms_energy": 0.0713,
+      "dynamic_range_db": 13.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "happy",
+      "duration_s": 3.04,
+      "f0_mean_hz": 166.5,
+      "rms_energy": 0.0962,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "neutral",
+      "duration_s": 4.16,
+      "f0_mean_hz": 168.4,
+      "rms_energy": 0.0668,
+      "dynamic_range_db": 11.9,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "sad",
+      "duration_s": 3.08,
+      "f0_mean_hz": 148.7,
+      "rms_energy": 0.0655,
+      "dynamic_range_db": 10.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Minh_Triet",
+      "emotion": "surprise",
+      "duration_s": 3.36,
+      "f0_mean_hz": 150.4,
+      "rms_energy": 0.0798,
+      "dynamic_range_db": 9.1,
+      "ncm_coherence_score": 0.0077
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "angry",
+      "duration_s": 1.99,
+      "f0_mean_hz": 144.2,
+      "rms_energy": 0.0776,
+      "dynamic_range_db": 11.1,
+      "ncm_coherence_score": 0.0183
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "disgust",
+      "duration_s": 1.82,
+      "f0_mean_hz": 144.8,
+      "rms_energy": 0.0814,
+      "dynamic_range_db": 12.1,
+      "ncm_coherence_score": 0.0003
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "fear",
+      "duration_s": 1.03,
+      "f0_mean_hz": 138.1,
+      "rms_energy": 0.0845,
+      "dynamic_range_db": 10.2,
+      "ncm_coherence_score": 0.1072
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "happy",
+      "duration_s": 4.06,
+      "f0_mean_hz": 176.5,
+      "rms_energy": 0.0888,
+      "dynamic_range_db": 10.1,
+      "ncm_coherence_score": 0.0258
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "neutral",
+      "duration_s": 3.05,
+      "f0_mean_hz": 147.6,
+      "rms_energy": 0.0821,
+      "dynamic_range_db": 10.8,
+      "ncm_coherence_score": 0.052
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "sad",
+      "duration_s": 3.76,
+      "f0_mean_hz": 162.3,
+      "rms_energy": 0.0668,
+      "dynamic_range_db": 10.8,
+      "ncm_coherence_score": 0.0227
+    },
+    {
+      "voice": "Nam_male_Quang_Son",
+      "emotion": "surprise",
+      "duration_s": 0.72,
+      "f0_mean_hz": 285.9,
+      "rms_energy": 0.0902,
+      "dynamic_range_db": 7.6,
+      "ncm_coherence_score": 0.1471
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "angry",
+      "duration_s": 6.56,
+      "f0_mean_hz": 115.9,
+      "rms_energy": 0.0789,
+      "dynamic_range_db": 15.2,
+      "ncm_coherence_score": 0.0273
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "disgust",
+      "duration_s": 4.36,
+      "f0_mean_hz": 138.9,
+      "rms_energy": 0.082,
+      "dynamic_range_db": 9.0,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "fear",
+      "duration_s": 4.4,
+      "f0_mean_hz": 136.2,
+      "rms_energy": 0.0838,
+      "dynamic_range_db": 9.2,
+      "ncm_coherence_score": 0.0082
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "happy",
+      "duration_s": 0.6,
+      "f0_mean_hz": 120.6,
+      "rms_energy": 0.0939,
+      "dynamic_range_db": 8.3,
+      "ncm_coherence_score": 0.2522
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "neutral",
+      "duration_s": 4.71,
+      "f0_mean_hz": 139.1,
+      "rms_energy": 0.0907,
+      "dynamic_range_db": 8.5,
+      "ncm_coherence_score": 0.0074
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "sad",
+      "duration_s": 4.0,
+      "f0_mean_hz": 135.3,
+      "rms_energy": 0.0694,
+      "dynamic_range_db": 9.0,
+      "ncm_coherence_score": 0.0474
+    },
+    {
+      "voice": "Nam_male_Thai_Son",
+      "emotion": "surprise",
+      "duration_s": 3.84,
+      "f0_mean_hz": 140.1,
+      "rms_energy": 0.0995,
+      "dynamic_range_db": 9.5,
+      "ncm_coherence_score": 0.0128
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "angry",
+      "duration_s": 4.84,
+      "f0_mean_hz": 220.1,
+      "rms_energy": 0.109,
+      "dynamic_range_db": 10.0,
+      "ncm_coherence_score": 0.0135
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "disgust",
+      "duration_s": 4.4,
+      "f0_mean_hz": 198.3,
+      "rms_energy": 0.0771,
+      "dynamic_range_db": 10.0,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "fear",
+      "duration_s": 1.16,
+      "f0_mean_hz": 180.1,
+      "rms_energy": 0.0952,
+      "dynamic_range_db": 9.2,
+      "ncm_coherence_score": 0.0495
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "happy",
+      "duration_s": 0.59,
+      "f0_mean_hz": 226.9,
+      "rms_energy": 0.0773,
+      "dynamic_range_db": 7.0,
+      "ncm_coherence_score": 0.164
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "neutral",
+      "duration_s": 4.74,
+      "f0_mean_hz": 188.3,
+      "rms_energy": 0.0867,
+      "dynamic_range_db": 9.0,
+      "ncm_coherence_score": 0.2536
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "sad",
+      "duration_s": 3.82,
+      "f0_mean_hz": 171.3,
+      "rms_energy": 0.069,
+      "dynamic_range_db": 9.3,
+      "ncm_coherence_score": 0.0
+    },
+    {
+      "voice": "Trung_female_Ngoc_Tran",
+      "emotion": "surprise",
+      "duration_s": 0.78,
+      "f0_mean_hz": 222.3,
+      "rms_energy": 0.0986,
+      "dynamic_range_db": 7.5,
+      "ncm_coherence_score": 0.2443
+    }
+  ]
+}

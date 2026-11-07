@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phiếu đánh giá cảm xúc lời thoại</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033;background:#f4f6fa;line-height:1.55}body{margin:0}.wrap{max-width:960px;margin:32px auto;padding:0 16px}.card{background:#fff;border:1px solid #dce2ec;border-radius:12px;padding:20px;margin:16px 0;box-shadow:0 2px 8px #1720330a}h1{font-size:1.55rem;margin:0 0 8px}h2{font-size:1.12rem;margin:0 0 14px}.intro{color:#43506a}.turn{padding:12px 14px;background:#f7f8fb;border-radius:8px;margin:10px 0}.turn strong{display:block;font-size:.9rem;color:#49556c;margin-bottom:3px}.target{background:#eef5ff;border-left:4px solid #477bd1}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #dce2ec;border-radius:8px;padding:9px}.opt input{margin-top:5px}.small{font-size:.9rem;color:#5a6579}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}input[type=text],textarea{width:100%;box-sizing:border-box;border:1px solid #c8d0dd;border-radius:7px;padding:9px;font:inherit}textarea{min-height:56px;resize:vertical}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button{border:0;border-radius:8px;padding:11px 17px;background:#225ec7;color:white;font:inherit;font-weight:650;cursor:pointer}button.secondary{background:#e8edf5;color:#172033}button:disabled{opacity:.5;cursor:not-allowed}.status{font-weight:600}.error{color:#a31c1c}.success{color:#176c3a}.hidden{display:none}@media print{body{background:white}.wrap{max-width:none;margin:0}.card{box-shadow:none;break-inside:avoid}button,.actions{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="card">
+    <h1>Phiếu đánh giá cảm xúc trong lời thoại</h1>
+    <p class="intro">Đọc lượt thoại trước và câu mục tiêu. Hãy chọn cảm xúc mà <strong>người nói câu mục tiêu</strong> thể hiện trong tình huống đó, không phải cảm xúc của bạn khi đọc. Mỗi tình huống là một lượt đánh giá riêng. Không có đáp án đúng hay sai.</p>
+    <p class="small">Các tình huống được xáo thứ tự tự động. Hãy đánh giá từng câu theo nội dung được cung cấp.</p>
+    <div class="row"><label>Mã người đánh giá (tùy chọn)<input id="rater" type="text" maxlength="40" autocomplete="off" placeholder="Ví dụ: R01"></label></div>
+  </section>
+  <section class="card">
+    <h2>Hướng dẫn chọn nhãn</h2>
+    <ul class="small">
+      <li><strong>Angry:</strong> tức giận, phẫn nộ hoặc đối đầu.</li>
+      <li><strong>Disgust:</strong> ghê tởm, khinh miệt hoặc muốn chối bỏ/né tránh.</li>
+      <li><strong>Fear:</strong> sợ hãi, bất an hoặc hoảng hốt.</li>
+      <li><strong>Neutral:</strong> không có cảm xúc rõ ràng trong cách diễn đạt.</li>
+      <li><strong>Mixed:</strong> từ hai cảm xúc trở lên cùng nổi bật và khó chọn một cảm xúc chính.</li>
+      <li><strong>Không đủ thông tin:</strong> thiếu căn cứ để suy ra cảm xúc của người nói.</li>
+    </ul>
+    <p class="small">Độ chắc chắn: 1 = rất không chắc; 2 = hơi phân vân; 3 = tương đối rõ; 4 = rất rõ; 5 = hoàn toàn chắc chắn.</p>
+  </section>
+  <div id="items" aria-live="polite"></div>
+  <section class="card actions">
+    <button id="submit" type="button">Hoàn tất và tải kết quả CSV</button>
+    <button id="print" class="secondary" type="button">In phiếu trống</button>
+    <span id="status" class="status" role="status"></span>
+  </section>
+</main>
+<script>
+const stimuli = [
+ {code:"BOU_01_A",prev:"Tôi đã nộp bản giải trình lên ban giám đốc và nói là do anh làm sai số liệu rồi, anh đừng tìm tôi nữa.",target:"Cút khỏi mắt tao ngay, đồ dối trá tàn nhẫn!"},
+ {code:"BOU_01_B",prev:"Chiếc xe máy cậu gửi tôi giữ hộ, tôi đem bán lấy tiền tiêu tuần trước rồi; giờ cậu làm ầm lên cũng chẳng lấy lại được đâu.",target:"Cút khỏi mắt tao ngay, đồ dối trá tàn nhẫn!"},
+ {code:"BOU_02_A",prev:"Tháng trước tôi còn chưa trả phần tiền sinh hoạt, nhưng cậu phải học cách sống có trách nhiệm và biết tiết kiệm đi.",target:"Các người sống giả tạo như thế mà cũng dám mở miệng dạy đời người khác sao?!"},
+ {code:"BOU_02_B",prev:"Chúng tôi vẫn nói với mọi người rằng làm từ thiện thì đừng phô trương. Còn chương trình của công ty chủ yếu để có ảnh đăng; quà thì chọn loại rẻ là được.",target:"Các người sống giả tạo như thế mà cũng dám mở miệng dạy đời người khác sao?!"},
+ {code:"BOU_03_A",prev:"Dòng tin nhắn ấy là tôi nói đùa thôi chứ tôi đời nào đồng ý chia nửa tiền thưởng cho anh, anh đọc nhầm rồi.",target:"Anh cứ phủ nhận chuyện mình đã hứa, dù tin nhắn vẫn còn đây. Tôi không muốn nghe thêm lời phân bua nữa."},
+ {code:"BOU_03_B",prev:"Tin nhắn đồng ý nhận ca trực thay anh là do đứa em tôi nghịch máy gửi bậy đấy, tôi có biết gì đâu.",target:"Anh cứ phủ nhận chuyện mình đã hứa, dù tin nhắn vẫn còn đây. Tôi không muốn nghe thêm lời phân bua nữa."},
+ {code:"BOU_04_A",prev:"Chiếc áo khoác cậu cho tôi mượn, tôi mặc rách rồi vứt đi; đây, năm chục nghìn, coi như xong chuyện, đừng kể với ai.",target:"Mày nghĩ vài đồng bạc bẩn thỉu này mua chuộc được tao sao? Cầm lấy mớ rác của mày rồi xéo!"},
+ {code:"BOU_04_B",prev:"Cầm chỗ tiền chênh lệch này đi, chỉ cần cậu ký tên xác nhận nghiệm thu lô hàng kém chất lượng này là xong việc.",target:"Mày nghĩ vài đồng bạc bẩn thỉu này mua chuộc được tao sao? Cầm lấy mớ rác của mày rồi xéo!"},
+ {code:"BOU_05_A",prev:"Tài liệu mật bị lộ là do tôi tự gửi ra ngoài, nhưng tôi đã khai với ban kiểm toán là do tài khoản của chị đăng tải rồi đấy.",target:"Tôi không ngờ một người có ăn học như anh lại làm ra cái trò hèn hạ, đê tiện đến mức ấy!"},
+ {code:"BOU_05_B",prev:"Ý tưởng thiết kế này tôi thấy trong sổ tay của cậu hay quá nên tôi lấy gửi đi thi luôn, cậu làm gì được tôi nào?",target:"Tôi không ngờ một người có ăn học như anh lại làm ra cái trò hèn hạ, đê tiện đến mức ấy!"},
+ {code:"BOU_06_A",prev:"Anh đã gọi cho sếp em để xin hủy quyết định điều chuyển. Anh nghĩ làm vậy là tốt cho em.",target:"Đừng lấy hai chữ ‘quan tâm’ ra để biện minh cho chuyện anh đã làm. Tôi không muốn tiếp tục cuộc nói chuyện này."},
+ {code:"BOU_06_B",prev:"Anh lén đọc hết tin nhắn và nhật ký riêng của em là vì anh muốn biết mọi chuyện về em, em phải hiểu cho anh chứ.",target:"Đừng lấy hai chữ ‘quan tâm’ ra để biện minh cho chuyện anh đã làm. Tôi không muốn tiếp tục cuộc nói chuyện này."}
+];
+const labels = [
+ ["angry","Angry — tức giận / phẫn nộ / đối đầu"],
+ ["disgust","Disgust — ghê tởm / khinh miệt / chối bỏ"],
+ ["fear","Fear — sợ hãi / bất an / hoảng hốt"],
+ ["neutral","Neutral — không có cảm xúc rõ ràng"],
+ ["mixed","Mixed — nhiều cảm xúc cùng nổi bật"],
+ ["insufficient","Không đủ thông tin để xác định"]
+];
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function shuffledSeparated(){
+ const groups={}; for(const s of stimuli)(groups[s.code.slice(0,6)]??=[]).push(s);
+ const out=[]; let last=null;
+ while(Object.values(groups).some(g=>g.length)){
+   let keys=Object.keys(groups).filter(k=>groups[k].length && k!==last);
+   if(!keys.length) keys=Object.keys(groups).filter(k=>groups[k].length);
+   const k=keys[Math.floor(Math.random()*keys.length)];
+   const g=groups[k]; const s=g.splice(Math.floor(Math.random()*g.length),1)[0];
+   out.push(s); last=k;
+ }
+ return out;
+}
+const order=shuffledSeparated();
+const root=document.getElementById('items');
+order.forEach((s,i)=>{
+ const card=document.createElement('section');card.className='card item';card.dataset.code=s.code;
+ const title=document.createElement('h2');title.textContent=`Tình huống ${String(i+1).padStart(2,'0')}`;card.appendChild(title);
+ const prev=document.createElement('div');prev.className='turn';prev.innerHTML='<strong>Lượt thoại trước</strong>';const prevText=document.createElement('div');prevText.textContent=s.prev;prev.appendChild(prevText);card.appendChild(prev);
+ const target=document.createElement('div');target.className='turn target';target.innerHTML='<strong>Câu mục tiêu</strong>';const targetText=document.createElement('div');targetText.textContent=s.target;target.appendChild(targetText);card.appendChild(target);
+ const lab=document.createElement('fieldset');lab.style.border='0';lab.style.padding='0';const legend=document.createElement('legend');legend.innerHTML='<strong>Cảm xúc người nói câu mục tiêu thể hiện</strong>';lab.appendChild(legend);
+ const options=document.createElement('div');options.className='opts';labels.forEach(([value,text])=>{const label=document.createElement('label');label.className='opt';const input=document.createElement('input');input.type='radio';input.name=`emotion_${i}`;input.value=value;const span=document.createElement('span');span.textContent=text;label.append(input,span);options.appendChild(label)});lab.appendChild(options);card.appendChild(lab);
+ const conf=document.createElement('fieldset');conf.style.border='0';conf.style.padding='0';conf.style.marginTop='14px';const cleg=document.createElement('legend');cleg.innerHTML='<strong>Mức độ chắc chắn</strong>';conf.appendChild(cleg);const copt=document.createElement('div');copt.className='opts';for(let n=1;n<=5;n++){const l=document.createElement('label');l.className='opt';const inp=document.createElement('input');inp.type='radio';inp.name=`confidence_${i}`;inp.value=String(n);const sp=document.createElement('span');sp.textContent=String(n);l.append(inp,sp);copt.appendChild(l)}conf.appendChild(copt);card.appendChild(conf);
+ const note=document.createElement('label');note.className='small';note.textContent='Ghi chú ngắn (không bắt buộc)';const ta=document.createElement('textarea');ta.name=`note_${i}`;ta.maxLength=500;note.appendChild(ta);card.appendChild(note);root.appendChild(card);
+});
+document.getElementById('submit').addEventListener('click',()=>{
+ const status=document.getElementById('status');status.className='status error';
+ const rows=[];const cards=[...document.querySelectorAll('.item')];
+ for(let i=0;i<cards.length;i++){
+  const c=cards[i], emotion=c.querySelector(`input[name="emotion_${i}"]:checked`), confidence=c.querySelector(`input[name="confidence_${i}"]:checked`);
+  if(!emotion||!confidence){status.textContent=`Còn thiếu nhãn hoặc độ chắc chắn ở tình huống ${String(i+1).padStart(2,'0')}.`;c.scrollIntoView({behavior:'smooth',block:'center'});return}
+  rows.push({stimulus_code:c.dataset.code,emotion:emotion.value,confidence:Number(confidence.value),note:c.querySelector(`textarea[name="note_${i}"]`).value.trim()});
+ }
+ const esc=v=>'"'+String(v??'').replaceAll('"','""')+'"';const csv=['annotator_code,stimulus_code,emotion,confidence,note',...rows.map(r=>[document.getElementById('rater').value,r.stimulus_code,r.emotion,r.confidence,r.note].map(esc).join(','))].join('\r\n');
+ const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='blind_emotion_annotations.csv';a.click();URL.revokeObjectURL(a.href);status.className='status success';status.textContent='Đã tải phiếu trả lời dạng CSV. Tệp chỉ được lưu trên thiết bị này.';
+});
+document.getElementById('print').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
+

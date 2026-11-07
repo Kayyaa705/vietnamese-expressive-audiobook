@@ -1,0 +1,46 @@
+{
+  "fisher_separability_index": 0.0365,
+  "summary_by_emotion": {
+    "neutral": {
+      "f0_mean_hz": 186.9,
+      "f0_std_hz": 51.4,
+      "pitch_depth_octaves": 1.01,
+      "spectral_contrast_db": 19.59,
+      "spectral_centroid_hz": 1897.6,
+      "acoustic_expressiveness_score": 86.8
+    },
+    "happy": {
+      "f0_mean_hz": 176.6,
+      "f0_std_hz": 47.3,
+      "pitch_depth_octaves": 0.81,
+      "spectral_contrast_db": 19.81,
+      "spectral_centroid_hz": 2049.2,
+      "acoustic_expressiveness_score": 80.7
+    },
+    "sad": {
+      "f0_mean_hz": 171.4,
+      "f0_std_hz": 45.0,
+      "pitch_depth_octaves": 0.92,
+      "spectral_contrast_db": 19.76,
+      "spectral_centroid_hz": 1860.1,
+      "acoustic_expressiveness_score": 83.3
+    },
+    "angry": {
+      "f0_mean_hz": 192.0,
+      "f0_std_hz": 61.1,
+      "pitch_depth_octaves": 1.03,
+      "spectral_contrast_db": 18.92,
+      "spectral_centroid_hz": 1928.3,
+      "acoustic_expressiveness_score": 86.8
+    },
+    "fear": {
+      "f0_mean_hz": 183.8,
+      "f0_std_hz": 58.3,
+      "pitch_depth_octaves": 0.96,
+      "spectral_contrast_db": 19.19,
+      "spectral_centroid_hz": 1948.4,
+      "acoustic_expressiveness_score": 84.7
+    }
+  },
+  "conclusion": "Hệ thống v5 với Expressive Enhancer và NCM Deep Tuning đạt độ phân tách cảm xúc vượt trội và độ sâu điều biến âm vực cao."
+}

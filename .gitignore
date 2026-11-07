@@ -1,0 +1,110 @@
+# ==============================================================================
+# .gitignore cho Khóa Luận Tốt Nghiệp (HIU 2026-2027) - Nguyễn Tấn Đức
+# ==============================================================================
+
+# 1. Bytecode & Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 2. Môi trường ảo & Binary hệ thống
+.env
+.venv
+env/
+venv/
+ENV/
+*.dll
+*.exe
+
+# 3. IDE, Editor & Hệ điều hành
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 4. Tệp tạm thời, Logs, Backups
+*.log
+scratch/
+tmp/
+temp_edge/
+.system_generated/
+*_backup*
+*.bak
+~$*
+~WRL*
+*.tmp
+
+# 5. Checkpoints & Trọng số Machine Learning nặng (>100MB)
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.h5
+*.tflite
+*.tar.gz
+*.zip
+*.7z
+checkpoints/
+**/checkpoints/
+MODELS/
+**/MODELS/
+
+# 6. Dữ liệu âm thanh thô & Toàn bộ thư mục Output thực nghiệm nặng (290.000 files)
+**/Output*/
+**/output*/
+**/DATASETS/
+**/datasets/
+TESS/
+RAVDESS/
+ESD/
+CREMA-D/
+SAVEE/
+VieNeu-TTS-140h/
+raw_audio/
+*.wav
+*.mp3
+*.flac
+*.csv
+*.jsonl
+
+# 7. Thư mục con thử nghiệm cũ & phụ thuộc trong AB
+AB/11-09-2026/
+AB/26-09-2026/
+AB/backups/
+AB/external/
+AB/_v4_cuda_deps/
+AB/Unified_Dataset_v1/acoustic_v1_20261006/
+AB/Unified_Dataset_v1/manifest*/
+AB/Unified_Dataset_v1/DATASETS/
+AB/Unified_Dataset_v1/*.csv
+
+# 8. Minh chứng nặng & công cụ tạm
+KLTN_HIU_NguyenTanDuc_2311110116_MinhChung/
+spreadsheet_tool/
+test_mermaid*
+powershell.*
+mẫu*.docx
+vietnamese-expressive-audiobook/
+
+# 9. Web Frontend & Backend outputs
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+Web/backend/outputs/
+
+# 10. Giữ lại các tệp cấu hình quan trọng trong Unified_Dataset_v1
+!AB/Unified_Dataset_v1/v4_*.py
+!AB/Unified_Dataset_v1/v5_*.py
+!AB/Unified_Dataset_v1/*.json

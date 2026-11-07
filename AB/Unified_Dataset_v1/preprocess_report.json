@@ -1,0 +1,46 @@
+{
+  "version": "audio-qc-v1",
+  "created_utc": "2026-09-25T20:31:20.494693+00:00",
+  "input_manifest": "E:\\KLTN\\AB\\Unified_Dataset_v1\\manifest.csv",
+  "input_manifest_sha256": "143831eeedca29fd898c3f928af6c00394ead274b321bf29e3f8d00a63960782",
+  "prepared_manifest": "E:\\KLTN\\AB\\Unified_Dataset_v1\\manifest_prepared.csv",
+  "prepared_manifest_sha256": "f637458b5dc4d9ae0e43d4e7a60b414a39d41344e998db9094a79db4b1b6ecae",
+  "input_rows": 103050,
+  "counts": {
+    "emotion_training:en:1": 29168,
+    "emotion_training:vi:0": 73882,
+    "gender:female": 39798,
+    "gender:male": 63252,
+    "intensity:CREMA-D_filename": 1305,
+    "intensity:CREMA-D_unspecified": 4792,
+    "intensity:RAVDESS_filename": 1151,
+    "intensity:native_neutral_label": 5160,
+    "intensity:not_annotated": 90642,
+    "source:CREMA-D": 7142,
+    "source:ESD": 17500,
+    "source:RAVDESS": 1247,
+    "source:SAVEE": 480,
+    "source:TESS": 2799,
+    "source:VieNeu-TTS-140h": 73882,
+    "status:ready": 103050,
+    "tts_training:en:0": 501,
+    "tts_training:en:1": 28667,
+    "tts_training:vi:1": 73882
+  },
+  "warnings": {
+    "clipping_over_1pct": 59
+  },
+  "tts_exclusion_by_reason": {
+    "clipping_over_1pct": 59,
+    "missing_verified_text": 480
+  },
+  "excluded_by_reason": {},
+  "duplicate_audio_groups": 0,
+  "cross_split_audio_groups": 0,
+  "speaker_disjoint": true,
+  "audio_originals_modified": false,
+  "waveform_policy": "decode and QC source; mono 24 kHz on load, no loudness equalization",
+  "tts_audio_policy": "clipping over 1% excludes TTS supervision, but may remain for emotion representation",
+  "text_policy": "NFC and whitespace only; preserve case, punctuation and accents",
+  "elapsed_seconds": 29.9
+}

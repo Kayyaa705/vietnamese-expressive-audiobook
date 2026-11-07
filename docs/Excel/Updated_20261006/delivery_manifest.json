@@ -1,0 +1,23 @@
+{
+  "cutoff": "2026-10-03",
+  "originals_locked": true,
+  "verification": "E:/KLTN/tmp/audio_audit_20261006/excel_staged/verification.json",
+  "files": [
+    {
+      "name": "Gantt_Project_Planner.xlsx",
+      "delivery": "E:/KLTN/docs/Excel/Updated_20261006/Gantt_Project_Planner.xlsx",
+      "sha256": "1cf45c65fbc5bd5048d1ac4bfb6a7a8e5f04150d98d0b84cb22bfee8ecd24a06",
+      "stage_sha256": "1cf45c65fbc5bd5048d1ac4bfb6a7a8e5f04150d98d0b84cb22bfee8ecd24a06",
+      "original_sha256": "12b62590928878ce0a9c823517f9e4366c58e41906a2c4f3c3295e281a7fed21",
+      "backup_sha256": "12b62590928878ce0a9c823517f9e4366c58e41906a2c4f3c3295e281a7fed21"
+    },
+    {
+      "name": "Weekly_Schedule_Planner.xlsx",
+      "delivery": "E:/KLTN/docs/Excel/Updated_20261006/Weekly_Schedule_Planner.xlsx",
+      "sha256": "347f9a77274cb29a4eb5b6ce9802692ce86393258c5a07f4adbbdce9d99e01cc",
+      "stage_sha256": "347f9a77274cb29a4eb5b6ce9802692ce86393258c5a07f4adbbdce9d99e01cc",
+      "original_sha256": "d0794e3c12aebb10c5b80140500cfcb7ecf40b322f786ca70d6e327311caa50c",
+      "backup_sha256": "d0794e3c12aebb10c5b80140500cfcb7ecf40b322f786ca70d6e327311caa50c"
+    }
+  ]
+}

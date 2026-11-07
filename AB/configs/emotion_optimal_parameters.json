@@ -1,0 +1,44 @@
+{
+  "Minh Quân_angry": {
+    "strength": 0.85,
+    "gain": 1.35,
+    "cfg_scale": 1.25,
+    "use_energy_envelope": true
+  },
+  "Mai Anh_happy": {
+    "strength": 0.85,
+    "gain": 1.35,
+    "cfg_scale": 1.25,
+    "use_energy_envelope": true
+  },
+  "Minh Quân_sad": {
+    "strength": 0.75,
+    "gain": 1.1,
+    "cfg_scale": 1.15,
+    "use_energy_envelope": true
+  },
+  "Mai Anh_fear": {
+    "strength": 0.8,
+    "gain": 1.25,
+    "cfg_scale": 1.2,
+    "use_energy_envelope": true
+  },
+  "Minh Quân_surprise": {
+    "strength": 0.8,
+    "gain": 1.25,
+    "cfg_scale": 1.2,
+    "use_energy_envelope": true
+  },
+  "Mai Anh_disgust": {
+    "strength": 0.5900000000000001,
+    "gain": 1.0,
+    "cfg_scale": 1.15,
+    "use_energy_envelope": true
+  },
+  "Minh Quân_neutral": {
+    "strength": 0.0,
+    "gain": 1.0,
+    "cfg_scale": 1.0,
+    "use_energy_envelope": false
+  }
+}

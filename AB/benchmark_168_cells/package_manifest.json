@@ -1,0 +1,16 @@
+{
+  "source_notebook": "E:\\KLTN\\AB\\run_local.ipynb",
+  "source_sha256": "5dd8a9cd6c3393f65eee9655a377c7ef705619ca9abc8ff32ccc5c6e03f10ac5",
+  "output_notebook": "E:\\KLTN\\AB\\run_local_168.ipynb",
+  "changed_code_cells": [
+    1,
+    19,
+    21,
+    22,
+    23,
+    26
+  ],
+  "exported_code_cells": 26,
+  "benchmark_cases_per_variant": 168,
+  "default_variants": 5
+}

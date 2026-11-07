@@ -1,0 +1,135 @@
+{
+  "dataset_name": "Curated Balanced High-Intensity Emotional Dataset & VieNeu Anchor",
+  "total_selected_samples": 9600,
+  "target_per_emotion": 1200,
+  "emotion_breakdown": {
+    "neutral": 2400,
+    "happy": 1200,
+    "sad": 1200,
+    "angry": 1200,
+    "fear": 1200,
+    "disgust": 1200,
+    "surprise": 1200
+  },
+  "source_dataset_breakdown": {
+    "ESD": 3377,
+    "TESS": 2799,
+    "CREMA-D": 1336,
+    "VieNeu-TTS-140h": 1200,
+    "RAVDESS": 768,
+    "SAVEE": 120
+  },
+  "language_breakdown": {
+    "en": 8400,
+    "vi": 1200
+  },
+  "vietnamese_anchor_samples": 1200,
+  "audit_by_emotion": {
+    "neutral": {
+      "available": 5160,
+      "selected": 1200,
+      "priority_breakdown": {
+        "4": 801,
+        "5": 399
+      },
+      "source_breakdown": {
+        "ESD": 801,
+        "TESS": 399
+      }
+    },
+    "happy": {
+      "available": 5371,
+      "selected": 1200,
+      "priority_breakdown": {
+        "4": 704,
+        "5": 496
+      },
+      "source_breakdown": {
+        "ESD": 626,
+        "TESS": 400,
+        "RAVDESS": 96,
+        "CREMA-D": 78
+      }
+    },
+    "sad": {
+      "available": 5371,
+      "selected": 1200,
+      "priority_breakdown": {
+        "4": 704,
+        "5": 496
+      },
+      "source_breakdown": {
+        "ESD": 620,
+        "TESS": 400,
+        "RAVDESS": 96,
+        "CREMA-D": 84
+      }
+    },
+    "angry": {
+      "available": 5371,
+      "selected": 1200,
+      "priority_breakdown": {
+        "4": 704,
+        "5": 496
+      },
+      "source_breakdown": {
+        "ESD": 626,
+        "TESS": 400,
+        "RAVDESS": 96,
+        "CREMA-D": 78
+      }
+    },
+    "fear": {
+      "available": 1872,
+      "selected": 1200,
+      "priority_breakdown": {
+        "5": 496,
+        "1": 374,
+        "4": 174,
+        "3": 96,
+        "2": 60
+      },
+      "source_breakdown": {
+        "CREMA-D": 548,
+        "TESS": 400,
+        "RAVDESS": 192,
+        "SAVEE": 60
+      }
+    },
+    "disgust": {
+      "available": 1871,
+      "selected": 1200,
+      "priority_breakdown": {
+        "5": 496,
+        "1": 374,
+        "4": 174,
+        "3": 96,
+        "2": 60
+      },
+      "source_breakdown": {
+        "CREMA-D": 548,
+        "TESS": 400,
+        "RAVDESS": 192,
+        "SAVEE": 60
+      }
+    },
+    "surprise": {
+      "available": 4152,
+      "selected": 1200,
+      "priority_breakdown": {
+        "4": 704,
+        "5": 496
+      },
+      "source_breakdown": {
+        "ESD": 704,
+        "TESS": 400,
+        "RAVDESS": 96
+      }
+    }
+  },
+  "recommendations_for_thesis": [
+    "Tập dữ liệu cảm xúc được cân bằng đều tuyệt đối 1:1:1:1:1:1:1 cho 7 cảm xúc.",
+    "Tập VieNeu được cô đọng về 1,200 mẫu mỏ neo đại diện, triệt tiêu hiện tượng thiên kiến trung tính (neutral bias 90%).",
+    "100% mẫu được lọc theo độ ưu tiên biểu cảm rõ nét (TESS, RAVDESS Strong, CREMA-D High)."
+  ]
+}

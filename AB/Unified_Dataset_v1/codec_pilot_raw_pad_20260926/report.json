@@ -1,0 +1,10 @@
+{
+  "selected": 86,
+  "encoded": 86,
+  "failed": [],
+  "last_codebook0_distribution": {
+    "455": 86
+  },
+  "pad_frame_warning": "over_50pct_same_last_codebook0_frame; update VieNeu encoder before training",
+  "all_vietnamese_emotion_unknown": true
+}
