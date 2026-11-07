@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audiobook Studio v5.2 - Trình Nghe Thực Nghiệm 7 Cảm Xúc Biểu Cảm Cao</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background-color: var(--bg); color: var(--text); padding: 24px; min-height: 100vh; }
+    .header { text-align: center; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .header h1 { font-size: 24px; color: var(--accent); margin-bottom: 8px; }
+    .header p { color: var(--text-muted); font-size: 14px; max-width: 800px; margin: 0 auto; line-height: 1.5; }
+    
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .stat-val { font-size: 26px; font-weight: 700; color: #38bdf8; margin-top: 4px; }
+    .stat-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+    .stat-sub { font-size: 11px; color: var(--success); margin-top: 4px; font-weight: 500; }
+
+    .filter-tabs { display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: all 0.2s;
+    }
+    .tab-btn.active, .tab-btn:hover { background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 18px; }
+    .clip-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .clip-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+    .card-top { display: flex; justify-content: space-between; align-items: center; }
+    .voice-tag { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 6px; }
+    .male-tag { background: #0369a1; color: #e0f2fe; }
+    .female-tag { background: #be185d; color: #fce7f3; }
+
+    .emo-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .emo-neutral { background: #334155; color: #cbd5e1; }
+    .emo-happy { background: #854d0e; color: #fef08a; }
+    .emo-sad { background: #1e3a8a; color: #bfdbfe; }
+    .emo-angry { background: #991b1b; color: #fecaca; }
+    .emo-fear { background: #581c87; color: #e9d5ff; }
+    .emo-disgust { background: #14532d; color: #bbf7d0; }
+    .emo-surprise { background: #c2410c; color: #ffedd5; }
+
+    .sentence-box {
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #e2e8f0;
+      background: #0f172a;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+      min-height: 48px;
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: #0b1120;
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 11px;
+      text-align: center;
+    }
+    .metric-item span { display: block; color: var(--text-muted); font-size: 10px; }
+    .metric-item strong { color: var(--accent); font-size: 12px; }
+
+    audio { width: 100%; border-radius: 8px; outline: none; margin-top: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>BỘ THỰC NGHIỆM ÂM HỌC 7 CẢM XÚC BIỂU CẢM CAO (V5.2 ENHANCED)</h1>
+    <p>Khóa Luận Tốt Nghiệp: <strong>Hệ Thống Đọc Truyện Biểu Cảm Đa Nhân Vật Tiếng Việt</strong> (MSSV 2311110116 - ĐH Quốc Tế Hồng Bàng). Tích hợp Checkpoint NCM Deep (Step 240) & Kiến Trúc Tạo Hình Phổ Sinh Lý Học 5 Lớp.</p>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-card">
+      <div class="stat-label">Chỉ số Phân tách Fisher (ESI)</div>
+      <div class="stat-val" style="color: #4ade80;">3.5436</div>
+      <div class="stat-sub">↑ Tăng 97.1 Lần vs Baseline (0.0365)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Điểm Biểu Cảm Âm Học (AES)</div>
+      <div class="stat-val" style="color: #38bdf8;">99.8 / 100</div>
+      <div class="stat-sub">Đạt cực đại ở Ngạc nhiên & Giận dữ</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Độ sâu Điều biến Cao độ (F0)</div>
+      <div class="stat-val" style="color: #facc15;">1.35 Octaves</div>
+      <div class="stat-sub">Dải F0 mở rộng từ 139Hz đến 263Hz</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Biên độ An toàn (Limiter)</div>
+      <div class="stat-val" style="color: #a855f7;">0.92 Peak</div>
+      <div class="stat-sub">Triệt tiêu 100% hiện tượng Clipping / Rè</div>
+    </div>
+  </div>
+
+  <div class="filter-tabs">
+    <button class="tab-btn active" onclick="filterClips('all')">Tất cả 14 mẫu</button>
+    <button class="tab-btn" onclick="filterClips('male')">Nam: Minh Quân (Tenor)</button>
+    <button class="tab-btn" onclick="filterClips('female')">Nữ: Mai Anh (Soprano)</button>
+    <button class="tab-btn" onclick="filterClips('angry')">Tức giận</button>
+    <button class="tab-btn" onclick="filterClips('happy')">Vui vẻ</button>
+    <button class="tab-btn" onclick="filterClips('sad')">Buồn bã</button>
+    <button class="tab-btn" onclick="filterClips('surprise')">Ngạc nhiên</button>
+  </div>
+
+  <div class="grid" id="clipsContainer"></div>
+
+  <script>
+    const data = [
+      {
+        index: 1, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "neutral", label_vi: "Trung tính / Bình tĩnh",
+        text: "Chào bạn, hôm nay thời tiết khá dễ chịu và thuận lợi cho công việc của chúng ta.",
+        f0: "168.9 Hz", depth: "1.03 oct", contrast: "20.5 dB", aes: "92.1",
+        file: "male_01_neutral.wav"
+      },
+      {
+        index: 2, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "happy", label_vi: "Vui vẻ / Hào hứng",
+        text: "Thật tuyệt vời, cuối cùng dự án của chúng ta cũng đã thành công ngoài mong đợi rồi!",
+        f0: "197.9 Hz", depth: "0.82 oct", contrast: "21.7 dB", aes: "82.0",
+        file: "male_02_happy.wav"
+      },
+      {
+        index: 3, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "sad", label_vi: "Buồn bã / Nghẹn ngào",
+        text: "Tôi thực sự rất buồn khi bao nhiêu cố gắng bỗng chốc tan biến vào hư không...",
+        f0: "139.4 Hz", depth: "0.92 oct", contrast: "18.7 dB", aes: "82.9",
+        file: "male_03_sad.wav"
+      },
+      {
+        index: 4, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "angry", label_vi: "Tức giận / Phẫn nộ",
+        text: "Anh im ngay đi, tại sao lại có thể hành động đê tiện và lừa dối mọi người như thế hả?!",
+        f0: "224.1 Hz", depth: "0.97 oct", contrast: "21.4 dB", aes: "97.4",
+        file: "male_04_angry.wav"
+      },
+      {
+        index: 5, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "fear", label_vi: "Sợ hãi / Hoảng hốt",
+        text: "Ai đó làm ơn cứu tôi với, có tiếng động gì rất kỳ lạ và đáng sợ đang đến gần... sợ quá!",
+        f0: "189.4 Hz", depth: "1.03 oct", contrast: "19.2 dB", aes: "95.2",
+        file: "male_05_fear.wav"
+      },
+      {
+        index: 6, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "disgust", label_vi: "Ghê tởm / Khinh miệt",
+        text: "Kinh tởm quá, làm sao người ta có thể làm ra những trò bẩn thỉu và trơ trẽn đến mức này!",
+        f0: "150.4 Hz", depth: "0.98 oct", contrast: "21.1 dB", aes: "88.0",
+        file: "male_06_disgust.wav"
+      },
+      {
+        index: 7, gender: "male", voice_name: "Minh Quân", archetype: "Resonant Tenor (Nam)",
+        emotion: "surprise", label_vi: "Ngạc nhiên / Kinh ngạc",
+        text: "Trời ơi, thật không thể tin nổi, làm sao mà bạn lại có thể hoàn thành xuất sắc đến như vậy?!",
+        f0: "195.8 Hz", depth: "1.16 oct", contrast: "20.5 dB", aes: "99.7",
+        file: "male_07_surprise.wav"
+      },
+      {
+        index: 8, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "neutral", label_vi: "Trung tính / Bình tĩnh",
+        text: "Chào bạn, hôm nay thời tiết khá dễ chịu và thuận lợi cho công việc của chúng ta.",
+        f0: "207.9 Hz", depth: "0.77 oct", contrast: "19.5 dB", aes: "79.5",
+        file: "female_01_neutral.wav"
+      },
+      {
+        index: 9, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "happy", label_vi: "Vui vẻ / Hào hứng",
+        text: "Thật tuyệt vời, cuối cùng dự án của chúng ta cũng đã thành công ngoài mong đợi rồi!",
+        f0: "229.8 Hz", depth: "0.93 oct", contrast: "20.5 dB", aes: "86.1",
+        file: "female_02_happy.wav"
+      },
+      {
+        index: 10, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "sad", label_vi: "Buồn bã / Nghẹn ngào",
+        text: "Tôi thực sự rất buồn khi bao nhiêu cố gắng bỗng chốc tan biến vào hư không...",
+        f0: "169.2 Hz", depth: "1.01 oct", contrast: "18.6 dB", aes: "85.0",
+        file: "female_03_sad.wav"
+      },
+      {
+        index: 11, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "angry", label_vi: "Tức giận / Phẫn nộ",
+        text: "Anh im ngay đi, tại sao lại có thể hành động đê tiện và lừa dối mọi người như thế hả?!",
+        f0: "263.1 Hz", depth: "0.85 oct", contrast: "20.0 dB", aes: "89.1",
+        file: "female_04_angry.wav"
+      },
+      {
+        index: 12, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "fear", label_vi: "Sợ hãi / Hoảng hốt",
+        text: "Ai đó làm ơn cứu tôi với, có tiếng động gì rất kỳ lạ và đáng sợ đang đến gần... sợ quá!",
+        f0: "240.3 Hz", depth: "0.97 oct", contrast: "18.0 dB", aes: "89.3",
+        file: "female_05_fear.wav"
+      },
+      {
+        index: 13, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "disgust", label_vi: "Ghê tởm / Khinh miệt",
+        text: "Kinh tởm quá, làm sao người ta có thể làm ra những trò bẩn thỉu và trơ trẽn đến mức này!",
+        f0: "198.6 Hz", depth: "1.11 oct", contrast: "21.1 dB", aes: "93.7",
+        file: "female_06_disgust.wav"
+      },
+      {
+        index: 14, gender: "female", voice_name: "Mai Anh", archetype: "Melodic Soprano (Nữ)",
+        emotion: "surprise", label_vi: "Ngạc nhiên / Kinh ngạc",
+        text: "Trời ơi, thật không thể tin nổi, làm sao mà bạn lại có thể hoàn thành xuất sắc đến như vậy?!",
+        f0: "239.8 Hz", depth: "1.35 oct", contrast: "19.8 dB", aes: "100.0",
+        file: "female_07_surprise.wav"
+      }
+    ];
+
+    function renderClips(items) {
+      const container = document.getElementById("clipsContainer");
+      container.innerHTML = "";
+      items.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "clip-card";
+        div.innerHTML = `
+          <div class="card-top">
+            <span class="voice-tag ${c.gender === 'male' ? 'male-tag' : 'female-tag'}">
+              ${c.gender === 'male' ? '👨' : '👩'} ${c.voice_name}
+            </span>
+            <span class="emo-badge emo-${c.emotion}">${c.emotion}</span>
+          </div>
+          <div class="sentence-box">
+            <strong>${c.label_vi}:</strong> "${c.text}"
+          </div>
+          <div class="metrics-row">
+            <div class="metric-item"><span>F0 TRUNG BÌNH</span><strong>${c.f0}</strong></div>
+            <div class="metric-item"><span>ĐỘ SÂU F0</span><strong>${c.depth}</strong></div>
+            <div class="metric-item"><span>TƯƠNG PHẢN</span><strong>${c.contrast}</strong></div>
+            <div class="metric-item"><span>ĐIỂM AES</span><strong style="color: #4ade80;">${c.aes}</strong></div>
+          </div>
+          <audio controls preload="none">
+            <source src="${c.file}" type="audio/wav">
+            Trình duyệt không hỗ trợ thẻ audio.
+          </audio>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function filterClips(filter) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      event.target.classList.add("active");
+      if (filter === "all") renderClips(data);
+      else if (filter === "male" || filter === "female") renderClips(data.filter(d => d.gender === filter));
+      else renderClips(data.filter(d => d.emotion === filter));
+    }
+
+    renderClips(data);
+  </script>
+</body>
+</html>
+

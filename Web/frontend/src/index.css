@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #ffffff;
+    color: #111827;
+  }
+}
+
+/* Custom Emotion Badge & Visual Styles (High-Contrast Academic Color-Coding) */
+.badge-neutral { background-color: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+.badge-happy { background-color: #fef3c7; color: #92400e; border: 1px solid #fcd34d; font-weight: 600; }
+.badge-sad { background-color: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; font-weight: 600; }
+.badge-angry { background-color: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; font-weight: 600; }
+.badge-fear { background-color: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; font-weight: 600; }
+.badge-disgust { background-color: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; font-weight: 600; }
+.badge-surprise { background-color: #ffedd5; color: #c2410c; border: 1px solid #fdba74; font-weight: 600; }
+
+/* Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f9fafb;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
