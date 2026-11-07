@@ -22,6 +22,22 @@ Dự án nghiên cứu và phát triển **Hệ thống Đọc truyện Biểu c
 
 ---
 
+## 🏗️ Sơ Đồ Kiến Trúc Luồng Hệ Thống Thực Tế (End-to-End Pipeline)
+
+Hệ thống được thiết kế theo kiến trúc luồng 6 tầng liên kết chặt chẽ từ văn bản đến âm thanh thành phẩm:
+
+![Sơ Đồ Pipeline Hệ Thống Thực Tế](docs/So_Do_Luong_Pipeline_Thuc_Te.png)
+
+> **Mô tả luồng xử lý:**
+> 1. **Tầng 1 (Văn bản & Tiền xử lý):** Phân đoạn hội thoại/dẫn truyện và làm sạch ngữ âm tiếng Việt.
+> 2. **Tầng 2 (Gán nhãn Cảm xúc & Nhân vật):** Phân tích cảm xúc theo 7 trạng thái chuẩn và liên kết nhân vật.
+> 3. **Tầng 3 (Hiệu chỉnh Âm học Thích ứng):** Phân giải v4 Temporal FiLM Conditioning và hồ sơ Archetype.
+> 4. **Tầng 4 (Bộ não VieNeu-TTS v3 Turbo Backbone):** Global AR Transformer và Local NAR Flow Matching.
+> 5. **Tầng 5 (v5.2 Comprehensive Expressive Prosody Engine):** Can thiệp 5 lớp sinh lý thanh học (F0, Declination/Attack, Formant Resonance, Glottal Over-Drive, Limiter 0.92).
+> 6. **Tầng 6 (Thành phẩm Âm thanh & Giao diện Web Studio):** Trình phát tương tác, giám sát phổ Mel và xuất tệp WAV chuẩn 24kHz.
+
+---
+
 ## 📊 Kết Quả Thực Nghiệm Âm Học (Experimental Results)
 
 Đo đạc khách quan trên 14 clip đối chứng A/B (giọng Nam Minh Quân & Nữ Mai Anh trên 7 cảm xúc chuẩn):
@@ -70,6 +86,11 @@ vietnamese-expressive-audiobook/
 ├── README.md                          # Giới thiệu & hướng dẫn đề tài
 ├── requirements.txt                   # Danh mục thư viện Python
 ├── .gitignore                         # Loại trừ file nặng & checkpoint
+├── ve_va_xuat_so_do_pipeline_mermaid.ipynb # Notebook vẽ & xuất sơ đồ pipeline (Mermaid)
+├── docs/                              # Sơ đồ kiến trúc hệ thống 6 tầng
+│   ├── So_Do_Luong_He_Thong_Pipeline_Thuc_Te.html # Sơ đồ động HTML
+│   ├── So_Do_Luong_Pipeline_Thuc_Te.png          # Ảnh sơ đồ độ phân giải cao
+│   └── So_Do_Luong_Pipeline_Thuc_Te.svg          # Ảnh vector sắc nét
 ├── configs/                           # Hồ sơ âm học & NCM Prototypes
 │   ├── config.json
 │   ├── voice_archetype_calibration.json
