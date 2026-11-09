@@ -13,7 +13,9 @@ def register_emotion_analyzer(name: str, analyzer_cls: Type[BaseEmotionAnalyzer]
     _ANALYZER_REGISTRY[name.lower()] = analyzer_cls
 
 from engines.rule_lexicon_analyzer import RuleLexiconEmotionAnalyzer
+# Mốc M1: Sử dụng Bộ phân tích luật/từ điển (Rule-based Lexicon Analyzer) làm baseline kiểm thử
 register_emotion_analyzer("rule_lexicon", RuleLexiconEmotionAnalyzer)
+# Tùy chọn hybrid dự phòng trỏ về rule-based cho M1; mô hình Qwen2.5-0.5B LoRA sẽ được tích hợp chính thức tại Mốc M2
 register_emotion_analyzer("hybrid", RuleLexiconEmotionAnalyzer)
 
 def get_emotion_analyzer(name: Optional[str] = None) -> BaseEmotionAnalyzer:

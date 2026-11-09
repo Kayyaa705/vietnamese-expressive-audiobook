@@ -1,0 +1,77 @@
+{
+  "test_sentence": "Khốn nạn... nhà cháu có muốn bán nó đâu! Nhưng bước đường cùng rồi, không bán thì lấy tiền đâu mà sống hả ông giáo?!",
+  "voice_name": "Minh Quân",
+  "sample_rate": 48000,
+  "results": [
+    {
+      "duration_s": 5.76,
+      "f0_mean_hz": 156.8,
+      "f0_std_hz": 35.2,
+      "pitch_depth_oct": 0.99,
+      "dynamic_range_db": 61.0,
+      "aes_score": 100.0,
+      "peak": 0.9209,
+      "emotion": "neutral",
+      "description": "Trung tính (Baseline S0)",
+      "file_name": "parallel_minh_quân_neutral.wav",
+      "rtf": 1.32,
+      "gen_time_s": 7.63
+    },
+    {
+      "duration_s": 5.12,
+      "f0_mean_hz": 132.7,
+      "f0_std_hz": 20.4,
+      "pitch_depth_oct": 0.66,
+      "dynamic_range_db": 70.7,
+      "aes_score": 100.0,
+      "peak": 0.3999,
+      "emotion": "sad",
+      "description": "Buồn bã / Uất nghẹn (Melancholic)",
+      "file_name": "parallel_minh_quân_sad.wav",
+      "rtf": 2.11,
+      "gen_time_s": 10.78
+    },
+    {
+      "duration_s": 6.16,
+      "f0_mean_hz": 201.6,
+      "f0_std_hz": 44.8,
+      "pitch_depth_oct": 1.15,
+      "dynamic_range_db": 52.8,
+      "aes_score": 100.0,
+      "peak": 0.6574,
+      "emotion": "angry",
+      "description": "Giận dữ / Kịch tính (Dramatic Rage)",
+      "file_name": "parallel_minh_quân_angry.wav",
+      "rtf": 2.35,
+      "gen_time_s": 14.5
+    },
+    {
+      "duration_s": 5.44,
+      "f0_mean_hz": 206.6,
+      "f0_std_hz": 45.6,
+      "pitch_depth_oct": 0.8,
+      "dynamic_range_db": 69.7,
+      "aes_score": 100.0,
+      "peak": 0.7121,
+      "emotion": "surprise",
+      "description": "Ngạc nhiên / Thảng thốt (Astounded)",
+      "file_name": "parallel_minh_quân_surprise.wav",
+      "rtf": 1.27,
+      "gen_time_s": 6.9
+    },
+    {
+      "duration_s": 5.68,
+      "f0_mean_hz": 195.8,
+      "f0_std_hz": 27.9,
+      "pitch_depth_oct": 0.71,
+      "dynamic_range_db": 71.9,
+      "aes_score": 100.0,
+      "peak": 0.6462,
+      "emotion": "happy",
+      "description": "Vui mừng / Nhẹ nhõm (Relieved / Joyful)",
+      "file_name": "parallel_minh_quân_happy.wav",
+      "rtf": 1.14,
+      "gen_time_s": 6.49
+    }
+  ]
+}

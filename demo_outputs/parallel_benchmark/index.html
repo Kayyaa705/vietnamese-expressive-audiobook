@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thực Nghiệm Đối Chứng Song Song (Parallel Sentence Benchmark)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 30px; }
+  .container { max-width: 1050px; margin: 0 auto; }
+  h1 { font-size: 24px; color: #38bdf8; margin-bottom: 8px; }
+  .subtitle { color: #94a3b8; font-size: 14px; margin-bottom: 25px; }
+  .quote-box { background: #1e293b; border-left: 4px solid #38bdf8; padding: 16px 20px; border-radius: 6px; margin-bottom: 30px; font-size: 15px; font-style: italic; line-height: 1.6; color: #e2e8f0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); gap: 20px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3); transition: transform 0.2s, border-color 0.2s; }
+  .card:hover { border-color: #38bdf8; transform: translateY(-2px); }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; }
+  .badge-neutral { background: #334155; color: #94a3b8; }
+  .badge-sad { background: #1e3a8a; color: #93c5fd; }
+  .badge-angry { background: #7f1d1d; color: #fca5a5; }
+  .badge-surprise { background: #701a75; color: #f0abfc; }
+  .badge-happy { background: #064e3b; color: #6ee7b7; }
+  .card-title { font-size: 16px; font-weight: 700; color: #f1f5f9; margin-bottom: 14px; }
+  audio { width: 100%; height: 38px; margin-bottom: 15px; border-radius: 6px; }
+  .metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #0f172a; padding: 12px; border-radius: 8px; text-align: center; }
+  .metric-label { font-size: 10px; color: #94a3b8; text-transform: uppercase; margin-bottom: 4px; }
+  .metric-val { font-size: 14px; font-weight: 700; font-family: monospace; color: #38bdf8; }
+  .metric-val.high { color: #f43f5e; }
+  .metric-val.green { color: #10b981; }
+  .footer { margin-top: 40px; text-align: center; color: #64748b; font-size: 12px; border-top: 1px solid #1e293b; padding-top: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎙️ BỘ THỰC NGHIỆM ĐỐI CHỨNG SONG SONG (PARALLEL SENTENCE TEST)</h1>
+  <div class="subtitle">Đánh giá khách quan độ bộc cảm xúc trên <strong>CÙNG MỘT CÂU VĂN</strong> &amp; <strong>CÙNG GIỌNG ĐỌC (Minh Quân)</strong></div>
+
+  <div class="quote-box">
+    <strong>Văn bản kiểm thử cố định:</strong><br>
+    "Khốn nạn... nhà cháu có muốn bán nó đâu! Nhưng bước đường cùng rồi, không bán thì lấy tiền đâu mà sống hả ông giáo?!"
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <span class="badge badge-neutral">NEUTRAL</span>
+      <div class="card-title">Trung tính (Baseline S0)</div>
+      <audio controls src="parallel_minh_quân_neutral.wav"></audio>
+      <div class="metrics-grid">
+        <div>
+          <div class="metric-label">F₀ Trung Bình</div>
+          <div class="metric-val">156.8 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Lệch F₀</div>
+          <div class="metric-val ">35.2 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Sâu Pitch</div>
+          <div class="metric-val">0.99 oct</div>
+        </div>
+        <div>
+          <div class="metric-label">Điểm AES</div>
+          <div class="metric-val green">100.0/100</div>
+        </div>
+      </div>
+      <div style="font-size: 11px; color: #64748b; margin-top: 10px; text-align: right;">
+        Thời lượng: 5.76s | RTF: 1.32x | Peak: 0.9209
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge badge-sad">SAD</span>
+      <div class="card-title">Buồn bã / Uất nghẹn (Melancholic)</div>
+      <audio controls src="parallel_minh_quân_sad.wav"></audio>
+      <div class="metrics-grid">
+        <div>
+          <div class="metric-label">F₀ Trung Bình</div>
+          <div class="metric-val">132.7 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Lệch F₀</div>
+          <div class="metric-val ">20.4 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Sâu Pitch</div>
+          <div class="metric-val">0.66 oct</div>
+        </div>
+        <div>
+          <div class="metric-label">Điểm AES</div>
+          <div class="metric-val green">100.0/100</div>
+        </div>
+      </div>
+      <div style="font-size: 11px; color: #64748b; margin-top: 10px; text-align: right;">
+        Thời lượng: 5.12s | RTF: 2.11x | Peak: 0.3999
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge badge-angry">ANGRY</span>
+      <div class="card-title">Giận dữ / Kịch tính (Dramatic Rage)</div>
+      <audio controls src="parallel_minh_quân_angry.wav"></audio>
+      <div class="metrics-grid">
+        <div>
+          <div class="metric-label">F₀ Trung Bình</div>
+          <div class="metric-val">201.6 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Lệch F₀</div>
+          <div class="metric-val high">44.8 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Sâu Pitch</div>
+          <div class="metric-val">1.15 oct</div>
+        </div>
+        <div>
+          <div class="metric-label">Điểm AES</div>
+          <div class="metric-val green">100.0/100</div>
+        </div>
+      </div>
+      <div style="font-size: 11px; color: #64748b; margin-top: 10px; text-align: right;">
+        Thời lượng: 6.16s | RTF: 2.35x | Peak: 0.6574
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge badge-surprise">SURPRISE</span>
+      <div class="card-title">Ngạc nhiên / Thảng thốt (Astounded)</div>
+      <audio controls src="parallel_minh_quân_surprise.wav"></audio>
+      <div class="metrics-grid">
+        <div>
+          <div class="metric-label">F₀ Trung Bình</div>
+          <div class="metric-val">206.6 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Lệch F₀</div>
+          <div class="metric-val high">45.6 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Sâu Pitch</div>
+          <div class="metric-val">0.8 oct</div>
+        </div>
+        <div>
+          <div class="metric-label">Điểm AES</div>
+          <div class="metric-val green">100.0/100</div>
+        </div>
+      </div>
+      <div style="font-size: 11px; color: #64748b; margin-top: 10px; text-align: right;">
+        Thời lượng: 5.44s | RTF: 1.27x | Peak: 0.7121
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge badge-happy">HAPPY</span>
+      <div class="card-title">Vui mừng / Nhẹ nhõm (Relieved / Joyful)</div>
+      <audio controls src="parallel_minh_quân_happy.wav"></audio>
+      <div class="metrics-grid">
+        <div>
+          <div class="metric-label">F₀ Trung Bình</div>
+          <div class="metric-val">195.8 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Lệch F₀</div>
+          <div class="metric-val ">27.9 Hz</div>
+        </div>
+        <div>
+          <div class="metric-label">Độ Sâu Pitch</div>
+          <div class="metric-val">0.71 oct</div>
+        </div>
+        <div>
+          <div class="metric-label">Điểm AES</div>
+          <div class="metric-val green">100.0/100</div>
+        </div>
+      </div>
+      <div style="font-size: 11px; color: #64748b; margin-top: 10px; text-align: right;">
+        Thời lượng: 5.68s | RTF: 1.14x | Peak: 0.6462
+      </div>
+    </div>
+
+  </div>
+  <div class="footer">
+    Hệ thống Sách nói VieNeu-TTS v5.2 Enhanced | Sinh viên thực hiện: Nguyễn Tấn Đức (MSSV 2311110116) - HIU 2026-2027
+  </div>
+</div>
+</body>
+</html>
