@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiểm Tra Chất Âm &amp; Cảm Xúc Tự Nhiên (Triệt Tiêu Méo Tiếng)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #090d16; color: #f1f5f9; margin: 0; padding: 30px; }
+  .container { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 24px; color: #38bdf8; margin-bottom: 6px; }
+  .sub { color: #94a3b8; font-size: 14px; margin-bottom: 24px; line-height: 1.5; }
+  .box { background: #131b2e; border-left: 4px solid #38bdf8; padding: 16px 20px; border-radius: 8px; margin-bottom: 28px; }
+  .box-title { font-weight: 700; color: #38bdf8; font-size: 13px; text-transform: uppercase; margin-bottom: 6px; }
+  .quote { font-style: italic; color: #cbd5e1; font-size: 15px; line-height: 1.6; }
+  .card { background: #131b2e; border: 1px solid #1e293b; border-radius: 12px; padding: 20px; margin-bottom: 18px; transition: border-color 0.2s; }
+  .card:hover { border-color: #38bdf8; }
+  .card-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .card-title { font-size: 17px; font-weight: 700; color: #f8fafc; }
+  .card-desc { color: #94a3b8; font-size: 13px; margin-bottom: 14px; }
+  audio { width: 100%; height: 40px; margin-bottom: 12px; }
+  .metrics { display: flex; gap: 16px; background: #090d16; padding: 10px 16px; border-radius: 8px; font-size: 12px; font-family: monospace; }
+  .m-item { color: #94a3b8; }
+  .m-val { color: #38bdf8; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎙️ KIỂM ĐỊNH CHẤT ÂM TỰ NHIÊN &amp; CẢM XÚC THỰC THẾ</h1>
+  <div class="sub">
+    Đã tắt 100% các bộ lọc DSP phase-vocoder và méo phi tuyến. Giọng đọc được tái tạo nguyên bản từ mô hình thần kinh kết hợp kỹ thuật điều biến nhịp điệu nội sinh.
+  </div>
+
+  <div class="box">
+    <div class="box-title">Đoạn văn kiểm thử (Truyện ngắn Lão Hạc - Nam Cao):</div>
+    <div class="quote">"Khốn nạn... Ông giáo ơi! Tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó... Khốn nạn thân già này quá, ông giáo ơi!"</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Minh Quân - Trung tính (Baseline thuần)</div>
+      <div style="font-size: 12px; color: #64748b;">Thời lượng: 6.64s</div>
+    </div>
+    <div class="card-desc">Chất giọng đọc bình thường, không điều biến cảm xúc, không méo tiếng.</div>
+    <audio controls preload="none">
+      <source src="exp1_neutral_minhquan.wav" type="audio/wav">
+      Trình duyệt không hỗ trợ phát âm thanh.
+    </audio>
+    <div class="metrics">
+      <div class="m-item">F0 Trung Bình: <span class="m-val">155.2 Hz</span></div>
+      <div class="m-item">Độ Lệch F0 (Std): <span class="m-val">28.0 Hz</span></div>
+      <div class="m-item">Dải Động: <span class="m-val">61.3 dB</span></div>
+      <div class="m-item">Đỉnh Biên Độ: <span class="m-val">0.747</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Minh Quân - Uất nghẹn (FiLM thuần + Ngắt nghỉ tự nhiên)</div>
+      <div style="font-size: 12px; color: #64748b;">Thời lượng: 6.16s</div>
+    </div>
+    <div class="card-desc">Điều biến nội sinh qua Temporal FiLM + nhịp ngắt câu, triệt tiêu hoàn toàn vocoder méo tiếng.</div>
+    <audio controls preload="none">
+      <source src="exp2_sad_clean_minhquan.wav" type="audio/wav">
+      Trình duyệt không hỗ trợ phát âm thanh.
+    </audio>
+    <div class="metrics">
+      <div class="m-item">F0 Trung Bình: <span class="m-val">156.0 Hz</span></div>
+      <div class="m-item">Độ Lệch F0 (Std): <span class="m-val">27.8 Hz</span></div>
+      <div class="m-item">Dải Động: <span class="m-val">66.9 dB</span></div>
+      <div class="m-item">Đỉnh Biên Độ: <span class="m-val">0.7097</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Minh Quân - Thổn thức có tiếng [thở dài] (Native Cue)</div>
+      <div style="font-size: 12px; color: #64748b;">Thời lượng: 7.04s</div>
+    </div>
+    <div class="card-desc">Thêm token biểu cảm nội sinh [thở dài] để mô hình tự sinh tiếng nấc/thở dài đau xót.</div>
+    <audio controls preload="none">
+      <source src="exp3_sad_sigh_minhquan.wav" type="audio/wav">
+      Trình duyệt không hỗ trợ phát âm thanh.
+    </audio>
+    <div class="metrics">
+      <div class="m-item">F0 Trung Bình: <span class="m-val">158.8 Hz</span></div>
+      <div class="m-item">Độ Lệch F0 (Std): <span class="m-val">25.2 Hz</span></div>
+      <div class="m-item">Dải Động: <span class="m-val">69.4 dB</span></div>
+      <div class="m-item">Đỉnh Biên Độ: <span class="m-val">0.7955</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Mạnh Dũng (Giọng nam trầm ấm/già dặn) - Đau xót [thở dài]</div>
+      <div style="font-size: 12px; color: #64748b;">Thời lượng: 6.48s</div>
+    </div>
+    <div class="card-desc">Chất giọng dày, trầm, đứng tuổi rất hợp vai Lão Hạc kết hợp [thở dài].</div>
+    <audio controls preload="none">
+      <source src="exp4_sad_clean_manhdung.wav" type="audio/wav">
+      Trình duyệt không hỗ trợ phát âm thanh.
+    </audio>
+    <div class="metrics">
+      <div class="m-item">F0 Trung Bình: <span class="m-val">150.6 Hz</span></div>
+      <div class="m-item">Độ Lệch F0 (Std): <span class="m-val">25.9 Hz</span></div>
+      <div class="m-item">Dải Động: <span class="m-val">64.4 dB</span></div>
+      <div class="m-item">Đỉnh Biên Độ: <span class="m-val">0.6466</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Phạm Tuyên (Giọng truyền cảm sâu lắng) - Đau xót [thở dài]</div>
+      <div style="font-size: 12px; color: #64748b;">Thời lượng: 7.28s</div>
+    </div>
+    <div class="card-desc">Chất giọng kể chuyện văn học sâu lắng, giàu tính kịch truyền cảm.</div>
+    <audio controls preload="none">
+      <source src="exp5_sad_clean_phamtuyen.wav" type="audio/wav">
+      Trình duyệt không hỗ trợ phát âm thanh.
+    </audio>
+    <div class="metrics">
+      <div class="m-item">F0 Trung Bình: <span class="m-val">124.8 Hz</span></div>
+      <div class="m-item">Độ Lệch F0 (Std): <span class="m-val">25.6 Hz</span></div>
+      <div class="m-item">Dải Động: <span class="m-val">71.2 dB</span></div>
+      <div class="m-item">Đỉnh Biên Độ: <span class="m-val">0.6039</span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
