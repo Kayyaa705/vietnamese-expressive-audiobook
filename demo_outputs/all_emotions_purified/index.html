@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bộ Thẩm Âm Trọn Bộ 7 Cảm Xúc - VIB Adaptive Purifier</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #080d1a; color: #f8fafc; margin: 0; padding: 30px; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  h1 { color: #38bdf8; font-size: 24px; margin-bottom: 6px; }
+  .sub { color: #94a3b8; font-size: 13px; margin-bottom: 24px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .card { background: #131c31; border: 1px solid #1e293b; border-radius: 12px; padding: 20px; transition: border-color 0.2s; }
+  .card:hover { border-color: #38bdf8; }
+  .header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .title { font-size: 16px; font-weight: 700; color: #f8fafc; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700; margin-right: 8px; }
+  .badge-happy { background: #15803d; color: #dcfce7; }
+  .badge-sad { background: #1e3a8a; color: #dbeafe; }
+  .badge-angry { background: #b91c1c; color: #fee2e2; }
+  .badge-fear { background: #6b21a8; color: #f3e8ff; }
+  .badge-surprise { background: #c2410c; color: #ffedd5; }
+  .badge-disgust { background: #854d0e; color: #fef9c3; }
+  .badge-neutral { background: #374151; color: #f3f4f6; }
+  .text-box { font-style: italic; color: #cbd5e1; font-size: 14px; margin: 10px 0; padding: 8px 12px; background: #0c1427; border-radius: 6px; border-left: 3px solid #38bdf8; }
+  audio { width: 100%; height: 42px; margin: 10px 0; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #080d1a; padding: 10px; border-radius: 6px; text-align: center; font-size: 12px; font-family: monospace; }
+  .asr-box { margin-top: 10px; padding: 8px 12px; background: #080d1a; border-radius: 6px; font-size: 12px; color: #a5f3fc; border-left: 3px solid #10b981; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎭 BỘ THẨM ÂM TRỌN BỘ 7 CẢM XÚC VIENEU-TTS</h1>
+  <div class="sub">
+    Đã kích hoạt <strong>Bộ Lọc Bóc Tách Cảm Xúc Thích Ứng VIB (VIB Adaptive Purifier)</strong> kết hợp <strong>Bộ Nghe Thẩm Định Âm Vị Whisper Large-v3</strong> và <strong>Cân chỉnh Archetype Gains</strong>.
+  </div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-happy">HAPPY (α=0.85)</span>
+          <span class="title">Hân hoan / Phấn khởi (Happy)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Quân</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Trời ơi, tuyệt vời quá! Thằng Cò đỗ tú tài rồi ông giáo ơi, làng trên xóm dưới ai cũng mừng cho nó!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_happy_alpha_0.85.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">5.48%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">169.2 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">36.4 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.8786</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Trời ơi tuyệt vời quá, thăng con độ tú tài rồi ông giáo ơi, làng trên xóm dưới ai cũng mừng cho nó."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-fear">FEAR (α=0.85)</span>
+          <span class="title">Kinh hãi / Hoảng loạn (Fear)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Quân</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Cứu tôi với... Có ai ở đấy không?! Bóng đen kia... nó đang tiến lại gần tôi... cứu tôi!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_fear_alpha_0.85.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">1.75%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">167.1 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">46.4 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.8448</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Cứu tôi với, có ai ở đấy không? Bóng đen kìa, nó đang tiến lại gần tôi. Cứu tôi."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-surprise">SURPRISE (α=0.85)</span>
+          <span class="title">Kinh ngạc / Sửng sốt (Surprise)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Quân</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Hả?! Thật thế ư?! Cậu Vàng mà lại dám cắn đứt cả sợi xích sắt dày thế này ư?!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_surprise_alpha_0.85.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">0.0%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">187.0 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">58.7 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.92</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Hả? Thật thế ư? Cậu vàng mà lại dám cắn đứt cả sợi xích sắt dày thế này ư?"
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-disgust">DISGUST (α=0.85)</span>
+          <span class="title">Kinh tởm / Khinh bỉ (Disgust)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Quân</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Hừ, bẩn thỉu và đê tiện đến thế là cùng! Đừng có chạm cái bàn tay nhớp nhúa ấy vào người tao!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_disgust_alpha_0.85.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">4.35%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">166.3 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">27.3 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.654</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Hừ, bẩn thiểu và đê tiện đến thế là cùng, đừng có chạm cái bàn tay nhớp nhua ấy vào người tao."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-sad">SAD (α=0.85)</span>
+          <span class="title">Đau xót / Uất nghẹn (Sad)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Phạm Tuyên</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Khốn nạn... Tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó... Khốn nạn thân già này quá, ông giáo ơi!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_sad_alpha_0.85.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">0.0%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">117.2 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">27.9 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.5593</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Khốn nạn, tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó. Khốn nạn thân già này quá, ông giáo ơi."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-angry">ANGRY (α=0.9)</span>
+          <span class="title">Tức giận / Thịnh nộ (Angry)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Quân</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: HIGH</div>
+      </div>
+      <div class="text-box">"Mày im mồm ngay! Đừng có giở cái giọng đạo đức giả ấy ra với tao!"</div>
+      <audio controls preload="none">
+        <source src="vib_purified_angry_alpha_0.90.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">10.42%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">171.4 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">22.4 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.92</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Mày im hôm nay, đừng có giật cái giọng đạo đức giả ấy ra với tao."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <span class="badge badge-neutral">NEUTRAL (α=0.0)</span>
+          <span class="title">Trung tính / Bình thản (Neutral Baseline)</span>
+          <span style="font-size: 12px; color: #94a3b8; margin-left: 10px;">Giọng: <strong>Minh Đức</strong></span>
+        </div>
+        <div style="font-size: 11px; color: #38bdf8; font-family: monospace;">Rủi ro: LOW</div>
+      </div>
+      <div class="text-box">"Hôm ấy, trời chớm lạnh, những hạt mưa phùn giăng kín lối đi trên con đường làng quanh co."</div>
+      <audio controls preload="none">
+        <source src="vib_purified_neutral_alpha_0.00.wav" type="audio/wav">
+      </audio>
+      <div class="metrics">
+        <div>CER: <span style="color: #10b981; font-weight: 700;">4.41%</span></div>
+        <div>F0 Mean: <span style="color: #38bdf8;">146.3 Hz</span></div>
+        <div>F0 Std: <span style="color: #38bdf8;">35.8 Hz</span></div>
+        <div>Peak: <span style="color: #f59e0b;">0.5901</span></div>
+      </div>
+      <div class="asr-box">
+        <strong>Whisper nghe lại:</strong> "Hôm ấy, trời chớm lạnh, những hạt mưa phủn răng kín lối đi trên con đường làng quanh co."
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
