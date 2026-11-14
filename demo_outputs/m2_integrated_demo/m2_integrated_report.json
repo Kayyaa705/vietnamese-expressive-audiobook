@@ -1,0 +1,82 @@
+{
+  "test_title": "Mốc M2 Integrated Pipeline Test (Qwen-LoRA + VieNeu-TTS Clean)",
+  "total_segments": 6,
+  "master_duration_s": 19.68,
+  "total_synth_time_s": 25.99,
+  "overall_rtf": 1.32,
+  "master_peak": 0.9082,
+  "timeline": [
+    {
+      "segment_order": 0,
+      "character": "Lão Hạc",
+      "voice_name": "Phạm Tuyên",
+      "emotion": "angry",
+      "intensity": 0.86,
+      "text": "Khốn nạn...",
+      "duration_s": 0.8,
+      "rtf": 2.46,
+      "peak": 0.8413,
+      "file": "m2_seg_00_Phạm Tuyên_angry.wav"
+    },
+    {
+      "segment_order": 1,
+      "character": "Lão Hạc",
+      "voice_name": "Phạm Tuyên",
+      "emotion": "neutral",
+      "intensity": 0.0,
+      "text": "Ông giáo ơi!",
+      "duration_s": 1.04,
+      "rtf": 1.78,
+      "peak": 0.5436,
+      "file": "m2_seg_01_Phạm Tuyên_neutral.wav"
+    },
+    {
+      "segment_order": 2,
+      "character": "Lão Hạc",
+      "voice_name": "Phạm Tuyên",
+      "emotion": "angry",
+      "intensity": 0.86,
+      "text": "Tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó...",
+      "duration_s": 3.36,
+      "rtf": 1.46,
+      "peak": 0.7432,
+      "file": "m2_seg_02_Phạm Tuyên_angry.wav"
+    },
+    {
+      "segment_order": 3,
+      "character": "Lão Hạc",
+      "voice_name": "Phạm Tuyên",
+      "emotion": "angry",
+      "intensity": 0.87,
+      "text": "Khốn nạn thân già này quá, ông giáo ơi!",
+      "duration_s": 2.48,
+      "rtf": 1.38,
+      "peak": 0.9082,
+      "file": "m2_seg_03_Phạm Tuyên_angry.wav"
+    },
+    {
+      "segment_order": 4,
+      "character": "Ông Giáo",
+      "voice_name": "Minh Quân",
+      "emotion": "neutral",
+      "intensity": 0.0,
+      "text": "Cụ cứ bình tĩnh ngồi uống chén nước đã, có chuyện gì từ từ rồi nói cụ ạ.",
+      "duration_s": 3.92,
+      "rtf": 1.33,
+      "peak": 0.6903,
+      "file": "m2_seg_04_Minh Quân_neutral.wav"
+    },
+    {
+      "segment_order": 5,
+      "character": "Người dẫn chuyện",
+      "voice_name": "Minh Đức",
+      "emotion": "sad",
+      "intensity": 0.75,
+      "text": "Đôi mắt lão ầng ậc nước, lão nghẹn ngào nhìn tôi như muốn van lơn một lời tha thứ.",
+      "duration_s": 5.68,
+      "rtf": 1.51,
+      "peak": 0.4393,
+      "file": "m2_seg_05_Minh Đức_sad.wav"
+    }
+  ]
+}

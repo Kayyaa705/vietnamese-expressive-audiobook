@@ -248,12 +248,12 @@ class ExpressiveProsodyEnhancer:
         audio: np.ndarray,
         emotion: str,
         intensity: float = 1.0,
-        enable_pitch_shift: bool = True,
+        enable_pitch_shift: bool = False,      # Mốc M2: Tắt hoàn toàn phase vocoder để bảo toàn 100% âm sắc tự nhiên
         enable_spectral_shaping: bool = True,
         enable_temporal_dynamics: bool = True,
-        enable_glottal_drive: bool = True,
-        enable_breathiness: bool = True,
-        enable_tremor: bool = True,
+        enable_glottal_drive: bool = False,    # Mốc M2: Tắt bão hòa phi tuyến khử hoàn toàn méo tiếng
+        enable_breathiness: bool = False,
+        enable_tremor: bool = False,
         max_peak: float = 0.92,
         seed: int = 42
     ) -> Tuple[np.ndarray, Dict[str, Any]]:

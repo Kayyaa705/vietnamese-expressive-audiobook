@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nghiệm Thu Toàn Trình Mốc M2 - Sách Nói Đa Nhân Vật Cảm Xúc</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0b1120; color: #f8fafc; margin: 0; padding: 30px; }
+  .container { max-width: 980px; margin: 0 auto; }
+  h1 { color: #38bdf8; font-size: 22px; margin-bottom: 6px; }
+  .subtitle { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+  .master-box { background: #1e293b; border: 1px solid #38bdf8; border-radius: 12px; padding: 24px; margin-bottom: 30px; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-right: 8px; }
+  .badge-sad { background: #1e3a8a; color: #93c5fd; }
+  .badge-neutral { background: #334155; color: #cbd5e1; }
+  audio { width: 100%; height: 42px; margin: 12px 0; }
+  .card { background: #131d31; border: 1px solid #1e293b; border-radius: 10px; padding: 18px; margin-bottom: 14px; }
+  .card-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .char-name { font-weight: 700; color: #38bdf8; font-size: 15px; }
+  .voice-tag { font-size: 12px; color: #94a3b8; }
+  .quote { font-style: italic; color: #e2e8f0; font-size: 14px; line-height: 1.5; }
+  .meta { font-size: 11px; color: #64748b; font-family: monospace; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎙️ NGHIỆM THU TOÀN TRÌNH MỐC M2: SÁCH NÓI ĐA NHÂN VẬT &amp; CẢM XÚC</h1>
+  <div class="subtitle">Tích hợp mô hình ngôn ngữ <strong>Qwen2.5-0.5B-Emotion-LoRA</strong> phân vai &amp; cảm xúc với <strong>VieNeu-TTS Clean Engine</strong></div>
+
+  <div class="master-box">
+    <div style="font-size: 18px; font-weight: 700; color: #38bdf8; margin-bottom: 4px;">🎧 BẢN MASTER SÁCH NÓI HOÀN CHỈNH (TRÍCH ĐOẠN LÃO HẠC)</div>
+    <div style="font-size: 13px; color: #94a3b8; margin-bottom: 12px;">Đã tự động ghép nối 6 câu thoại của 3 nhân vật (Lão Hạc, Ông Giáo, Người dẫn chuyện) | RTF: 1.32x | Peak: 0.908</div>
+    <audio controls>
+      <source src="m2_master_lao_hac_audiobook.wav" type="audio/wav">
+    </audio>
+  </div>
+
+  <h3 style="color: #cbd5e1; font-size: 16px; margin-bottom: 16px;">Chi tiết từng phân đoạn câu thoại do Qwen-LoRA điều phối:</h3>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-neutral">angry (α=0.86)</span>
+        <span class="char-name">Lão Hạc</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Phạm Tuyên</strong> (0.8s)</div>
+    </div>
+    <div class="quote">"Khốn nạn..."</div>
+    <audio controls preload="none">
+      <source src="m2_seg_00_Phạm Tuyên_angry.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 2.46x | Peak: 0.8413</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-neutral">neutral (α=0.0)</span>
+        <span class="char-name">Lão Hạc</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Phạm Tuyên</strong> (1.04s)</div>
+    </div>
+    <div class="quote">"Ông giáo ơi!"</div>
+    <audio controls preload="none">
+      <source src="m2_seg_01_Phạm Tuyên_neutral.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 1.78x | Peak: 0.5436</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-neutral">angry (α=0.86)</span>
+        <span class="char-name">Lão Hạc</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Phạm Tuyên</strong> (3.36s)</div>
+    </div>
+    <div class="quote">"Tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó..."</div>
+    <audio controls preload="none">
+      <source src="m2_seg_02_Phạm Tuyên_angry.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 1.46x | Peak: 0.7432</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-neutral">angry (α=0.87)</span>
+        <span class="char-name">Lão Hạc</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Phạm Tuyên</strong> (2.48s)</div>
+    </div>
+    <div class="quote">"Khốn nạn thân già này quá, ông giáo ơi!"</div>
+    <audio controls preload="none">
+      <source src="m2_seg_03_Phạm Tuyên_angry.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 1.38x | Peak: 0.9082</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-neutral">neutral (α=0.0)</span>
+        <span class="char-name">Ông Giáo</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Minh Quân</strong> (3.92s)</div>
+    </div>
+    <div class="quote">"Cụ cứ bình tĩnh ngồi uống chén nước đã, có chuyện gì từ từ rồi nói cụ ạ."</div>
+    <audio controls preload="none">
+      <source src="m2_seg_04_Minh Quân_neutral.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 1.33x | Peak: 0.6903</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <span class="badge badge-sad">sad (α=0.75)</span>
+        <span class="char-name">Người dẫn chuyện</span>
+      </div>
+      <div class="voice-tag">Giọng: <strong>Minh Đức</strong> (5.68s)</div>
+    </div>
+    <div class="quote">"Đôi mắt lão ầng ậc nước, lão nghẹn ngào nhìn tôi như muốn van lơn một lời tha thứ."</div>
+    <audio controls preload="none">
+      <source src="m2_seg_05_Minh Đức_sad.wav" type="audio/wav">
+    </audio>
+    <div class="meta">RTF: 1.51x | Peak: 0.4393</div>
+  </div>
+
+</div>
+</body>
+</html>
