@@ -1,0 +1,58 @@
+[
+  {
+    "status": "PASSED",
+    "attempts": 1,
+    "emotion": "sad",
+    "intensity": 0.5,
+    "duration_s": 7.04,
+    "cer": 0.0,
+    "peak": 0.6166,
+    "f0_mean_hz": 111.4,
+    "f0_std_hz": 25.1,
+    "asr_transcription": "Khốn nạn, ông giáo ơi, tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó. Khốn nạn thân già này quá, ông giáo ơi.",
+    "file_name": "loop_passed_sad_alpha_0.5.wav",
+    "description": "Buồn bã nhẹ nhàng (Mild Sadness)"
+  },
+  {
+    "status": "PASSED",
+    "attempts": 1,
+    "emotion": "sad",
+    "intensity": 0.8,
+    "duration_s": 7.04,
+    "cer": 0.0,
+    "peak": 0.6964,
+    "f0_mean_hz": 114.1,
+    "f0_std_hz": 29.8,
+    "asr_transcription": "Khốn nạn, ông giáo ơi, tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó. Khốn nạn thân già này quá, ông giáo ơi.",
+    "file_name": "loop_passed_sad_alpha_0.8.wav",
+    "description": "Buồn uất nghẹn vừa (Moderate Melancholy)"
+  },
+  {
+    "status": "PASSED",
+    "attempts": 1,
+    "emotion": "sad",
+    "intensity": 1.0,
+    "duration_s": 6.8,
+    "cer": 0.0,
+    "peak": 0.4889,
+    "f0_mean_hz": 118.4,
+    "f0_std_hz": 30.2,
+    "asr_transcription": "Khốn nạn, ông giáo ơi! Tôi già bằng này tuổi đầu rồi mà còn nỡ đi lừa một con chó. Khốn nạn thân già này quá, ông giáo ơi!",
+    "file_name": "loop_passed_sad_alpha_1.0.wav",
+    "description": "Đau đớn cao trào (Intense Tragic Grief)"
+  },
+  {
+    "status": "PASSED",
+    "attempts": 1,
+    "emotion": "neutral",
+    "intensity": 0.0,
+    "duration_s": 6.96,
+    "cer": 1.12,
+    "peak": 0.702,
+    "f0_mean_hz": 101.9,
+    "f0_std_hz": 20.1,
+    "asr_transcription": "Khốn nạn, ông giáo ơi, tôi già bằng này tuổi đâu rồi mà còn nỡ đi lừa một con chó. Khốn nạn thân già này quá, ông giáo ơi.",
+    "file_name": "loop_passed_neutral_alpha_0.0.wav",
+    "description": "Trung tính chuẩn mực (Baseline)"
+  }
+]
