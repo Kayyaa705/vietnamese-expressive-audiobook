@@ -108,3 +108,10 @@ Web/backend/outputs/
 !AB/Unified_Dataset_v1/v4_*.py
 !AB/Unified_Dataset_v1/v5_*.py
 !AB/Unified_Dataset_v1/*.json
+
+# Database & Local Testing
+*.db
+*.sqlite3
+*.sqlite
+*.bak*
+test_create.docx
