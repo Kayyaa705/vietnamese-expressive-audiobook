@@ -60,6 +60,7 @@ class TimelineSegment(Base):
     intensity = Column(Float, default=0.0)
     calibrated_gain = Column(Float, default=1.0)
     decoding_temperature = Column(Float, default=0.40)
+    conditioning_mode = Column(String(50), default="orthogonal_adapter")
     text = Column(Text, nullable=False)
     applied_text = Column(Text, nullable=True)
     audio_path = Column(String(500), nullable=True)
@@ -86,6 +87,7 @@ class TimelineSegment(Base):
             "intensity": self.intensity,
             "calibrated_gain": self.calibrated_gain,
             "decoding_temperature": self.decoding_temperature,
+            "conditioning_mode": self.conditioning_mode or "orthogonal_adapter",
             "text": self.text,
             "applied_text": self.applied_text or self.text,
             "audio_path": self.audio_path,

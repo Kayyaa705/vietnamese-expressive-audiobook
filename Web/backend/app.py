@@ -221,6 +221,7 @@ def update_project_segments(project_id: int, req: UpdateSegmentsRequest, db: Ses
             intensity=float(item.get("intensity", 0.0)),
             calibrated_gain=float(item.get("calibrated_gain", 1.0)),
             decoding_temperature=float(item.get("decoding_temperature", 0.40)),
+            conditioning_mode=item.get("conditioning_mode", "orthogonal_adapter"),
             text=item.get("text", ""),
             applied_text=item.get("applied_text", item.get("text", "")),
             valence=item.get("valence"),
@@ -253,8 +254,10 @@ def get_synthesis_progress(project_id: int):
     })
 
 @app.post("/api/projects/{project_id}/synthesize")
-def synthesize_project(project_id: int, db: Session = Depends(get_db)):
+def synthesize_project(project_id: int, req: Optional[Dict[str, Any]] = None, db: Session = Depends(get_db)):
     """Bước 3: Tổng hợp toàn bộ kịch bản sách nói qua AudiobookOrchestrator."""
+    cond_mode = (req or {}).get("conditioning_mode", "orthogonal_adapter")
+
     def on_progress(current: int, total: int, message: str, percent: int):
         synthesis_progress[project_id] = {
             "status": "processing",
@@ -269,14 +272,15 @@ def synthesize_project(project_id: int, db: Session = Depends(get_db)):
         "current": 0,
         "total": 0,
         "percent": 5,
-        "message": "Đang chuẩn bị Hàng đợi Đệm RAM Động & nạp mô hình TTS..."
+        "message": f"Đang chuẩn bị Hàng đợi Đệm RAM Động & nạp mô hình TTS ({cond_mode})..."
     }
 
     try:
         master_result = AudiobookOrchestrator.synthesize_project(
             project_id=project_id,
             db=db,
-            progress_callback=on_progress
+            progress_callback=on_progress,
+            conditioning_mode=cond_mode
         )
         synthesis_progress[project_id] = {
             "status": "done",
@@ -370,6 +374,23 @@ def get_audio_spectrogram(filename: str):
         raise HTTPException(status_code=500, detail=f"Lỗi tính toán Mel-Spectrogram: {str(e)}")
 
 # Gắn kết Frontend Static Files
+
+@app.get("/favicon.ico", include_in_schema=False)
+def get_favicon():
+    here = Path(__file__).resolve().parent
+    fav_candidates = [
+        FRONTEND_DIR / "favicon.ico",
+        FRONTEND_DIR / "dist" / "favicon.ico",
+        FRONTEND_DIR / "public" / "favicon.ico",
+        here / "static" / "favicon.ico",
+        here / "favicon.ico"
+    ]
+    for p in fav_candidates:
+        if p.exists():
+            return FileResponse(str(p), media_type="image/x-icon")
+    from fastapi.responses import Response
+    return Response(content=b"", media_type="image/x-icon", status_code=204)
+
 from fastapi.staticfiles import StaticFiles
 if FRONTEND_DIR.exists():
     app.mount("/", StaticFiles(directory=str(FRONTEND_DIR), html=True), name="frontend")
