@@ -1,0 +1,529 @@
+{
+  "version": "vieneu-archetype-calibration-v2-expressive",
+  "updated_at": "2026-11-06",
+  "description": "Per-Voice Acoustic Archetype Expressive Calibration Matrix for Emotional VieNeu-TTS Synthesis (v2 Expressive Unclamped)",
+  "optimal_decoding_temperature": 0.4,
+  "archetypes": {
+    "Deep Bass": {
+      "f0_range_hz": [
+        60.0,
+        125.0
+      ],
+      "gender": "male",
+      "description": "Giọng nam trầm ấm, tần số cơ sở thấp. Cần kiểm soát gain vừa phải để tránh vọt cao độ làm mất đặc trưng trầm tự nhiên.",
+      "default_gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    },
+    "Resonant Tenor": {
+      "f0_range_hz": [
+        125.0,
+        175.0
+      ],
+      "gender": "male",
+      "description": "Giọng nam trung vang khỏe, dải tần linh hoạt. Cần khống chế gain 0.85-0.95 để chống bão hòa âm trầm ở các nguyên âm hẹp.",
+      "default_gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Melodic Mezzo-Soprano": {
+      "f0_range_hz": [
+        180.0,
+        225.0
+      ],
+      "gender": "female",
+      "description": "Giọng nữ trung truyền cảm, âm vực cân bằng, độ rõ lời xuất sắc. Thể hiện tốt biểu cảm tinh tế, cần đẩy nhẹ gain cho Sad và Angry.",
+      "default_gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Bright High Soprano": {
+      "f0_range_hz": [
+        225.0,
+        280.0
+      ],
+      "gender": "female",
+      "description": "Giọng nữ cao thanh thoát, F0 cơ sở rất cao (>230 Hz). Cần khống chế gain tối đa <= 1.15 để tránh chói gắt hoặc bị nhận nhầm thành Angry.",
+      "default_gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    }
+  },
+  "contextual_punctuation_rules": {
+    "happy": "!",
+    "angry": "!",
+    "sad": "...",
+    "surprise": "!",
+    "fear": "...!",
+    "disgust": ".",
+    "neutral": "."
+  },
+  "voices": {
+    "Minh Quân": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 152.0,
+      "baseline_rms": -19.5,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Minh Đức": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 161.1,
+      "baseline_rms": -19.9,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Phạm Tuyên": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Deep Bass",
+      "baseline_f0": 101.5,
+      "baseline_rms": -19.9,
+      "gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    },
+    "Thái Sơn": {
+      "gender": "male",
+      "region": "Nam",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 129.4,
+      "baseline_rms": -19.3,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Xuân Vĩnh": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Deep Bass",
+      "baseline_f0": 102.3,
+      "baseline_rms": -19.9,
+      "gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    },
+    "Thanh Bình": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 165.1,
+      "baseline_rms": -19.4,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Trúc Ly": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 237.3,
+      "baseline_rms": -19.0,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Ngọc Linh": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Melodic Mezzo-Soprano",
+      "baseline_f0": 196.0,
+      "baseline_rms": -19.1,
+      "gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Đoan Trang": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 231.1,
+      "baseline_rms": -19.7,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Mai Anh": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 235.8,
+      "baseline_rms": -19.2,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Thục Đoan": {
+      "gender": "female",
+      "region": "Nam",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 238.3,
+      "baseline_rms": -19.0,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Minh Triết": {
+      "gender": "male",
+      "region": "Nam",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 150.4,
+      "baseline_rms": -18.9,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Thùy Dung": {
+      "gender": "female",
+      "region": "Nam",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 243.9,
+      "baseline_rms": -19.3,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Quang Sơn": {
+      "gender": "male",
+      "region": "Nam",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 146.5,
+      "baseline_rms": -20.5,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Ngọc Trân": {
+      "gender": "female",
+      "region": "Trung",
+      "archetype": "Melodic Mezzo-Soprano",
+      "baseline_f0": 187.1,
+      "baseline_rms": -19.2,
+      "gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Mỹ Duyên": {
+      "gender": "female",
+      "region": "Nam",
+      "archetype": "Bright High Soprano",
+      "baseline_f0": 255.2,
+      "baseline_rms": -19.4,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.38,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Quỳnh Anh": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Melodic Mezzo-Soprano",
+      "baseline_f0": 206.8,
+      "baseline_rms": -19.9,
+      "gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Đức Trí": {
+      "gender": "male",
+      "region": "Nam",
+      "archetype": "Deep Bass",
+      "baseline_f0": 96.9,
+      "baseline_rms": -19.9,
+      "gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    },
+    "Kim Thanh": {
+      "gender": "female",
+      "region": "Nam",
+      "archetype": "Melodic Mezzo-Soprano",
+      "baseline_f0": 218.3,
+      "baseline_rms": -20.4,
+      "gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Ngọc Huyền": {
+      "gender": "female",
+      "region": "Bắc",
+      "archetype": "Melodic Mezzo-Soprano",
+      "baseline_f0": 203.2,
+      "baseline_rms": -19.4,
+      "gains": {
+        "happy": 1.4,
+        "sad": 1.3,
+        "angry": 1.45,
+        "fear": 1.25,
+        "disgust": 1.32,
+        "surprise": 1.48
+      }
+    },
+    "Adam": {
+      "gender": "male",
+      "region": "Nam",
+      "archetype": "Deep Bass",
+      "baseline_f0": 91.6,
+      "baseline_rms": -19.4,
+      "gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    },
+    "Mạnh Dũng": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Resonant Tenor",
+      "baseline_f0": 141.7,
+      "baseline_rms": -19.3,
+      "gains": {
+        "happy": 1.35,
+        "sad": 1.25,
+        "angry": 1.4,
+        "fear": 1.2,
+        "disgust": 1.28,
+        "surprise": 1.42
+      }
+    },
+    "Anh Khôi": {
+      "gender": "male",
+      "region": "Bắc",
+      "archetype": "Deep Bass",
+      "baseline_f0": 119.6,
+      "baseline_rms": -19.0,
+      "gains": {
+        "happy": 1.3,
+        "sad": 1.2,
+        "angry": 1.35,
+        "fear": 1.15,
+        "disgust": 1.25,
+        "surprise": 1.38
+      }
+    }
+  },
+  "dynamic_decoding_schedule": {
+    "neutral": {
+      "temperature": 0.4,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repetition_penalty": 1.2
+    },
+    "happy": {
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 25,
+      "repetition_penalty": 1.15
+    },
+    "sad": {
+      "temperature": 0.38,
+      "top_p": 0.88,
+      "top_k": 18,
+      "repetition_penalty": 1.25
+    },
+    "angry": {
+      "temperature": 0.56,
+      "top_p": 0.92,
+      "top_k": 28,
+      "repetition_penalty": 1.15
+    },
+    "fear": {
+      "temperature": 0.42,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repetition_penalty": 1.2
+    },
+    "disgust": {
+      "temperature": 0.44,
+      "top_p": 0.9,
+      "top_k": 22,
+      "repetition_penalty": 1.2
+    },
+    "surprise": {
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 25,
+      "repetition_penalty": 1.15
+    }
+  },
+  "dynamic_energy_envelope": {
+    "neutral": {
+      "target_rms_db": -20.0,
+      "delta_db": 0.0,
+      "decay_slope": 1.0,
+      "attack_ms": 15.0
+    },
+    "happy": {
+      "target_rms_db": -18.2,
+      "delta_db": 1.8,
+      "decay_slope": 1.0,
+      "attack_ms": 12.0
+    },
+    "sad": {
+      "target_rms_db": -22.0,
+      "delta_db": -2.0,
+      "decay_slope": 0.78,
+      "attack_ms": 25.0
+    },
+    "angry": {
+      "target_rms_db": -16.5,
+      "delta_db": 3.5,
+      "decay_slope": 1.0,
+      "attack_ms": 8.0
+    },
+    "fear": {
+      "target_rms_db": -19.5,
+      "delta_db": 0.5,
+      "decay_slope": 0.9,
+      "attack_ms": 10.0
+    },
+    "disgust": {
+      "target_rms_db": -20.0,
+      "delta_db": 0.0,
+      "decay_slope": 0.95,
+      "attack_ms": 15.0
+    },
+    "surprise": {
+      "target_rms_db": -17.5,
+      "delta_db": 2.5,
+      "decay_slope": 1.0,
+      "attack_ms": 8.0
+    }
+  },
+  "classifier_free_guidance": {
+    "enabled": true,
+    "default_guidance_scale": 1.25,
+    "scales": {
+      "neutral": 1.0,
+      "happy": 1.25,
+      "sad": 1.25,
+      "angry": 1.3,
+      "fear": 1.2,
+      "disgust": 1.2,
+      "surprise": 1.25
+    }
+  }
+}

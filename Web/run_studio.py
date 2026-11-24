@@ -64,7 +64,7 @@ def open_browser():
 def main():
     print("=" * 80)
     print("    AUDIOBOOK STUDIO - HỆ THỐNG TRUYỆN NÓI BIỂU CẢM ĐA NHÂN VẬT TIẾNG VIỆT")
-    print("           Khoá Luận Tốt Nghiệp - Trường Đại học Quốc tế Hồng Bàng (HIU)")
+    print("=" * 80)
     print("=" * 80)
     print("\n[1/3] Khởi động Backend FastAPI (Port 8000)...")
     

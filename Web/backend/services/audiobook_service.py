@@ -60,7 +60,13 @@ class AudiobookOrchestrator:
         return [s.to_dict() for s in created_segments]
 
     @staticmethod
-    def synthesize_project(project_id: int, db: Session, engine_name: str = None, progress_callback: Any = None) -> Dict[str, Any]:
+    def synthesize_project(
+        project_id: int,
+        db: Session,
+        engine_name: str = None,
+        progress_callback: Any = None,
+        conditioning_mode: str = "orthogonal_adapter"
+    ) -> Dict[str, Any]:
         """Tổng hợp sách nói bằng động cơ TTS hiện hành qua Hàng đợi Đệm RAM Động."""
         proj = db.query(Project).filter(Project.id == project_id).first()
         if not proj:
@@ -70,9 +76,15 @@ class AudiobookOrchestrator:
         if not segs:
             raise ValueError("Dự án chưa có phân đoạn câu thoại. Vui lòng phân tích trước.")
 
-        seg_dicts = [s.to_dict() for s in segs]
+        seg_dicts = []
+        for s in segs:
+            d = s.to_dict()
+            if conditioning_mode and (not d.get("conditioning_mode") or d.get("conditioning_mode") == "orthogonal_adapter"):
+                d["conditioning_mode"] = conditioning_mode
+            seg_dicts.append(d)
+
         tts_engine = get_tts_engine(engine_name)
-        print(f"[Orchestrator] Khởi động tổng hợp bằng Động cơ: '{tts_engine.name}'...")
+        print(f"[Orchestrator] Khởi động tổng hợp bằng Động cơ: '{tts_engine.name}' (Kỹ thuật: '{conditioning_mode}')...")
 
         # Gọi động cơ tổng hợp với callback tiến độ
         result = tts_engine.synthesize_full_audiobook(

@@ -122,9 +122,11 @@ export const api = {
     }
   },
 
-  async synthesizeProject(projectId) {
+  async synthesizeProject(projectId, options = {}) {
     const res = await fetch(`${API_BASE}/projects/${projectId}/synthesize`, {
       method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(options),
     });
     if (!res.ok) {
       const err = await res.json();
