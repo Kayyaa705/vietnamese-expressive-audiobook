@@ -159,7 +159,8 @@ class CalibratedSynthesizer:
         use_contextual_punctuation: bool = False,
         reference_mode: str = "auto",
         cfg_scale: Union[str, float] = "auto",
-        use_energy_envelope: bool = True
+        use_energy_envelope: bool = True,
+        prosody_options: Optional[dict] = None
     ) -> Tuple[np.ndarray, dict]:
         """Generate high-quality emotional Vietnamese speech with calibrated gains, CFG, and dynamic schedule."""
         emo = emotion.lower()
@@ -247,8 +248,13 @@ class CalibratedSynthesizer:
 
             # 8. Apply Physiological Formant & Spectral Tilt Shaping (v5 Enhancer)
             if emo != "neutral" and len(audio) > 0:
+                global_expressive_enhancer.sr = self.sample_rate
                 audio, enh_trace = global_expressive_enhancer.enhance_audio(
-                    audio, emotion=emo, intensity=strength, max_peak=0.92
+                    audio,
+                    emotion=emo,
+                    intensity=strength,
+                    max_peak=0.92,
+                    **(prosody_options or {}),
                 )
                 trace["expressive_enhancement"] = enh_trace
 
