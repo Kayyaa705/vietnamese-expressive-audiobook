@@ -165,17 +165,17 @@ class ExpressiveProsodyEnhancer:
         except Exception:
             return audio
 
-    def _apply_pitch_expansion(self, audio: np.ndarray, shift_semitones: float) -> np.ndarray:
-        """Điều biến dịch chuyển và mở rộng dải cao độ F0 bằng Torchaudio phase vocoder."""
+    def _apply_pitch_expansion(self, audio: np.ndarray, shift_semitones: float) -> Tuple[np.ndarray, bool]:
+        """Điều biến dịch chuyển cao độ bằng Torchaudio phase vocoder."""
         if abs(shift_semitones) < 0.05 or len(audio) == 0:
-            return audio
+            return audio, False
 
         try:
             tx = torch.from_numpy(audio.copy()).unsqueeze(0)
             shifted_tx = AF.pitch_shift(tx, self.sr, n_steps=float(shift_semitones), n_fft=1024, hop_length=256)
-            return shifted_tx.squeeze(0).cpu().numpy().astype(np.float32)
+            return shifted_tx.squeeze(0).cpu().numpy().astype(np.float32), True
         except Exception:
-            return audio
+            return audio, False
 
     def _apply_vocal_tremor(self, audio: np.ndarray, rate_hz: float, depth: float) -> np.ndarray:
         """Mô phỏng vi chấn động dây thanh quản (Micro-Pitch/Amplitude Tremor) khi hoảng loạn hoặc nghẹn ngào."""
@@ -226,13 +226,14 @@ class ExpressiveProsodyEnhancer:
         driven = audio - drive_amount * np.tanh(2.5 * audio)
         return driven.astype(np.float32)
 
-    def _apply_breathiness(self, audio: np.ndarray, breath_db: float) -> np.ndarray:
-        """Bổ sung tiếng thở dốc nghẹn ngào (Micro Breathiness) tương quan với đường bao âm học."""
+    def _apply_breathiness(self, audio: np.ndarray, breath_db: float, seed: int = 42) -> np.ndarray:
+        """Bổ sung dải nhiễu hơi thở mô phỏng (Micro Breathiness) có cố định seed tái lập."""
         if breath_db <= -60.0 or len(audio) == 0:
             return audio
 
         n = len(audio)
-        noise = np.random.randn(n).astype(np.float32)
+        rng = np.random.RandomState(seed)
+        noise = rng.randn(n).astype(np.float32)
         # Bandpass noise 1800 - 3800 Hz
         b_noise = self._apply_parametric_eq(noise, center_freq=2800.0, gain_db=6.0, q=1.5)
         noise_gain = 10.0 ** (breath_db / 20.0)
@@ -247,16 +248,17 @@ class ExpressiveProsodyEnhancer:
         audio: np.ndarray,
         emotion: str,
         intensity: float = 1.0,
-        enable_pitch_shift: bool = True,
+        enable_pitch_shift: bool = False,      # Mốc M2: Tắt hoàn toàn phase vocoder để bảo toàn 100% âm sắc tự nhiên
         enable_spectral_shaping: bool = True,
         enable_temporal_dynamics: bool = True,
-        enable_glottal_drive: bool = True,
-        enable_breathiness: bool = True,
-        enable_tremor: bool = True,
-        max_peak: float = 0.92
+        enable_glottal_drive: bool = False,    # Mốc M2: Tắt bão hòa phi tuyến khử hoàn toàn méo tiếng
+        enable_breathiness: bool = False,
+        enable_tremor: bool = False,
+        max_peak: float = 0.92,
+        seed: int = 42
     ) -> Tuple[np.ndarray, Dict[str, Any]]:
         """
-        Nâng cao độ biểu cảm của sóng âm toàn diện 5 lớp dựa trên hồ sơ cảm xúc sinh lý học.
+        Nâng cao độ tương phản âm học của sóng âm qua 5 nhóm thao tác DSP chẩn đoán.
         Trả về: (audio_enhanced, trace_info)
         """
         emo = emotion.lower()
@@ -269,10 +271,11 @@ class ExpressiveProsodyEnhancer:
 
         # Lớp 1: Dynamic F0 Macro-Intonation (Pitch Expansion)
         shift_applied = 0.0
+        pitch_success = False
         if enable_pitch_shift and abs(profile["pitch_shift_semitones"]) > 0.1:
             eff_shift = profile["pitch_shift_semitones"] * eff_intensity
-            out = self._apply_pitch_expansion(out, shift_semitones=eff_shift)
-            shift_applied = eff_shift
+            out, pitch_success = self._apply_pitch_expansion(out, shift_semitones=eff_shift)
+            shift_applied = eff_shift if pitch_success else 0.0
 
         # Lớp 2: Temporal Declination & Attack Dynamics
         if enable_temporal_dynamics:
@@ -283,7 +286,7 @@ class ExpressiveProsodyEnhancer:
                 declination_slope=profile["declination_slope"] * eff_intensity
             )
 
-        # Lớp 3: Multi-band Physiological Formant Resonance
+        # Lớp 3: Multi-band Parametric Formant EQ
         if enable_spectral_shaping:
             presence_gain = profile["presence_gain_db"] * eff_intensity
             bass_gain = profile["bass_gain_db"] * eff_intensity
@@ -301,20 +304,20 @@ class ExpressiveProsodyEnhancer:
                 q=1.0
             )
 
-        # Lớp 4A: Nonlinear Glottal Over-Drive (Thanh môn gằn đanh)
+        # Lớp 4A: Nonlinear Glottal Over-Drive Saturation
         if enable_glottal_drive and profile["glottal_drive"] > 0.0:
             out = self._apply_glottal_drive(out, drive_amount=profile["glottal_drive"] * eff_intensity)
 
-        # Lớp 4B: Breathiness Injection (Tiếng thở thổn thức)
+        # Lớp 4B: Breathiness Noise Injection (Deterministic Seed)
         if enable_breathiness and profile["breathiness_db"] > -60.0:
-            out = self._apply_breathiness(out, breath_db=profile["breathiness_db"])
+            out = self._apply_breathiness(out, breath_db=profile["breathiness_db"], seed=seed)
 
-        # Lớp 4C: Vocal Tremor (Vi chấn động sinh lý)
+        # Lớp 4C: Vocal Tremor
         if enable_tremor and profile["tremor_rate_hz"] > 0.0:
             tremor_depth = profile["tremor_depth"] * eff_intensity
             out = self._apply_vocal_tremor(out, rate_hz=profile["tremor_rate_hz"], depth=tremor_depth)
 
-        # Lớp 5: Linear Headroom Limiter 0.92 (Bảo vệ âm học tuyệt đối không clipping)
+        # Lớp 5: Sample Peak Normalization (Giới hạn trần biên độ)
         peak = float(np.max(np.abs(out)))
         if peak > max_peak:
             out = out * (max_peak / max(peak, 1e-6))
@@ -324,11 +327,11 @@ class ExpressiveProsodyEnhancer:
             "emotion": emo,
             "effective_intensity": round(eff_intensity, 2),
             "pitch_shift_semitones": round(shift_applied, 2),
-            "presence_gain_applied_db": round(profile["presence_gain_db"] * eff_intensity, 2),
-            "bass_gain_applied_db": round(profile["bass_gain_db"] * eff_intensity, 2),
-            "glottal_drive_applied": (profile["glottal_drive"] > 0),
-            "breathiness_applied": (profile["breathiness_db"] > -60),
-            "tremor_applied": (profile["tremor_rate_hz"] > 0),
+            "presence_gain_applied_db": round(profile["presence_gain_db"] * eff_intensity, 2) if enable_spectral_shaping else 0.0,
+            "bass_gain_applied_db": round(profile["bass_gain_db"] * eff_intensity, 2) if enable_spectral_shaping else 0.0,
+            "glottal_drive_applied": bool(enable_glottal_drive and profile["glottal_drive"] > 0),
+            "breathiness_applied": bool(enable_breathiness and profile["breathiness_db"] > -60),
+            "tremor_applied": bool(enable_tremor and profile["tremor_rate_hz"] > 0),
             "final_peak": round(float(np.max(np.abs(out))), 4),
             "final_rms_db": round(float(20 * math.log10(max(np.sqrt(np.mean(out**2)), 1e-5))), 2)
         }

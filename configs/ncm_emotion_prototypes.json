@@ -1,0 +1,198 @@
+{
+  "neutral": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 186.88583956763463,
+      "f0_std": 44.61752740372431,
+      "f0_range": 210.60893724963455,
+      "rms_mean": 0.08320164453724156,
+      "dynamic_range_db": 10.159603600503027,
+      "spectral_centroid_mean": 1897.5635450504926,
+      "spectral_rolloff_mean": 3528.8035456191265,
+      "zero_crossing_rate": 0.03892882752353519,
+      "voiced_ratio": 0.6190612208901121,
+      "duration": 4.128695652173912
+    },
+    "dispersion_std": {
+      "f0_mean": 51.35274271584104,
+      "f0_std": 18.87028480766835,
+      "f0_range": 97.23811692029295,
+      "rms_mean": 0.007186007469500426,
+      "dynamic_range_db": 1.150976176875186,
+      "spectral_centroid_mean": 426.5844908193907,
+      "spectral_rolloff_mean": 932.5508387985947,
+      "zero_crossing_rate": 0.011741947491982208,
+      "voiced_ratio": 0.1047857866508539,
+      "duration": 0.7860097595800002
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm NEUTRAL tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "happy": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 176.5797911178689,
+      "f0_std": 31.05287707867521,
+      "f0_range": 150.99081946491606,
+      "rms_mean": 0.09306590550619623,
+      "dynamic_range_db": 9.437894581793833,
+      "spectral_centroid_mean": 2049.1804133801306,
+      "spectral_rolloff_mean": 3943.7029189265786,
+      "zero_crossing_rate": 0.03957575291822883,
+      "voiced_ratio": 0.6493054233031984,
+      "duration": 3.15
+    },
+    "dispersion_std": {
+      "f0_mean": 47.253802343856414,
+      "f0_std": 11.764174743396634,
+      "f0_range": 69.8731551069938,
+      "rms_mean": 0.0073141875503763,
+      "dynamic_range_db": 1.2587727450316932,
+      "spectral_centroid_mean": 518.9747175111283,
+      "spectral_rolloff_mean": 1103.3540235137827,
+      "zero_crossing_rate": 0.011001337617433172,
+      "voiced_ratio": 0.10783263638532738,
+      "duration": 1.3046838697554286
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm HAPPY tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "sad": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 171.43114414201307,
+      "f0_std": 34.92038451374424,
+      "f0_range": 160.99949753241322,
+      "rms_mean": 0.06561339484608691,
+      "dynamic_range_db": 9.828314876911808,
+      "spectral_centroid_mean": 1860.1011011563066,
+      "spectral_rolloff_mean": 3523.5865248588925,
+      "zero_crossing_rate": 0.03770303314431739,
+      "voiced_ratio": 0.6406081864537883,
+      "duration": 3.4478260869565216
+    },
+    "dispersion_std": {
+      "f0_mean": 44.98756957006847,
+      "f0_std": 13.972448600801943,
+      "f0_range": 67.34711493637704,
+      "rms_mean": 0.0028884886339705317,
+      "dynamic_range_db": 1.2002522914317666,
+      "spectral_centroid_mean": 464.89639195943107,
+      "spectral_rolloff_mean": 1052.6006879020501,
+      "zero_crossing_rate": 0.012823181012552119,
+      "voiced_ratio": 0.11208888696448775,
+      "duration": 1.0537261277784418
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm SAD tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "angry": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 192.02002160311127,
+      "f0_std": 44.95896815710722,
+      "f0_range": 201.1209504671335,
+      "rms_mean": 0.08630082092207411,
+      "dynamic_range_db": 11.747885158034636,
+      "spectral_centroid_mean": 1928.323362771621,
+      "spectral_rolloff_mean": 3613.871013663192,
+      "zero_crossing_rate": 0.040514098754583235,
+      "voiced_ratio": 0.6024586222569855,
+      "duration": 3.888695652173913
+    },
+    "dispersion_std": {
+      "f0_mean": 61.14911119967574,
+      "f0_std": 22.600374285940028,
+      "f0_range": 94.55902581804209,
+      "rms_mean": 0.017575140046477575,
+      "dynamic_range_db": 1.783020092567303,
+      "spectral_centroid_mean": 598.9344321564248,
+      "spectral_rolloff_mean": 1299.8266712129323,
+      "zero_crossing_rate": 0.013026997284327584,
+      "voiced_ratio": 0.12081706935365744,
+      "duration": 0.9991487870566367
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm ANGRY tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "fear": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 183.78001463928516,
+      "f0_std": 39.64372392599376,
+      "f0_range": 161.27213230119267,
+      "rms_mean": 0.07812187040184179,
+      "dynamic_range_db": 10.547889848057771,
+      "spectral_centroid_mean": 1948.3907369232238,
+      "spectral_rolloff_mean": 3734.3657576974156,
+      "zero_crossing_rate": 0.03919806349992449,
+      "voiced_ratio": 0.5830469195013822,
+      "duration": 3.1473913043478268
+    },
+    "dispersion_std": {
+      "f0_mean": 58.3429475461854,
+      "f0_std": 19.117436709934555,
+      "f0_range": 84.73434745087665,
+      "rms_mean": 0.018687631567496844,
+      "dynamic_range_db": 1.461163666111074,
+      "spectral_centroid_mean": 702.7119350276948,
+      "spectral_rolloff_mean": 1479.1597429151225,
+      "zero_crossing_rate": 0.019957055115388214,
+      "voiced_ratio": 0.16635131030472428,
+      "duration": 1.4985651612569542
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm FEAR tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "disgust": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 176.8553774166239,
+      "f0_std": 32.65567364701113,
+      "f0_range": 156.40044616915998,
+      "rms_mean": 0.07856556935154874,
+      "dynamic_range_db": 10.310971223088945,
+      "spectral_centroid_mean": 2212.3171411836897,
+      "spectral_rolloff_mean": 4219.411249398767,
+      "zero_crossing_rate": 0.048537732120161534,
+      "voiced_ratio": 0.6297741970579946,
+      "duration": 3.8795652173913044
+    },
+    "dispersion_std": {
+      "f0_mean": 48.38172644597482,
+      "f0_std": 10.463877857470663,
+      "f0_range": 58.96152128027285,
+      "rms_mean": 0.0022933283390436346,
+      "dynamic_range_db": 1.136947024129509,
+      "spectral_centroid_mean": 512.5203225783965,
+      "spectral_rolloff_mean": 1116.6896265656253,
+      "zero_crossing_rate": 0.011383242131716572,
+      "voiced_ratio": 0.0985953214594865,
+      "duration": 0.8085116667753839
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm DISGUST tối ưu trên 23 giọng đọc Việt Nam."
+  },
+  "surprise": {
+    "num_samples": 23,
+    "centroid": {
+      "f0_mean": 190.29314523828293,
+      "f0_std": 43.741124382073686,
+      "f0_range": 169.21573727820146,
+      "rms_mean": 0.09668525599915048,
+      "dynamic_range_db": 9.630474646818042,
+      "spectral_centroid_mean": 2159.319528285052,
+      "spectral_rolloff_mean": 4322.410774881083,
+      "zero_crossing_rate": 0.04264723803736567,
+      "voiced_ratio": 0.6035838950997082,
+      "duration": 2.9800000000000004
+    },
+    "dispersion_std": {
+      "f0_mean": 59.11721539496546,
+      "f0_std": 21.915500352328344,
+      "f0_range": 72.11306694987519,
+      "rms_mean": 0.013136708436096269,
+      "dynamic_range_db": 1.3728581119965606,
+      "spectral_centroid_mean": 626.6367760863125,
+      "spectral_rolloff_mean": 1526.2448666097914,
+      "zero_crossing_rate": 0.0145458047470793,
+      "voiced_ratio": 0.14713654608138524,
+      "duration": 1.4556725623215039
+    },
+    "description": "Véc-tơ tâm chuẩn biểu cảm SURPRISE tối ưu trên 23 giọng đọc Việt Nam."
+  }
+}
