@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  # 1. Động cơ Tổng hợp TTS VieNeu-TTS & Điều biến FiLM (FastAPI + GPU)
+  tts-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.gpu
+    container_name: vieneu_tts_backend
+    ports:
+      - "8000:8000"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      - ../AB/release_candidate_v4_locked:/app/AB/release_candidate_v4_locked:ro
+      - ../AB/Unified_Dataset_v1:/app/AB/Unified_Dataset_v1:ro
+      - ../AB/MODELS:/app/AB/MODELS:ro
+      - ./backend/outputs:/app/outputs
+      - ./backend/uploads:/app/uploads
+    environment:
+      - CUDA_VISIBLE_DEVICES=0
+      - STUDIO_TTS_ENGINE=vieneu_v4
+      - STUDIO_EMOTION_ANALYZER=hybrid
+      - LMSTUDIO_API_URL=http://host.docker.internal:1234/v1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+  # 2. Giao diện Web Studio (React Vite)
+  web-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: vieneu_web_frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - tts-backend
+    restart: unless-stopped
