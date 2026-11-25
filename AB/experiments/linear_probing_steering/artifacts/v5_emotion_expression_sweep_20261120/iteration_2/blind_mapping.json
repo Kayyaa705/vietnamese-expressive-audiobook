@@ -1,0 +1,20 @@
+[
+  {
+    "clip": "clip_A.wav",
+    "condition": "angry_context",
+    "emotion": "angry",
+    "strength": 1.0
+  },
+  {
+    "clip": "clip_B.wav",
+    "condition": "baseline",
+    "emotion": "neutral",
+    "strength": 0.0
+  },
+  {
+    "clip": "clip_C.wav",
+    "condition": "surprise_context",
+    "emotion": "surprise",
+    "strength": 0.9
+  }
+]

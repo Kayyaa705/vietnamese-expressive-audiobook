@@ -1,0 +1,82 @@
+=================================================================================================
+SƠ ĐỒ MẠNG LƯỚI KIM TỰ THÁP TỔ HỢP 6 KỸ THUẬT ÂM HỌC (PYRAMID COMBINATORIAL NETWORK)
+Khóa luận tốt nghiệp - ĐH Quốc tế Hồng Bàng (HIU 2026-2027) | Sinh viên: Nguyễn Tấn Đức
+=================================================================================================
+
+SƠ ĐỒ KIẾN TRÚC KIM TỰ THÁP (TỪNG TẦNG TỔ HỢP LÊN ĐỈNH CAO):
+
+                   [TẦNG 4: ĐỈNH KIM TỰ THÁP (APEX)]
+                 File 09 (Minh Quân) & File 10 (Thùy Dung)
+              Hội tụ toàn bộ cả 6 kỹ thuật [K1+K2+K3+K4+K5+K6]
+                                      ▲
+                                      │
+                 [TẦNG 3: SIÊU TỔ HỢP 5 KỸ THUẬT (MEGA)]
+          File 07 (Bỏ K5 Temporal)  │   File 08 (Bỏ K4 Formant)
+                                      ▲
+                     ┌────────────────┴────────────────┐
+          [TẦNG 2: LAI CHÉO CÁC CỤM CHỨC NĂNG (FUSION 4 KỸ THUẬT)]
+       File 04: Cụm A + B   │  File 05: Cụm A + C  │  File 06: Cụm B + C
+       (Biểu cảm + Xung lực)│ (Biểu cảm + Sáng rõ) │ (Thuần túy DSP)
+                     ▲                 ▲                 ▲
+           ┌─────────┴────────┐ ┌──────┴────────┐ ┌──────┴────────┐
+     [CỤM A (K1+K2)]     [CỤM B (K3+K5)]     [CỤM C (K4+K6)]
+     File 01: Thán từ    File 02: Giải mã    File 03: Formant EQ
+     & FiLM Gain 1.40    & Xung lực Attack   & Clean Mastering
+   =====================================================================
+   [TẦNG 0: NGUYÊN TỬ CƠ SỞ (6 KỸ THUẬT ĐẦU VÀO ĐỘC LẬP)]
+   K1: Thán từ & Dấu câu        │  K4: Parametric Formant (Presence 3kHz)
+   K2: FiLM Gain Modulation     │  K5: Temporal Dynamics (Attack boost)
+   K3: Dynamic Decoding (Temp)  │  K6: Clean Mastering (High-pass 75Hz)
+
+=================================================================================================
+DANH SÁCH CHI TIẾT 10 FILE ÂM THANH THEO TỪNG TẦNG KIM TỰ THÁP:
+
+[01] 01_Tang1_Khoi_A_NguNghia_Va_Gain_K1_K2.wav
+     Mã nút: T1_Block_A | Phân tầng: Tầng 1 (Tổ hợp 2 kỹ thuật)
+     Vector kích hoạt: [K1=1 K2=1 K3=0 K4=0 K5=0 K6=0] | Thời lượng: 4.48s
+     Nhận xét thính giác: Cụm Ngữ nghĩa & Năng lượng (K1 + K2): Thán từ + Gain 1.40. Cảm xúc bùng nổ tự nhiên.
+
+[02] 02_Tang1_Khoi_B_GiaiMa_Va_XungLuc_K3_K5.wav
+     Mã nút: T1_Block_B | Phân tầng: Tầng 1 (Tổ hợp 2 kỹ thuật)
+     Vector kích hoạt: [K1=0 K2=0 K3=1 K4=0 K5=1 K6=0] | Thời lượng: 2.96s
+     Nhận xét thính giác: Cụm Giải mã & Động lực học (K3 + K5): Câu thường, Temp 0.48 + Attack Boost 1.25. Tăng nhịp xung âm.
+
+[03] 03_Tang1_Khoi_C_Formant_Va_Mastering_K4_K6.wav
+     Mã nút: T1_Block_C | Phân tầng: Tầng 1 (Tổ hợp 2 kỹ thuật)
+     Vector kích hoạt: [K1=0 K2=0 K3=0 K4=1 K5=0 K6=1] | Thời lượng: 2.72s
+     Nhận xét thính giác: Cụm Âm học Sáng rõ (K4 + K6): Câu thường, Boost 3kHz + High-pass 75Hz. Giọng trong veo, thoát âm.
+
+[04] 04_Tang2_GhepCum_AB_BieuCam_XungLuc_K1_K2_K3_K5.wav
+     Mã nút: T2_Fusion_AB | Phân tầng: Tầng 2 (Tổ hợp 4 kỹ thuật: Khối A + Khối B)
+     Vector kích hoạt: [K1=1 K2=1 K3=1 K4=0 K5=1 K6=0] | Thời lượng: 4.24s
+     Nhận xét thính giác: Hợp nhất Khối A (Ngữ nghĩa) + Khối B (Xung lực): K1 + K2 + K3 + K5. Giọng giận dữ cực kỳ dồn dập, gắt gao.
+
+[05] 05_Tang2_GhepCum_AC_BieuCam_TrongTreo_K1_K2_K4_K6.wav
+     Mã nút: T2_Fusion_AC | Phân tầng: Tầng 2 (Tổ hợp 4 kỹ thuật: Khối A + Khối C)
+     Vector kích hoạt: [K1=1 K2=1 K3=0 K4=1 K5=0 K6=1] | Thời lượng: 4.48s
+     Nhận xét thính giác: Hợp nhất Khối A (Ngữ nghĩa) + Khối C (Sáng rõ): K1 + K2 + K4 + K6. Vừa giàu biểu cảm, vừa cực kỳ sáng rõ, không hề bị trầm.
+
+[06] 06_Tang2_GhepCum_BC_AmHoc_ThuanTuy_K3_K4_K5_K6.wav
+     Mã nút: T2_Fusion_BC | Phân tầng: Tầng 2 (Tổ hợp 4 kỹ thuật: Khối B + Khối C)
+     Vector kích hoạt: [K1=0 K2=0 K3=1 K4=1 K5=1 K6=1] | Thời lượng: 2.96s
+     Nhận xét thính giác: Hợp nhất Khối B (Động lực) + Khối C (Âm học): K3 + K4 + K5 + K6 trên câu thường. Đo lường sức mạnh thuần túy của DSP.
+
+[07] 07_Tang3_SieuToHop_KhongXungLuc_K1_K2_K3_K4_K6.wav
+     Mã nút: T3_Mega_A1 | Phân tầng: Tầng 3 (Tổ hợp 5 kỹ thuật: Bỏ qua K5 Temporal)
+     Vector kích hoạt: [K1=1 K2=1 K3=1 K4=1 K5=0 K6=1] | Thời lượng: 4.24s
+     Nhận xét thính giác: Siêu tổ hợp 5 kỹ thuật (K1+K2+K3+K4+K6): Đầy đủ Thán từ, Gain, Temp, Formant, Mastering. Mượt mà, âm vực rộng.
+
+[08] 08_Tang3_SieuToHop_KhongFormant_K1_K2_K3_K5_K6.wav
+     Mã nút: T3_Mega_A2 | Phân tầng: Tầng 3 (Tổ hợp 5 kỹ thuật: Bỏ qua K4 Formant)
+     Vector kích hoạt: [K1=1 K2=1 K3=1 K4=0 K5=1 K6=1] | Thời lượng: 4.24s
+     Nhận xét thính giác: Siêu tổ hợp 5 kỹ thuật (K1+K2+K3+K5+K6): Đầy đủ Thán từ, Gain, Temp, Xung lực Attack, Mastering. Đanh thép dứt khoát.
+
+[09] 09_Tang4_DinhKimTuThap_HoiTu_Du_6KyThuat_MinhQuan.wav
+     Mã nút: T4_Apex | Phân tầng: Tầng 4 (Đỉnh Kim Tự Tháp - Apex Node: K1+K2+K3+K4+K5+K6)
+     Vector kích hoạt: [K1=1 K2=1 K3=1 K4=1 K5=1 K6=1] | Thời lượng: 4.24s
+     Nhận xét thính giác: ĐỈNH KIM TỰ THÁP: Hội tụ toàn bộ 6 kỹ thuật. Giận dữ kịch tính, dồn dập đầu câu, sáng rõ thân câu, gọn gàng đuôi câu, âm sắc Studio hoàn hảo.
+
+[10] 10_Tang4_DinhKimTuThap_HoiTu_Du_6KyThuat_ThuyDung_VuiVe.wav
+     Mã nút: T4_Apex_Nu | Phân tầng: Tầng 4 (Đỉnh Kim Tự Tháp - Thùy Dung Vui Vẻ: 6 Kỹ Thuật)
+     Vector kích hoạt: [K1=1 K2=1 K3=1 K4=1 K5=1 K6=1] | Thời lượng: 4.16s
+     Nhận xét thính giác: ĐỈNH KIM TỰ THÁP (Nữ Thùy Dung - Vui vẻ): Thán từ + Gain 1.40 + Temp 0.48 + Formant tươi sáng + Mastering. Tươi vui, rạng rỡ, ngọt ngào.

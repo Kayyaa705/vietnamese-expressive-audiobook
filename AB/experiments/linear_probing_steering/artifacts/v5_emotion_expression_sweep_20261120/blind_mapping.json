@@ -1,0 +1,56 @@
+[
+  {
+    "clip": "clip_A.wav",
+    "condition": "surprise_s1.0_pitch_dsp",
+    "emotion": "surprise",
+    "strength": 1.0
+  },
+  {
+    "clip": "clip_B.wav",
+    "condition": "baseline",
+    "emotion": "neutral",
+    "strength": 0.0
+  },
+  {
+    "clip": "clip_C.wav",
+    "condition": "angry_s0.8_pitch_dsp",
+    "emotion": "angry",
+    "strength": 0.8
+  },
+  {
+    "clip": "clip_D.wav",
+    "condition": "angry_s0.9_pitch_dsp",
+    "emotion": "angry",
+    "strength": 0.9
+  },
+  {
+    "clip": "clip_E.wav",
+    "condition": "angry_s055_current",
+    "emotion": "angry",
+    "strength": 0.55
+  },
+  {
+    "clip": "clip_F.wav",
+    "condition": "angry_s1.0_pitch_dsp",
+    "emotion": "angry",
+    "strength": 1.0
+  },
+  {
+    "clip": "clip_G.wav",
+    "condition": "surprise_s055_current",
+    "emotion": "surprise",
+    "strength": 0.55
+  },
+  {
+    "clip": "clip_H.wav",
+    "condition": "surprise_s0.8_pitch_dsp",
+    "emotion": "surprise",
+    "strength": 0.8
+  },
+  {
+    "clip": "clip_I.wav",
+    "condition": "surprise_s0.9_pitch_dsp",
+    "emotion": "surprise",
+    "strength": 0.9
+  }
+]

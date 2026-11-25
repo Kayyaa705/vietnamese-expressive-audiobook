@@ -1,0 +1,33 @@
+{
+  "title": "BÁO CÁO THẨM ĐỊNH BỘ DỮ LIỆU 1,000 MẪU TINH TÚY (CURATED ELITE 1000 DATASET)",
+  "timestamp": "2026-11-15 02:45:07",
+  "target_dir": "E:\\KLTN\\Dataset_1000_Elite_Curated_Master",
+  "total_samples": 1002,
+  "emotion_breakdown": {
+    "neutral": 144,
+    "happy": 143,
+    "sad": 143,
+    "angry": 143,
+    "fear": 143,
+    "disgust": 143,
+    "surprise": 143
+  },
+  "language_breakdown": {
+    "vi (Vietnamese Tone Anchor)": 315,
+    "en (Expressive Intensity Anchor)": 687
+  },
+  "source_breakdown": {
+    "All_23_Voices_Master_Suite": 161,
+    "audio_outputs_168": 154,
+    "TESS": 393,
+    "RAVDESS": 294
+  },
+  "acoustic_quality": {
+    "mean_duration_s": 3.74,
+    "min_duration_s": 1.8,
+    "max_duration_s": 24.0,
+    "mean_snr_db": 62.26,
+    "max_true_peak": 0.9,
+    "clipping_count": 0
+  }
+}

@@ -1,0 +1,100 @@
+=========================================================================================
+THƯ MỤC THỰC NGHIỆM SO SÁNH BÓC TÁCH CẢI THIỆN ĐẦU RA ÂM THANH (ABLATION SUITE)
+Dự án Khóa luận tốt nghiệp - ĐH Quốc tế Hồng Bàng (HIU 2026-2027)
+Sinh viên: Nguyễn Tấn Đức (MSSV: 2311110116)
+=========================================================================================
+
+Mục đích: Kiểm chứng bằng thính giác từng yếu tố kỹ thuật giúp cải thiện chất lượng âm thanh
+mà KHÔNG DÙNG bộ lọc VIB ép nhân tạo (vốn gây trầm đục và mất biểu cảm).
+
+Thứ tự nghe kiến nghị:
+
+--- PHẦN 1: GIỌNG NAM MINH QUÂN (CẢM XÚC GIẬN DỮ) ---
+01. Nghe [01_MinhQuan_Goc]: Giọng trần thuật đều đều, thiếu xung lực.
+02. Nghe [02_MinhQuan_DonLe_ChiThem_ThanTu]: Thấy ngay ngữ điệu và độ gắt tăng vọt chỉ nhờ câu từ.
+03. Nghe [03_MinhQuan_DonLe_ChiTang_Gain]: Thấy âm lực và độ dày của giọng tăng lên.
+04. Nghe [04_MinhQuan_DonLe_Chi_Mastering]: Thấy âm thanh thoát hẳn ra loa, sáng rõ, hết bị ù đục.
+05. Nghe [05_MinhQuan_GhepDoi_ThanTu_Va_Gain]: Cảm xúc bùng nổ, uy lực và đanh thép.
+06. Nghe [06_MinhQuan_GhepDoi_ThanTu_Va_Mastering]: Diễn xuất tự nhiên trong trẻo.
+07. Nghe [07_MinhQuan_ToHopToanDien_Chuan_Studio]: Đỉnh cao hoàn hảo! Sáng rõ, F0 kịch tính, chuẩn phát thanh.
+13. BẤM NGHE [13_DoiChung_Ban_VIB_Cu]: Để thấy rõ bản VIB cũ bị trầm đục và nghẽn âm như thế nào so với bản 07!
+
+--- PHẦN 2: GIỌNG NỮ THÙY DUNG (CẢM XÚC VUI VẺ) ---
+08. Nghe [08_ThuyDung_Goc]: Giọng nữ trần thuật bình thường.
+09. Nghe [09_ThuyDung_DonLe_ChiThem_ThanTu]: Nghe thấy niềm vui tươi sáng bật lên qua thán từ.
+10. Nghe [10_ThuyDung_DonLe_ChiTang_Gain]: Âm lượng và độ hào hứng dày dặn hơn.
+11. Nghe [11_ThuyDung_GhepDoi_ThanTu_Va_Gain]: Vui vẻ rõ nét, năng lượng tích cực.
+12. Nghe [12_ThuyDung_ToHopToanDien_Chuan_Studio]: Giọng nữ trong trẻo, rạng rỡ, ngọt ngào, đạt chuẩn Audiobook Studio.
+14. BẤM NGHE [14_DoiChung_Ban_VIB_Cu]: Để đối chiếu với bản VIB cũ.
+
+=========================================================================================
+
+[01] 01_MinhQuan_Goc_CauThoaiThuong_Gain1.0_KhongMaster.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 2.72s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Baseline gốc sơ khai: Câu trần thuật khô khan, Gain 1.0, Temp 0.40, không qua lọc âm. (Nghe giọng đều đều, thiếu xung lực giận).
+
+[02] 02_MinhQuan_DonLe_ChiThem_ThanTu_DauCau.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 4.24s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Đơn lẻ Factor 1 (Prompt): Thêm thán từ 'Đồ khốn khiếp!' + dấu '?!', Gain 1.0, không lọc âm. (Nghe ngữ điệu gắt lên tự nhiên nhờ cơ chế Attention).
+
+[03] 03_MinhQuan_DonLe_ChiTang_Gain_1p40.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 2.64s
+     Cấu hình: Gain=1.4 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Đơn lẻ Factor 2 (Gain FiLM): Giữ câu thường, chỉ tăng Gain lên 1.40. (Nghe âm lực mạnh và dồn nén hơn).
+
+[04] 04_MinhQuan_DonLe_Chi_Mastering_KhửTram_SangGiong.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 2.72s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=BẬT (75Hz + 3kHz)
+     Chi tiết: Đơn lẻ Factor 3 (Mastering): Giữ câu thường, Gain 1.0, nhưng qua bộ High-Pass 75Hz + Boost 3kHz. (Nghe âm thanh thoát hẳn ra loa, hết bị ù đục).
+
+[05] 05_MinhQuan_GhepDoi_ThanTu_Va_Gain1p40.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 4.48s
+     Cấu hình: Gain=1.4 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Ghép đôi Factor 1 + 2: Thán từ + Gain 1.40. (Cảm xúc bùng nổ rõ rệt, uy lực và đanh thép).
+
+[06] 06_MinhQuan_GhepDoi_ThanTu_Va_Mastering.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 4.24s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=BẬT (75Hz + 3kHz)
+     Chi tiết: Ghép đôi Factor 1 + 3: Thán từ + Mastering. (Diễn xuất tự nhiên kết hợp dải âm thanh trong veo, sáng rõ).
+
+[07] 07_MinhQuan_ToHopToanDien_Chuan_Studio_CaoCap.wav
+     Nhân vật: Minh Quân | Cảm xúc: angry | Thời lượng: 4.24s
+     Cấu hình: Gain=1.4 | Temp=0.48 | Mastering=BẬT (75Hz + 3kHz)
+     Chi tiết: Tổ hợp toàn diện tối ưu (Golden Recipe): Thán từ + Gain 1.40 + Temp 0.48 + Mastering 75Hz/3kHz. (Đỉnh cao biểu cảm Audiobook: vừa dữ dội, vừa sáng rõ, không hề bị trầm đục).
+
+[08] 08_ThuyDung_Goc_CauThoaiThuong_Gain1.0_KhongMaster.wav
+     Nhân vật: Thùy Dung | Cảm xúc: happy | Thời lượng: 2.4s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Baseline gốc Nữ: Câu trần thuật khô khan, Gain 1.0, Temp 0.40, không qua lọc âm.
+
+[09] 09_ThuyDung_DonLe_ChiThem_ThanTu_DauCau.wav
+     Nhân vật: Thùy Dung | Cảm xúc: happy | Thời lượng: 3.12s
+     Cấu hình: Gain=1.0 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Đơn lẻ Factor 1: Thêm thán từ 'Ôi tuyệt vời quá!', Gain 1.0, không lọc âm. (Nghe giọng tươi vui tự nhiên).
+
+[10] 10_ThuyDung_DonLe_ChiTang_Gain_1p40.wav
+     Nhân vật: Thùy Dung | Cảm xúc: happy | Thời lượng: 2.56s
+     Cấu hình: Gain=1.4 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Đơn lẻ Factor 2: Câu thường, chỉ tăng Gain lên 1.40.
+
+[11] 11_ThuyDung_GhepDoi_ThanTu_Va_Gain1p40.wav
+     Nhân vật: Thùy Dung | Cảm xúc: happy | Thời lượng: 3.44s
+     Cấu hình: Gain=1.4 | Temp=0.4 | Mastering=TẮT
+     Chi tiết: Ghép đôi: Thán từ + Gain 1.40.
+
+[12] 12_ThuyDung_ToHopToanDien_Chuan_Studio_CaoCap.wav
+     Nhân vật: Thùy Dung | Cảm xúc: happy | Thời lượng: 3.28s
+     Cấu hình: Gain=1.4 | Temp=0.48 | Mastering=BẬT (75Hz + 3kHz)
+     Chi tiết: Tổ hợp toàn diện Nữ: Thán từ + Gain 1.40 + Temp 0.48 + Mastering. (Giọng nữ thanh thoát, rạng rỡ, trong trẻo đỉnh cao).
+
+[13] 13_DoiChung_Ban_VIB_Cu_Bi_Tram_De_So_Sanh.wav
+     Nhân vật: Bản lọc VIB cũ | Cảm xúc: angry | Thời lượng: 3.28s
+     Cấu hình: Gain=N/A | Temp=N/A | Mastering=Lọc VIB nén
+     Chi tiết: Bản lọc VIB cũ trước đây bị nén nghẽn tần số cao: Giọng bị trầm vô cùng và cảm xúc yếu.
+
+[14] 14_DoiChung_Ban_VIB_Cu_VuiVe_De_So_Sanh.wav
+     Nhân vật: Bản lọc VIB cũ | Cảm xúc: happy | Thời lượng: 5.28s
+     Cấu hình: Gain=N/A | Temp=N/A | Mastering=Lọc VIB nén
+     Chi tiết: Bản lọc VIB cũ trước đây bị nén nghẽn tần số cao.

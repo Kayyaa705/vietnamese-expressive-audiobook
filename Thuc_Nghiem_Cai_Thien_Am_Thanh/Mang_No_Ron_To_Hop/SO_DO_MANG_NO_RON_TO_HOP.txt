@@ -1,0 +1,66 @@
+==========================================================================================================
+MẠNG NƠ-RON TỔ HỢP ÂM HỌC ĐA TẦNG (MULTI-LAYER NEURAL SYNTHESIS NETWORK - 4 LAYERS)
+Khóa luận tốt nghiệp - ĐH Quốc tế Hồng Bàng (HIU 2026-2027) | Sinh viên: Nguyễn Tấn Đức (MSSV 2311110116)
+==========================================================================================================
+
+SƠ ĐỒ KIẾN TRÚC MẠNG NƠ-RON (FEED-FORWARD NETWORK VỚI RESIDUAL SKIP CONNECTIONS):
+
+  [INPUT LAYER: 6 ĐẶC TRƯNG CƠ SỞ] ──> [HIDDEN LAYER 1: 4 NƠ-RON] ──> [HIDDEN LAYER 2: 3 NƠ-RON] ──> [OUTPUT: 3 HEADS]
+  X1: Prompt Thán từ                   H1.1: Ngữ điệu & Kịch tính      H2.1: Bộc phát Cao trào         Head 1: Kịch Truyền Thanh
+  X2: FiLM Gain 1.40                   H1.2: Màu giọng Thanh quản      H2.2: Cân bằng Studio           Head 2: Sách Nói Tiểu Thuyết
+  X3: Decoding Temp                    H1.3: Xung âm Tiết tấu          H2.3: Ấm áp Sâu lắng            Head 3: Phát Thanh Tài Liệu
+  X4: Formant EQ 3kHz                  H1.4: Độ trong Studio
+  X5: Temporal Attack
+  X6: Clean Mastering 75Hz
+
+==========================================================================================================
+
+[01] 01_HiddenLayer1_Neuron_NgữĐiệu_KịchTính.wav
+     Nơ-ron: H1_1 | Tầng mạng: Hidden Layer 1 (Nơ-ron Ngữ điệu & Kịch tính)
+     Trọng số liên kết W: W: [X1: 0.9, X2: 0.8, X3: 0.9, X4: 0.0, X5: 0.0, X6: 0.0]
+     Đặc trưng thính giác: Neuron H1.1 (Prosodic Momentum): Nhận kích hoạt từ X1 (Prompt), X2 (Gain), X3 (Temp). Đẩy dải F0 và ngữ điệu dồn dập.
+
+[02] 02_HiddenLayer1_Neuron_MàuGiọng_ThanhQuản.wav
+     Nơ-ron: H1_2 | Tầng mạng: Hidden Layer 1 (Nơ-ron Màu giọng & Thanh quản)
+     Trọng số liên kết W: W: [X1: 0.0, X2: 0.6, X3: 0.0, X4: 0.9, X5: 0.0, X6: 0.7]
+     Đặc trưng thính giác: Neuron H1.2 (Vocal Tract Formant): Nhận kích hoạt từ X2 (Gain), X4 (Formant 3kHz), X6 (Mastering). Giọng đanh thép, sáng rõ, thoát âm.
+
+[03] 03_HiddenLayer1_Neuron_XungÂm_TiếtTấu.wav
+     Nơ-ron: H1_3 | Tầng mạng: Hidden Layer 1 (Nơ-ron Xung âm & Tiết tấu)
+     Trọng số liên kết W: W: [X1: 0.8, X2: 0.0, X3: 0.4, X4: 0.0, X5: 0.9, X6: 0.0]
+     Đặc trưng thính giác: Neuron H1.3 (Rhythmic Attack): Nhận kích hoạt từ X1 (Prompt), X5 (Temporal Attack +30%). Tạo độ bộc phát xung lực tấn công đầu câu.
+
+[04] 04_HiddenLayer1_Neuron_ĐộTrong_ChuẩnStudio.wav
+     Nơ-ron: H1_4 | Tầng mạng: Hidden Layer 1 (Nơ-ron Độ trong & Chuẩn Studio)
+     Trọng số liên kết W: W: [X1: 0.0, X2: 0.0, X3: 0.0, X4: 0.5, X5: 0.0, X6: 1.0]
+     Đặc trưng thính giác: Neuron H1.4 (Acoustic Purity): Nhận kích hoạt từ X4 (Formant nhẹ), X6 (High-Pass 80Hz + Limiter). Khử hoàn toàn trầm đục và nhiễu sub-bass.
+
+[05] 05_HiddenLayer2_Neuron_BộcPhát_CaoTrào_Tension.wav
+     Nơ-ron: H2_1 | Tầng mạng: Hidden Layer 2 (Neuron Bộc phát Cao trào - High Tension)
+     Trọng số liên kết W: W: 0.6*H1.1 + 0.4*H1.3 + Residual(X1, X2)
+     Đặc trưng thính giác: Neuron H2.1: Lai chéo Ngữ điệu H1.1 và Xung âm H1.3 + Skip connection từ X1, X2. Âm lực giận dữ đạt mức căng thẳng kịch tính cực độ.
+
+[06] 06_HiddenLayer2_Neuron_CânBằng_Audiobook_MượtMà.wav
+     Nơ-ron: H2_2 | Tầng mạng: Hidden Layer 2 (Neuron Cân bằng Audiobook Studio)
+     Trọng số liên kết W: W: 0.4*H1.1 + 0.3*H1.2 + 0.3*H1.4 + Residual(X6)
+     Đặc trưng thính giác: Neuron H2.2: Lai chéo Ngữ điệu H1.1, Màu giọng H1.2 và Độ trong H1.4 + Skip connection từ X6. Biểu cảm tự nhiên, nghe lâu không mỏi tai.
+
+[07] 07_HiddenLayer2_Neuron_ẤmÁp_SâuLắng_Resonance.wav
+     Nơ-ron: H2_3 | Tầng mạng: Hidden Layer 2 (Neuron Ấm áp Sâu lắng - Deep Resonance)
+     Trọng số liên kết W: W: 0.5*H1.2 + 0.5*H1.4
+     Đặc trưng thính giác: Neuron H2.3: Lai chéo Màu giọng H1.2 và Độ trong H1.4 trên câu văn bình thản. Tạo chất giọng ấm ngực, sang trọng, chắc tiếng.
+
+[08] 08_OutputLayer_Head1_KịchTruyềnThanh_ĐiệnẢnh_AudioDrama.wav
+     Nơ-ron: Y1_Head_Drama | Tầng mạng: Output Layer: Head 1 - Kịch Truyền Thanh / Audio Drama
+     Trọng số liên kết W: Softmax[ 0.7*H2.1 + 0.3*H2.2 ]
+     Đặc trưng thính giác: HEAD 1 (Kịch truyền thanh): Kết hợp cao độ kịch tính của H2.1 và độ sắc sảo của H2.2. Đanh thép, bộc phát dữ dội, tương phản điện ảnh.
+
+[09] 09_OutputLayer_Head2_SáchNóiTiểuThuyết_TruyềnCảm_Audiobook.wav
+     Nơ-ron: Y2_Head_Novel | Tầng mạng: Output Layer: Head 2 - Sách Nói Tiểu Thuyết / Novel Audiobook
+     Trọng số liên kết W: Softmax[ 0.75*H2.2 + 0.25*H2.3 ]
+     Đặc trưng thính giác: HEAD 2 (Sách nói tiểu thuyết): Dòng chảy mượt mà, diễn xuất cảm xúc tự nhiên, sáng rõ từng phụ âm, đạt chuẩn nghe đường dài.
+
+[10] 10_OutputLayer_Head3_PhátThanhTàiLiệu_ChínhLuận_Broadcast.wav
+     Nơ-ron: Y3_Head_Broadcast | Tầng mạng: Output Layer: Head 3 - Phát Thanh Tài Liệu / Broadcast
+     Trọng số liên kết W: Softmax[ 0.2*H2.2 + 0.8*H2.3 ]
+     Đặc trưng thính giác: HEAD 3 (Phát thanh tài liệu): Câu văn điềm đạm, không thán từ nhưng dải tần sáng trong vắt, sang trọng, chuẩn đài tiếng nói quốc gia.

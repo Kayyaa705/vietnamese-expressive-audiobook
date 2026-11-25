@@ -1,0 +1,39 @@
+{
+  "text": "Tại sao ngươi dám làm điều kinh khủng này với ta? Ta không thể nào tha thứ được!",
+  "emotion": "angry",
+  "voice": "Minh Đức",
+  "target_layers": [
+    4,
+    8,
+    10
+  ],
+  "alpha": 1.8,
+  "baseline": {
+    "path": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\synthesis_comparison\\A_baseline_neutral.wav",
+    "duration_s": 4.64
+  },
+  "naive_steering": {
+    "path": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\synthesis_comparison\\B_naive_steering_alpha_1.8_angry.wav",
+    "stats": {
+      "mean_orig_norm": 27.3888,
+      "mean_steered_norm": 27.2506,
+      "mean_final_norm": 27.2506,
+      "norm_inflation_pct": -0.5,
+      "mean_angular_shift_deg": 5.02,
+      "renormalized": false
+    },
+    "duration_s": 4.8
+  },
+  "renormalized_steering": {
+    "path": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\synthesis_comparison\\C_renormalized_steering_alpha_1.8_angry.wav",
+    "stats": {
+      "mean_orig_norm": 27.481,
+      "mean_steered_norm": 27.3446,
+      "mean_final_norm": 27.4795,
+      "norm_inflation_pct": -0.01,
+      "mean_angular_shift_deg": 4.96,
+      "renormalized": true
+    },
+    "duration_s": 5.12
+  }
+}

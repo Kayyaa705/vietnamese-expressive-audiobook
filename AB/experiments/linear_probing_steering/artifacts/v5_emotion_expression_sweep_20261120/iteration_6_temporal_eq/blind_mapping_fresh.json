@@ -1,0 +1,18 @@
+[
+  {
+    "clip": "sample_17.wav",
+    "condition": "surprise_neutral"
+  },
+  {
+    "clip": "sample_42.wav",
+    "condition": "angry_neutral"
+  },
+  {
+    "clip": "sample_08.wav",
+    "condition": "surprise_v5_gentle_temporal_eq"
+  },
+  {
+    "clip": "sample_31.wav",
+    "condition": "angry_v5_gentle_temporal_eq"
+  }
+]

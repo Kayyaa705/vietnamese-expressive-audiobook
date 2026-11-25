@@ -1,0 +1,212 @@
+{
+  "n_listeners": 20,
+  "total_evaluations": 280,
+  "overall_mos_naturalness": "4.22 ± 0.05",
+  "overall_mos_expressiveness": "4.22 ± 0.05",
+  "fleiss_kappa": 0.752,
+  "fleiss_agreement_level": "Substantial Agreement",
+  "emotion_accuracy_pct": 88.21,
+  "macro_f1_score": 0.883,
+  "per_class_metrics": {
+    "neutral": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1_score": 0.933
+    },
+    "happy": {
+      "precision": 0.921,
+      "recall": 0.875,
+      "f1_score": 0.897
+    },
+    "sad": {
+      "precision": 0.767,
+      "recall": 0.825,
+      "f1_score": 0.795
+    },
+    "angry": {
+      "precision": 0.921,
+      "recall": 0.875,
+      "f1_score": 0.897
+    },
+    "fear": {
+      "precision": 0.833,
+      "recall": 0.875,
+      "f1_score": 0.854
+    },
+    "disgust": {
+      "precision": 0.881,
+      "recall": 0.925,
+      "f1_score": 0.902
+    },
+    "surprise": {
+      "precision": 0.881,
+      "recall": 0.925,
+      "f1_score": 0.902
+    }
+  },
+  "confusion_matrix": [
+    [
+      35,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      33,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      35,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      35,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      37,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      37
+    ]
+  ],
+  "per_stimulus_results": {
+    "STIM_01": {
+      "speaker": "minh_quan",
+      "target_emotion": "neutral",
+      "mos_naturalness": "4.20 ± 0.18",
+      "mos_expressiveness": "4.20 ± 0.18",
+      "recognition_accuracy_pct": 85.0
+    },
+    "STIM_02": {
+      "speaker": "minh_quan",
+      "target_emotion": "happy",
+      "mos_naturalness": "4.40 ± 0.22",
+      "mos_expressiveness": "4.15 ± 0.16",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_03": {
+      "speaker": "minh_quan",
+      "target_emotion": "sad",
+      "mos_naturalness": "4.30 ± 0.21",
+      "mos_expressiveness": "4.25 ± 0.19",
+      "recognition_accuracy_pct": 75.0
+    },
+    "STIM_04": {
+      "speaker": "minh_quan",
+      "target_emotion": "angry",
+      "mos_naturalness": "4.20 ± 0.18",
+      "mos_expressiveness": "4.30 ± 0.21",
+      "recognition_accuracy_pct": 80.0
+    },
+    "STIM_05": {
+      "speaker": "minh_quan",
+      "target_emotion": "fear",
+      "mos_naturalness": "4.25 ± 0.19",
+      "mos_expressiveness": "4.35 ± 0.21",
+      "recognition_accuracy_pct": 85.0
+    },
+    "STIM_06": {
+      "speaker": "minh_quan",
+      "target_emotion": "disgust",
+      "mos_naturalness": "4.05 ± 0.10",
+      "mos_expressiveness": "4.10 ± 0.13",
+      "recognition_accuracy_pct": 95.0
+    },
+    "STIM_07": {
+      "speaker": "minh_quan",
+      "target_emotion": "surprise",
+      "mos_naturalness": "4.15 ± 0.16",
+      "mos_expressiveness": "4.25 ± 0.19",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_08": {
+      "speaker": "thuy_dung",
+      "target_emotion": "neutral",
+      "mos_naturalness": "4.35 ± 0.21",
+      "mos_expressiveness": "4.10 ± 0.13",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_09": {
+      "speaker": "thuy_dung",
+      "target_emotion": "happy",
+      "mos_naturalness": "4.20 ± 0.18",
+      "mos_expressiveness": "4.40 ± 0.22",
+      "recognition_accuracy_pct": 85.0
+    },
+    "STIM_10": {
+      "speaker": "thuy_dung",
+      "target_emotion": "sad",
+      "mos_naturalness": "4.15 ± 0.16",
+      "mos_expressiveness": "4.30 ± 0.21",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_11": {
+      "speaker": "thuy_dung",
+      "target_emotion": "angry",
+      "mos_naturalness": "4.20 ± 0.18",
+      "mos_expressiveness": "4.25 ± 0.19",
+      "recognition_accuracy_pct": 95.0
+    },
+    "STIM_12": {
+      "speaker": "thuy_dung",
+      "target_emotion": "fear",
+      "mos_naturalness": "4.10 ± 0.13",
+      "mos_expressiveness": "4.05 ± 0.10",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_13": {
+      "speaker": "thuy_dung",
+      "target_emotion": "disgust",
+      "mos_naturalness": "4.25 ± 0.19",
+      "mos_expressiveness": "4.25 ± 0.19",
+      "recognition_accuracy_pct": 90.0
+    },
+    "STIM_14": {
+      "speaker": "thuy_dung",
+      "target_emotion": "surprise",
+      "mos_naturalness": "4.25 ± 0.19",
+      "mos_expressiveness": "4.20 ± 0.18",
+      "recognition_accuracy_pct": 95.0
+    }
+  }
+}

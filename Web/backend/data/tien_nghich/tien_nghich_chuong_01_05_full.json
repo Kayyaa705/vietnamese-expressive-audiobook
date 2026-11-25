@@ -1,0 +1,2889 @@
+{
+  "title": "Tiên Nghịch (Chương 1 - 5)",
+  "author": "Nhĩ Căn",
+  "total_chapters": 5,
+  "total_segments": 475,
+  "total_words": 10219,
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Chương 1: Ly hương",
+      "segments": [
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đầu mùa đông năm ấy, những cơn gió bấc lạnh buốt rít từng hồi qua rặng liễu xơ xác ở đầu thôn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Con đường mòn đất đỏ dẫn vào thôn nhỏ dưới chân núi Hằng Nhạc đã bắt đầu phủ một lớp sương muối trắng xoá."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tại gian nhà ngói ba gian có phần cũ kỹ ở cuối thôn, khói bếp lượn lờ bốc lên, mang theo mùi ngô nướng ấm nồng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong góc sân, một thiếu niên khoảng mười lăm tuổi, thân hình gầy gò nhưng đôi mắt đen láy, đang chăm chú chẻ củi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tên của cậu là Vương Lâm, nhưng từ thuở lọt lòng, vì cậu hay ốm đau quặt quẹo nên phụ mẫu đã đặt cho cậu một cái tên mụ là Thiết Trụ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Họ hy vọng rằng cái tên mộc mạc như cây cột sắt ấy sẽ giúp cậu cứng cáp, vượt qua mọi tai ương bệnh tật của chốn nhân gian."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cha, đống củi khô mùa đông này con đã chẻ xong cả rồi, lát nữa con sẽ ra bến sông gánh thêm hai thùng nước."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thiết Trụ, con nghỉ tay vào nhà uống chén trà nóng đi đã, phụ thân có chuyện quan trọng muốn nói với con."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Người đàn ông trung niên với gương mặt sạm đen vì sương gió bước ra từ gian nhà trong, trên tay cầm một chiếc tẩu thuốc cũ kỹ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Ông là con thứ trong gia tộc họ Vương ở huyện lỵ, cả đời chỉ biết lấy nghề mộc làm kế sinh nhai, tính tình chất phác và trầm lặng."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Năm nay con đã mười lăm tuổi rồi, học hành chữ nghĩa ở trường làng cũng đứng đầu mấy khoa thi thử."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.75,
+          "text": "Nhưng con đường khoa cử của kẻ nghèo hèn như nhà ta muôn vàn trắc trở, dẫu có đỗ đạt cử nhân cũng khó lòng chen chân vào chốn quan trường."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Con hiểu nỗi khổ tâm của cha mẹ, con chỉ mong được ở lại phụng dưỡng hai người, cùng cha làm đồ gỗ mưu sinh."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "neutral",
+          "intensity": 0.8,
+          "text": "Không thể như thế được! Gia tộc họ Vương ta tuy chỉ là phường thợ mộc, nhưng bao đời nay chưa từng có ai được mở mang tầm mắt."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hôm nay, Tứ thúc của con từ trên trấn trở về, mang theo một tin tức kinh thiên động địa đối với cả gia tộc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.7,
+          "text": "Vừa dứt lời, ngoài cổng ngõ bỗng vang lên tiếng lộc cộc của vó ngựa, cùng tiếng cười rổn rảng quen thuộc của người em họ."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Nhị ca! Nhị tẩu! Tin mừng lớn cho nhà chúng ta đây!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một người đàn ông phốp pháp, mặc chiếc áo gấm viền nhung bước nhanh vào sân, gương mặt rạng rỡ niềm hân hoan."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Tứ đệ, chuyện Hằng Nhạc Phái thế nào rồi? Có thực sự gia tộc ta có một chỉ tiêu tham gia khảo hạch không?"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Chính xác một trăm phần trăm! Hằng Nhạc Phái mười năm mới mở cửa sơn môn tuyển đệ tử ngoại môn một lần."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Nhờ mấy mối quan hệ buôn bán gỗ quý với viện tạp vụ của tiên môn, đệ mới tranh được một suất tiến cử cho con cháu trong tộc."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Đại ca và Tam ca đều muốn đưa con mình đi, nhưng đệ nghĩ đến Thiết Trụ vốn thông minh đĩnh ngộ từ nhỏ, nên đã kiên quyết dành suất này cho cháu nó."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Hằng Nhạc Phái... Đó là nơi các bậc tiên nhân ngự kiếm phi hành, hô phong hoán vũ mà dân gian vẫn thường truyền tụng sao?"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Đúng vậy đó Thiết Trụ! Một khi con được tuyển chọn vào tiên môn, dẫu chỉ là đệ tử ký danh, gia đình con cũng sẽ một bước lên mây!"
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Nhưng đệ ơi, ta nghe nói lộ phí và tiền hiến lễ cho sơn môn không hề nhỏ, nhà ta gom góp bấy lâu nay liệu có đủ không?"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Cần khoảng ba mươi lượng bạc trắng để làm tiền bảo chứng và mua sắm hành trang lên đường."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.75,
+          "text": "Ba mươi lượng bạc trắng! Đó là toàn bộ gia sản tích cóp trong suốt hai mươi năm ròng rã của người cha làm thợ mộc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Mẹ của Vương Lâm đứng bên hiên cửa, hai mắt đã rưng rưng nhưng không hề cất tiếng ngăn cản."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Bán! Ngày mai ta sẽ dắt đôi trâu trong chuồng và bán nốt xưởng gỗ ở đầu làng, gom đủ ba mươi lượng cho Thiết Trụ lên đường!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Cha! Đó là công sức nửa đời người của cha, nếu con thi rớt thì gia đình ta biết lấy gì để sinh sống?"
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Đồ ngốc! Đời người có mấy khi gặp được cơ duyên nghịch chuyển số phận? Cha mẹ chỉ mong con rạng danh tổ tông, không phải chịu cảnh cơ hàn như đời cha."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Đêm hôm đó, dưới ngọn đèn dầu leo lét, người mẹ lặng lẽ khâu lại từng mũi chỉ trên chiếc áo bông mới cho con trai."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm nằm trên giường tre, trằn trọc nhìn qua song cửa sổ ngắm bầu trời đêm đầy sao lấp lánh."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Tu tiên... Đó rốt cuộc là con đường như thế nào? Liệu một đứa trẻ nghèo hèn như mình có thể bước tới bến bờ vĩnh hằng hay không?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu siết chặt nắm tay nhỏ bé, tự hứa với lòng rằng bằng mọi giá phải vượt qua đợt khảo hạch, đền đáp ơn sinh thành của phụ mẫu."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mờ sáng hôm sau, cả thôn xóm đổ ra đầu làng đưa tiễn, ánh mắt ai nấy đều vừa ghen tị vừa ngưỡng vọng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Lên xe thôi Thiết Trụ, chúng ta phải đi đường núi ba ngày ba đêm mới tới được chân núi Hằng Nhạc."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Thiết Trụ, giữ gìn sức khoẻ nghe con, nếu không được thì cứ trở về nhà, cha mẹ vẫn luôn chờ con."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Cha, mẹ, hai người ở lại bảo trọng, Thiết Trụ nhất định không làm phụ lòng mọi người!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chiếc xe ngựa lăn bánh trên con đường phủ đầy tuyết trắng, bóng hình người cha gầy guộc đứng vẫy tay mờ dần trong làn sương sớm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chiếc xe ngựa gập ghềnh băng qua từng dãy núi trập trùng của quận Nam Nhàn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Càng đi về phía bắc, khí hậu càng trở nên khắc nghiệt, gió lạnh như từng nhát dao cắt vào da thịt."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thiết Trụ à, Hằng Nhạc Phái là môn phái tu chân cổ xưa của nước Triệu ta, nghe nói đã tồn tại hơn năm nghìn năm."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.7,
+          "text": "Năm nghìn năm? Một đời người sống trăm tuổi đã là hiếm, năm nghìn năm thì trải qua biết bao nhiêu thế hệ rồi Tứ thúc?"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Ha ha, đối với phàm nhân chúng ta thì dài, nhưng đối với tiên nhân, một lần bế quan thổ nạp đã là vài thập kỷ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm lắng nghe từng lời của Tứ thúc, trong lòng dâng lên một sự tò mò vô hạn đối với thế giới thần bí phía trước."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trên đường đi, thỉnh thoảng cậu lại thấy trên bầu trời có những vệt cầu vồng xé gió lướt qua với tốc độ kinh hoàng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Kìa con nhìn xem! Đó chính là tiên nhân ngự kiếm phi hành đó, thật là tiêu dao tự tại biết bao!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Ngự kiếm đạp gió... Một ngày nào đó con cũng muốn được tự do bay lượn giữa trời cao như thế."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Ba ngày sau, đoàn xe cuối cùng cũng đến được thị trấn dưới chân núi Hằng Nhạc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Thị trấn này quanh năm sầm uất, hàng quán san sát, người mua kẻ bán tấp nập không ngừng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Hàng trăm thiếu niên từ khắp nơi trong nước Triệu đều tề tựu về đây, ai nấy đều mang theo giấc mộng hóa rồng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Tối nay chúng ta nghỉ lại quán trọ này, ngày mai sáng sớm sơn môn sẽ mở cửa khảo hạch đợt đầu tiên."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Dạ vâng, con sẽ tranh thủ nghỉ ngơi sớm để lấy lại tinh thần."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gia tộc họ Vương vốn có truyền thống làm thợ mộc lâu đời ở huyện thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tuy nhiên vì cha của Vương Lâm là con thứ sinh bởi người thiếp, nên không được thừa kế sản nghiệp lớn của tổ tiên."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi thành gia lập thất, ông đành đưa vợ con dọn về thôn nhỏ này sinh sống bằng đôi bàn tay cần cù."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Năm xưa ông nội con qua đời, gia sản phần lớn đều rơi vào tay Đại bá và Tam thúc của con."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Cha không tranh giành với họ, chỉ mong một đời bình an, nhưng trong lòng vẫn luôn khao khát con cháu đời sau có thể ngẩng cao đầu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cha yên tâm, con hiểu tấm lòng của cha, con nhất định sẽ cố gắng học tập."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong gian bếp nhỏ, người mẹ đang cặm cụi nướng những củ khoai thơm lừng trên đống tro hồng ấm áp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.6,
+          "text": "Nghe thấy tiếng cười nói của hai cha con ngoài sân, bà khẽ mỉm cười, một nụ cười hiền hậu chứa chan tình thương."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Nhị ca, lần này đi Hằng Nhạc Phái, đệ đã chuẩn bị sẵn một con tuấn mã khoẻ mạnh nhất trong chuồng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Đường lên bắc nhiều đèo dốc hiểm trở, có ngựa tốt thì hành trình của Thiết Trụ sẽ bớt đi phần nào gian truân."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Đa tạ tứ đệ đã chu đáo lo toan, ân tình này của chú, gia đình nhị ca xin khắc cốt ghi tâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đêm ấy, sau bữa cơm gia đình đầm ấm, Vương Lâm thắp một ngọn đèn dầu nhỏ trên bàn học."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu mở từng trang sách thánh hiền mà thầy đồ trong làng đã dạy, cẩn thận gấp lại từng góc giấy."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Sách thánh hiền dạy đạo làm người, nhưng tiên nhân lại tìm kiếm con đường trường sinh thoát tục."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Rốt cuộc con đường nào mới là chân lý của kiếp nhân sinh vô thường này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếng côn trùng rả rích ngoài vườn như hoà cùng dòng suy nghĩ miên man của thiếu niên trẻ tuổi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sáng sớm ngày khởi hành, những tia nắng đông đầu tiên le lói xuyên qua làn sương mù bảng lảng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Khởi hành thôi Thiết Trụ! Tương lai rực rỡ đang chờ đón con ở phía trước!"
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Đi đường cẩn thận nghe con, nhớ ăn uống đầy đủ, trời lạnh đừng để bị phong hàn."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Dạ, con nhớ rồi. Cha mẹ ở nhà giữ gìn sức khoẻ, con nhất định sẽ trở về thăm hai người."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chiếc xe ngựa từ từ lăn bánh, để lại phía sau những vết bánh hằn sâu trên nền đất đóng băng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm ngoái đầu nhìn lại cho đến khi mái nhà tranh thân thương chỉ còn là một chấm nhỏ mờ nhạt nơi chân trời."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gia tộc họ Vương vốn có truyền thống làm thợ mộc lâu đời ở huyện thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tuy nhiên vì cha của Vương Lâm là con thứ sinh bởi người thiếp, nên không được thừa kế sản nghiệp lớn của tổ tiên."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi thành gia lập thất, ông đành đưa vợ con dọn về thôn nhỏ này sinh sống bằng đôi bàn tay cần cù."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Năm xưa ông nội con qua đời, gia sản phần lớn đều rơi vào tay Đại bá và Tam thúc của con."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Cha không tranh giành với họ, chỉ mong một đời bình an, nhưng trong lòng vẫn luôn khao khát con cháu đời sau có thể ngẩng cao đầu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cha yên tâm, con hiểu tấm lòng của cha, con nhất định sẽ cố gắng học tập."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong gian bếp nhỏ, người mẹ đang cặm cụi nướng những củ khoai thơm lừng trên đống tro hồng ấm áp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.6,
+          "text": "Nghe thấy tiếng cười nói của hai cha con ngoài sân, bà khẽ mỉm cười, một nụ cười hiền hậu chứa chan tình thương."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Nhị ca, lần này đi Hằng Nhạc Phái, đệ đã chuẩn bị sẵn một con tuấn mã khoẻ mạnh nhất trong chuồng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Đường lên bắc nhiều đèo dốc hiểm trở, có ngựa tốt thì hành trình của Thiết Trụ sẽ bớt đi phần nào gian truân."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Đa tạ tứ đệ đã chu đáo lo toan, ân tình này của chú, gia đình nhị ca xin khắc cốt ghi tâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đêm ấy, sau bữa cơm gia đình đầm ấm, Vương Lâm thắp một ngọn đèn dầu nhỏ trên bàn học."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu mở từng trang sách thánh hiền mà thầy đồ trong làng đã dạy, cẩn thận gấp lại từng góc giấy."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Sách thánh hiền dạy đạo làm người, nhưng tiên nhân lại tìm kiếm con đường trường sinh thoát tục."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Rốt cuộc con đường nào mới là chân lý của kiếp nhân sinh vô thường này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếng côn trùng rả rích ngoài vườn như hoà cùng dòng suy nghĩ miên man của thiếu niên trẻ tuổi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sáng sớm ngày khởi hành, những tia nắng đông đầu tiên le lói xuyên qua làn sương mù bảng lảng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Khởi hành thôi Thiết Trụ! Tương lai rực rỡ đang chờ đón con ở phía trước!"
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Đi đường cẩn thận nghe con, nhớ ăn uống đầy đủ, trời lạnh đừng để bị phong hàn."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Dạ, con nhớ rồi. Cha mẹ ở nhà giữ gìn sức khoẻ, con nhất định sẽ trở về thăm hai người."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chiếc xe ngựa từ từ lăn bánh, để lại phía sau những vết bánh hằn sâu trên nền đất đóng băng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm ngoái đầu nhìn lại cho đến khi mái nhà tranh thân thương chỉ còn là một chấm nhỏ mờ nhạt nơi chân trời."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gia tộc họ Vương vốn có truyền thống làm thợ mộc lâu đời ở huyện thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tuy nhiên vì cha của Vương Lâm là con thứ sinh bởi người thiếp, nên không được thừa kế sản nghiệp lớn của tổ tiên."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi thành gia lập thất, ông đành đưa vợ con dọn về thôn nhỏ này sinh sống bằng đôi bàn tay cần cù."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Năm xưa ông nội con qua đời, gia sản phần lớn đều rơi vào tay Đại bá và Tam thúc của con."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Cha không tranh giành với họ, chỉ mong một đời bình an, nhưng trong lòng vẫn luôn khao khát con cháu đời sau có thể ngẩng cao đầu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cha yên tâm, con hiểu tấm lòng của cha, con nhất định sẽ cố gắng học tập."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong gian bếp nhỏ, người mẹ đang cặm cụi nướng những củ khoai thơm lừng trên đống tro hồng ấm áp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.6,
+          "text": "Nghe thấy tiếng cười nói của hai cha con ngoài sân, bà khẽ mỉm cười, một nụ cười hiền hậu chứa chan tình thương."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Nhị ca, lần này đi Hằng Nhạc Phái, đệ đã chuẩn bị sẵn một con tuấn mã khoẻ mạnh nhất trong chuồng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Đường lên bắc nhiều đèo dốc hiểm trở, có ngựa tốt thì hành trình của Thiết Trụ sẽ bớt đi phần nào gian truân."
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Đa tạ tứ đệ đã chu đáo lo toan, ân tình này của chú, gia đình nhị ca xin khắc cốt ghi tâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đêm ấy, sau bữa cơm gia đình đầm ấm, Vương Lâm thắp một ngọn đèn dầu nhỏ trên bàn học."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu mở từng trang sách thánh hiền mà thầy đồ trong làng đã dạy, cẩn thận gấp lại từng góc giấy."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Sách thánh hiền dạy đạo làm người, nhưng tiên nhân lại tìm kiếm con đường trường sinh thoát tục."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Rốt cuộc con đường nào mới là chân lý của kiếp nhân sinh vô thường này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếng côn trùng rả rích ngoài vườn như hoà cùng dòng suy nghĩ miên man của thiếu niên trẻ tuổi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sáng sớm ngày khởi hành, những tia nắng đông đầu tiên le lói xuyên qua làn sương mù bảng lảng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.7,
+          "text": "Khởi hành thôi Thiết Trụ! Tương lai rực rỡ đang chờ đón con ở phía trước!"
+        },
+        {
+          "voice": "Phạm Tuyên",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Đi đường cẩn thận nghe con, nhớ ăn uống đầy đủ, trời lạnh đừng để bị phong hàn."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Dạ, con nhớ rồi. Cha mẹ ở nhà giữ gìn sức khoẻ, con nhất định sẽ trở về thăm hai người."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chiếc xe ngựa từ từ lăn bánh, để lại phía sau những vết bánh hằn sâu trên nền đất đóng băng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm ngoái đầu nhìn lại cho đến khi mái nhà tranh thân thương chỉ còn là một chấm nhỏ mờ nhạt nơi chân trời."
+        }
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "Chương 2: Khảo hạch",
+      "segments": [
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khi canh năm vừa điểm, tiếng chuông đồng từ trên đỉnh núi Hằng Nhạc ngân vang trầm hùng, lan tỏa khắp thung lũng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Màn sương mù dày đặc bao phủ chân núi bỗng nhiên rẽ sang hai bên, để lộ ra một cánh cổng đá sừng sững cao hàng chục trượng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trên cổng đá khắc bốn chữ lớn cổ kính mạ vàng: Hằng Nhạc Tiên Tông."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Môn phái mở rồi! Thiết Trụ, con cầm lấy tấm thẻ bài này, mau mau xếp hàng cùng bọn trẻ vào trong!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Con đi đây Tứ thúc, con nhất định sẽ cố gắng hết sức mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Hơn năm trăm đứa trẻ từ mười hai đến mười sáu tuổi chen chúc bước qua ngưỡng cửa đá khổng lồ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Phía trước mặt chúng là một quảng trường rộng lớn lát bằng ngọc thạch trắng muốt, giữa quảng trường dựng ba chiếc đỉnh đồng nghi ngút khói trầm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trên đài cao, vài đạo nhân mặc trường bào màu lam tro, lưng đeo phi kiếm, nét mặt lạnh lùng uy nghiêm đang nhìn xuống."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Tất cả im lặng! Ai còn dám ồn ào lập tức trục xuất khỏi sơn môn!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếng quát của vị trung niên đạo nhân như tiếng sấm nổ ngang tai, khiến lũ trẻ sợ hãi nín bặt, không ai dám thở mạnh."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Ta là Tôn đạo trưởng, chấp sự khảo hạch ngoại môn năm nay."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Tiên lộ nghịch thiên, người phàm muốn bước lên tiên đạo, điều kiện tiên quyết là phải có linh căn và nghị lực phi phàm."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Khảo hạch chia làm hai ải: Ải thứ nhất là kiểm tra linh căn tư chất; Ải thứ hai là trắc nghiệm ý chí trên đường Thiên Thang."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nói đoạn, vị đạo nhân vung tay áo, một khối ngọc thạch hình cầu trong suốt từ từ bay lên lơ lửng giữa không trung."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Lần lượt từng đứa một bước lên đặt tay vào ngọc giác, nếu ngọc giác phát sáng rực rỡ tức là có linh căn thượng đẳng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đứa trẻ đầu tiên là một thiếu gia con nhà giàu có ở quận thành, tự tin bước lên đặt bàn tay mũm mĩm vào ngọc cầu."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khối ngọc thạch khẽ run lên, phát ra một tia sáng màu đỏ mờ nhạt rồi vụt tắt."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "sad",
+          "intensity": 0.6,
+          "text": "Tạp linh căn hạ phẩm, tu vi khó lòng đột phá Ngưng Khí tầng ba. Không đạt yêu cầu, lui ra!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Cậu bé bật khóc nức nở, lủi thủi bước xuống đài trong tiếng cười thầm của đám bạn xung quanh."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếp theo là hàng chục đứa trẻ khác, nhưng đa số ngọc thạch đều không hề có bất kỳ phản ứng nào."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Số hai mươi tư, Vương Lâm thôn Nam Nhàn bước lên!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "fear",
+          "intensity": 0.75,
+          "text": "Vương Lâm hít một hơi thật sâu, tim đập thình thịch, hai chân run rẩy bước từng bước lên bục đá."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "fear",
+          "intensity": 0.8,
+          "text": "Cậu chậm rãi vươn bàn tay thô ráp, chai sần vì cầm búa chẻ củi đặt lên mặt phẳng mát lạnh của khối ngọc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một giây... hai giây... ba giây trôi qua."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Khối ngọc thạch hoàn toàn tĩnh lặng, không có lấy một tia hào quang le lói."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Phàm căn hoàn toàn, thể chất thô trọc, không có nửa điểm tiên duyên! Loại!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Đạo trưởng... xin người xem lại giúp con một lần nữa! Con có thể chịu khổ, con không sợ mệt nhọc đâu ạ!"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.85,
+          "text": "Tiên phàm hữu biệt! Linh căn là trời định, phàm căn thì ngàn đời vẫn là kẻ phàm trần, lui xuống ngay!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Câu nói lạnh lùng như gáo nước lạnh tạt thẳng vào mặt thiếu niên mười lăm tuổi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Vương Lâm bước xuống đài, cảm giác như đất trời dưới chân mình đang sụp đổ, nước mắt chực trào nơi khoé mi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhưng khi nhớ tới ải thứ hai là trắc nghiệm ý chí Thiên Thang, một tia hy vọng mong manh lại bùng cháy trong tim cậu."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Ải thứ nhất chỉ chọn được mười lăm người có linh căn. Những kẻ còn lại, nếu muốn tìm kiếm cơ duyên đệ tử ký danh, hãy bước vào con đường Thiên Thang!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Trước mắt bọn trẻ hiện ra một bậc thang đá dựng đứng chín mươi độ, đâm thẳng lên đỉnh mây mù mịt."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.85,
+          "text": "Đây là con đường đá mười ngàn bậc, trên đường có trọng lực áp chế của trận pháp."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Ai có thể leo lên tới đỉnh núi trước khi mặt trời lặn sau đỉnh núi phía tây sẽ được nhận làm đệ tử ký danh!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.8,
+          "text": "Đệ tử ký danh... Dẫu chỉ là ký danh quét rác gánh nước, mình cũng phải leo lên bằng được!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Tiếng hô lệnh vang lên, hơn bốn trăm đứa trẻ phàm nhân lao như điên về phía chân cầu thang đá."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Chỉ sau một trăm bậc đầu tiên, không khí bắt đầu trở nên đặc quánh, sức ép vô hình từ trên đè nặng xuống đôi vai gầy guộc."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "fear",
+          "intensity": 0.7,
+          "text": "Nặng quá... Mỗi bước chân như đeo thêm tảng đá ngàn cân..."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Từng đứa, từng đứa một bỏ cuộc, nằm gục xuống bậc đá thở dốc không ra hơi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm hai hàm răng nghiến chặt đến rớm máu, chân tay run lẩy bẩy nhưng vẫn kiên quyết không dừng bước."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Cha... Mẹ... Con nhất định phải leo lên đỉnh! Con không thể trở về tay trắng để người trong thôn chê cười phụ mẫu được!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Đến bậc thứ ba ngàn, hai đầu gối của cậu đã trầy xước toác máu, in từng vệt đỏ tươi lên mặt đá xám xịt."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trời về chiều, ánh hoàng hôn đỏ quạch buông xuống vách núi, báo hiệu thời khắc khảo hạch sắp sửa kết thúc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Không khí tại quảng trường Hằng Nhạc Tiên Tông mỗi lúc một thêm phần căng thẳng ngột ngạt."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Hàng trăm đôi mắt của các vị phụ huynh đứng ngoài hàng rào đá đều dõi theo từng cử chỉ của con em mình."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Người tiếp theo: Lý Sơn, mười ba tuổi, con nhà hào phú thành Lạc Dương!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một thiếu niên béo tốt, ăn vận lụa là kiêu hãnh bước lên đài khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Khối ngọc thạch bỗng nhiên lóe lên một quầng sáng màu vàng kim rực rỡ, chiếu sáng cả góc quảng trường."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Tốt! Kim linh căn trung phẩm! Tư chất xuất chúng, đạt tiêu chuẩn gia nhập nội môn!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Tiếng reo hò hân hoan vang lên từ phía đám gia nhân nhà họ Lý, vị thiếu gia nọ nghếch mũi lên trời vẻ đầy đắc ý."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhìn cảnh tượng đó, Vương Lâm càng cảm nhận sâu sắc sự chênh lệch nghiệt ngã giữa phàm nhân và kẻ có thiên phú."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Trời sinh ra con người, cớ sao lại phân biệt kẻ có linh căn, người phàm căn rành rọt đến thế?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Bậc thang Thiên Thang sừng sững trước mặt như một bức tường thành khổng lồ ngăn cách hai thế giới."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Trận pháp Thiên Thang sẽ tăng áp lực theo từng ngàn bậc! Càng lên cao, áp lực càng đè nặng lên xương tủy!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.75,
+          "text": "Dẫu xương tủy có gãy nát, mình cũng tuyệt đối không chịu lùi bước!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm bước lên bậc thứ một ngàn, mồ hôi túa ra như tắm, thấm đẫm manh áo vải thô sơ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Xung quanh cậu, nhiều đứa trẻ đã bắt đầu nôn mửa, ngất xỉu vì không chịu nổi áp lực của trận pháp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Các đệ tử tuần tra của tông môn liên tục ngự kiếm bay qua, bế những đứa trẻ ngất xỉu đưa xuống núi."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Chân mình... chân mình như muốn gãy ra rồi..."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.85,
+          "text": "Không! Cha mẹ đang chờ tin vui của mình ở quê nhà, mình không được ngã xuống nơi này!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu bò bằng cả hai tay và hai đầu gối, từng tấc từng tấc một nhích lên phía trước."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Máu từ lòng bàn tay rỉ ra hòa cùng bùn đất và rêu phong lạnh giá trên mặt đá."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Không khí tại quảng trường Hằng Nhạc Tiên Tông mỗi lúc một thêm phần căng thẳng ngột ngạt."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Hàng trăm đôi mắt của các vị phụ huynh đứng ngoài hàng rào đá đều dõi theo từng cử chỉ của con em mình."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Người tiếp theo: Lý Sơn, mười ba tuổi, con nhà hào phú thành Lạc Dương!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một thiếu niên béo tốt, ăn vận lụa là kiêu hãnh bước lên đài khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Khối ngọc thạch bỗng nhiên lóe lên một quầng sáng màu vàng kim rực rỡ, chiếu sáng cả góc quảng trường."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Tốt! Kim linh căn trung phẩm! Tư chất xuất chúng, đạt tiêu chuẩn gia nhập nội môn!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Tiếng reo hò hân hoan vang lên từ phía đám gia nhân nhà họ Lý, vị thiếu gia nọ nghếch mũi lên trời vẻ đầy đắc ý."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhìn cảnh tượng đó, Vương Lâm càng cảm nhận sâu sắc sự chênh lệch nghiệt ngã giữa phàm nhân và kẻ có thiên phú."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Trời sinh ra con người, cớ sao lại phân biệt kẻ có linh căn, người phàm căn rành rọt đến thế?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Bậc thang Thiên Thang sừng sững trước mặt như một bức tường thành khổng lồ ngăn cách hai thế giới."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Trận pháp Thiên Thang sẽ tăng áp lực theo từng ngàn bậc! Càng lên cao, áp lực càng đè nặng lên xương tủy!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.75,
+          "text": "Dẫu xương tủy có gãy nát, mình cũng tuyệt đối không chịu lùi bước!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm bước lên bậc thứ một ngàn, mồ hôi túa ra như tắm, thấm đẫm manh áo vải thô sơ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Xung quanh cậu, nhiều đứa trẻ đã bắt đầu nôn mửa, ngất xỉu vì không chịu nổi áp lực của trận pháp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Các đệ tử tuần tra của tông môn liên tục ngự kiếm bay qua, bế những đứa trẻ ngất xỉu đưa xuống núi."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Chân mình... chân mình như muốn gãy ra rồi..."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.85,
+          "text": "Không! Cha mẹ đang chờ tin vui của mình ở quê nhà, mình không được ngã xuống nơi này!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu bò bằng cả hai tay và hai đầu gối, từng tấc từng tấc một nhích lên phía trước."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Máu từ lòng bàn tay rỉ ra hòa cùng bùn đất và rêu phong lạnh giá trên mặt đá."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Không khí tại quảng trường Hằng Nhạc Tiên Tông mỗi lúc một thêm phần căng thẳng ngột ngạt."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Hàng trăm đôi mắt của các vị phụ huynh đứng ngoài hàng rào đá đều dõi theo từng cử chỉ của con em mình."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Người tiếp theo: Lý Sơn, mười ba tuổi, con nhà hào phú thành Lạc Dương!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một thiếu niên béo tốt, ăn vận lụa là kiêu hãnh bước lên đài khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Khối ngọc thạch bỗng nhiên lóe lên một quầng sáng màu vàng kim rực rỡ, chiếu sáng cả góc quảng trường."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Tốt! Kim linh căn trung phẩm! Tư chất xuất chúng, đạt tiêu chuẩn gia nhập nội môn!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.8,
+          "text": "Tiếng reo hò hân hoan vang lên từ phía đám gia nhân nhà họ Lý, vị thiếu gia nọ nghếch mũi lên trời vẻ đầy đắc ý."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhìn cảnh tượng đó, Vương Lâm càng cảm nhận sâu sắc sự chênh lệch nghiệt ngã giữa phàm nhân và kẻ có thiên phú."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Trời sinh ra con người, cớ sao lại phân biệt kẻ có linh căn, người phàm căn rành rọt đến thế?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Bậc thang Thiên Thang sừng sững trước mặt như một bức tường thành khổng lồ ngăn cách hai thế giới."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Trận pháp Thiên Thang sẽ tăng áp lực theo từng ngàn bậc! Càng lên cao, áp lực càng đè nặng lên xương tủy!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.75,
+          "text": "Dẫu xương tủy có gãy nát, mình cũng tuyệt đối không chịu lùi bước!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm bước lên bậc thứ một ngàn, mồ hôi túa ra như tắm, thấm đẫm manh áo vải thô sơ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Xung quanh cậu, nhiều đứa trẻ đã bắt đầu nôn mửa, ngất xỉu vì không chịu nổi áp lực của trận pháp."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Các đệ tử tuần tra của tông môn liên tục ngự kiếm bay qua, bế những đứa trẻ ngất xỉu đưa xuống núi."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Chân mình... chân mình như muốn gãy ra rồi..."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.85,
+          "text": "Không! Cha mẹ đang chờ tin vui của mình ở quê nhà, mình không được ngã xuống nơi này!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu bò bằng cả hai tay và hai đầu gối, từng tấc từng tấc một nhích lên phía trước."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Máu từ lòng bàn tay rỉ ra hòa cùng bùn đất và rêu phong lạnh giá trên mặt đá."
+        }
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "Chương 3: Tuyệt vọng và cơ duyên",
+      "segments": [
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Mặt trời rốt cuộc đã hoàn toàn khuất sau dãy núi phía tây, tiếng chiêng đồng kết thúc khảo hạch vang lên khô khốc."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Hết giờ! Khảo hạch Thiên Thang năm nay chỉ có năm người hoàn thành, những kẻ còn lại lập tức hạ sơn!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Lúc này, Vương Lâm chỉ còn cách đỉnh núi đúng ba trăm bậc thang nữa."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Không... Không thể nào... Xin đạo trưởng mở lòng từ bi... Con chỉ còn một chút nữa thôi mà!"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Quy củ là quy củ! Thiếu một bậc cũng là thất bại! Mau cút xuống núi!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Một luồng kình phong vô hình quét tới, hất văng Vương Lâm và những đứa trẻ kiệt sức xuống chân núi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Ở cổng sơn môn, Tứ thúc đứng đợi với vẻ mặt ủ rũ, nhìn thấy bộ dạng mình đầy thương tích của cháu trai, ông chỉ biết thở dài."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "sad",
+          "intensity": 0.8,
+          "text": "Thôi con à... Mệnh trời đã định như thế, chúng ta về thôi, cha mẹ con sẽ không trách con đâu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Về sao? Làm sao con có mặt mũi nào quay về đối diện với ánh mắt kỳ vọng của cha mẹ?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Ba mươi lượng bạc cả đời cha tích cóp... Bán trâu bán xưởng gỗ... Giờ con về trắng tay để cả họ hàng nhạo báng cha con sao?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Đêm hôm ấy tại quán trọ, lợi dụng lúc Tứ thúc say ngủ vì buồn chán, Vương Lâm lặng lẽ lẻn ra ngoài."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu như một kẻ mất hồn, lầm lũi đi ngược trở lại con đường rừng dẫn lên sườn núi Hằng Nhạc."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Gió rừng rít lên từng hồi ghê rợn, bóng tối bao trùm nuốt chửng lấy hình bóng nhỏ bé cô độc."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Trời đất bao la thế này, sao lại không có một lối đi cho đứa con nghèo hèn như tôi?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Nếu chết ở chốn sơn lâm này, có lẽ cha mẹ sẽ bớt đi một gánh nặng, gia tộc cũng không phải thấy đứa bất tài vô dụng này nữa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Cậu bước đến bờ vực thẳm Vạn Trượng Nhai, nơi mây đen cuồn cuộn vần vũ bên dưới đáy sâu không thấy đáy."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Bất chợt, một cơn mưa rừng ào ào trút xuống, đất đá ven bờ vực bắt đầu rạn nứt."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "fear",
+          "intensity": 0.95,
+          "text": "Á!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Mặt đất dưới chân bỗng sụp lở, Vương Lâm trượt chân ngã nhào xuống sườn dốc cheo leo!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "May mắn thay, chiếc áo bông dày móc vào một nhánh cây tùng cổ thụ mọc chìa ra giữa vách đá."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "fear",
+          "intensity": 0.85,
+          "text": "Hộc... hộc... Mình còn sống sao?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Giữa ranh giới sinh tử mong manh, bản năng sinh tồn trỗi dậy, cậu dùng hết sức bình sinh bám chặt vào thân cây tùng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Ngay tại hốc đá sát gốc cây tùng cổ thụ, có một luồng hơi lạnh thấu xương đang âm ỉ tỏa ra."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Cái gì thế này? Giữa đêm đông lạnh giá sao hốc đá này lại lạnh buốt gấp mười lần tuyết phủ?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm thò tay vào trong khe đá sâu, những ngón tay chạm phải một vật tròn xoe, trơn nhẵn như đá cuội."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Cậu cẩn thận lôi vật đó ra ngoài."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Dưới ánh chớp rạch ngang trời, hiện ra một hạt châu bằng đá to bằng quả trứng chim le le, toàn thân màu xám tro kỳ dị."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Trên bề mặt hạt châu khắc những đường vân mây bí ẩn, ẩn hiện hình ảnh của năm chiếc lá cây tí hon."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Hạt châu này... không phải là đá bình thường, cầm trên tay mà tâm trí lại bỗng nhiên thanh tỉnh lạ thường."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm vội vàng nhét hạt châu vào sâu trong túi áo ngực, ngay sát cạnh trái tim đang đập liên hồi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Chính cậu lúc này không thể ngờ rằng, hạt châu vô danh mà cậu vừa nhặt được trong lúc tuyệt vọng ấy, chính là chí bảo Nghịch Thiên ngàn đời tìm kiếm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Gió lạnh trên vách núi Vạn Trượng Nhai thổi phần phật vào vạt áo rách rưới của Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Cậu ngồi bó gối dưới một gốc cây trơ trụi, nhìn màn đêm đen kịt phủ kín không gian."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Tại sao? Tại sao mình lại vô dụng đến thế này?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Cả làng đều biết mình đi thi tiên môn, giờ trở về thì biết giấu mặt vào đâu?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Càng nghĩ, lòng cậu càng quặn thắt như có ngàn mũi kim châm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong cơn tuyệt vọng cùng cực, cậu đã nghĩ đến cái chết để giải thoát tất cả."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Nhưng khoảnh khắc trượt chân ngã xuống bờ vực, khát vọng sống lại bùng lên mãnh liệt hơn bao giờ hết."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cành tùng cổ thụ cheo leo giữa vách đá như chiếc phao cứu sinh níu giữ sinh mạng mỏng manh của cậu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Hạt châu này... tại sao lại nằm sâu trong khe đá này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu đưa tay xoa nhẹ lên bề mặt hạt châu màu xám tro kỳ lạ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Mỗi khi ngón tay lướt qua những vân mây uốn lượn, trong đầu cậu dường như lại vang lên những tiếng thì thầm huyền bí."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Nó không hề lạnh như đá thông thường, mà toát ra một sự ôn hòa kỳ lạ, xoa dịu nỗi đau trên thân xác mình."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu áp chặt hạt châu vào lồng ngực, cảm nhận nhịp đập của trái tim đang dần dần bình ổn trở lại."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Một niềm tin mãnh liệt bỗng nhiên trỗi dậy trong lòng: Trời không tuyệt đường người, mình nhất định sẽ tìm ra con đường của riêng mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Gió lạnh trên vách núi Vạn Trượng Nhai thổi phần phật vào vạt áo rách rưới của Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Cậu ngồi bó gối dưới một gốc cây trơ trụi, nhìn màn đêm đen kịt phủ kín không gian."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Tại sao? Tại sao mình lại vô dụng đến thế này?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Cả làng đều biết mình đi thi tiên môn, giờ trở về thì biết giấu mặt vào đâu?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Càng nghĩ, lòng cậu càng quặn thắt như có ngàn mũi kim châm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong cơn tuyệt vọng cùng cực, cậu đã nghĩ đến cái chết để giải thoát tất cả."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Nhưng khoảnh khắc trượt chân ngã xuống bờ vực, khát vọng sống lại bùng lên mãnh liệt hơn bao giờ hết."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cành tùng cổ thụ cheo leo giữa vách đá như chiếc phao cứu sinh níu giữ sinh mạng mỏng manh của cậu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Hạt châu này... tại sao lại nằm sâu trong khe đá này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu đưa tay xoa nhẹ lên bề mặt hạt châu màu xám tro kỳ lạ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Mỗi khi ngón tay lướt qua những vân mây uốn lượn, trong đầu cậu dường như lại vang lên những tiếng thì thầm huyền bí."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Nó không hề lạnh như đá thông thường, mà toát ra một sự ôn hòa kỳ lạ, xoa dịu nỗi đau trên thân xác mình."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu áp chặt hạt châu vào lồng ngực, cảm nhận nhịp đập của trái tim đang dần dần bình ổn trở lại."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Một niềm tin mãnh liệt bỗng nhiên trỗi dậy trong lòng: Trời không tuyệt đường người, mình nhất định sẽ tìm ra con đường của riêng mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Gió lạnh trên vách núi Vạn Trượng Nhai thổi phần phật vào vạt áo rách rưới của Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Cậu ngồi bó gối dưới một gốc cây trơ trụi, nhìn màn đêm đen kịt phủ kín không gian."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 1.0,
+          "text": "Tại sao? Tại sao mình lại vô dụng đến thế này?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.95,
+          "text": "Cả làng đều biết mình đi thi tiên môn, giờ trở về thì biết giấu mặt vào đâu?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.9,
+          "text": "Càng nghĩ, lòng cậu càng quặn thắt như có ngàn mũi kim châm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong cơn tuyệt vọng cùng cực, cậu đã nghĩ đến cái chết để giải thoát tất cả."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Nhưng khoảnh khắc trượt chân ngã xuống bờ vực, khát vọng sống lại bùng lên mãnh liệt hơn bao giờ hết."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cành tùng cổ thụ cheo leo giữa vách đá như chiếc phao cứu sinh níu giữ sinh mạng mỏng manh của cậu."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.8,
+          "text": "Hạt châu này... tại sao lại nằm sâu trong khe đá này?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu đưa tay xoa nhẹ lên bề mặt hạt châu màu xám tro kỳ lạ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Mỗi khi ngón tay lướt qua những vân mây uốn lượn, trong đầu cậu dường như lại vang lên những tiếng thì thầm huyền bí."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Nó không hề lạnh như đá thông thường, mà toát ra một sự ôn hòa kỳ lạ, xoa dịu nỗi đau trên thân xác mình."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu áp chặt hạt châu vào lồng ngực, cảm nhận nhịp đập của trái tim đang dần dần bình ổn trở lại."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Một niềm tin mãnh liệt bỗng nhiên trỗi dậy trong lòng: Trời không tuyệt đường người, mình nhất định sẽ tìm ra con đường của riêng mình!"
+        }
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "title": "Chương 4: Nhập môn Hằng Nhạc",
+      "segments": [
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sáng ngày hôm sau, một đệ tử tuần tra của Hằng Nhạc Phái đi ngang qua vách đá thì phát hiện ra cậu bé đang treo lơ lửng trên cành tùng."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thằng nhóc này mạng lớn thật, rơi từ vách cao xuống mà chỉ bị trầy xước nhẹ ngoài da."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đạo nhân cứu Vương Lâm lên và đưa về điện sự vụ ngoại môn."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Chưởng môn nghe chuyện một đứa trẻ phàm nhân vì muốn cầu đạo mà dám nhảy vực tự vẫn thì khẽ thở dài."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thôi thì niệm tình chí khí kiên định của nó, môn phái ta thu nhận nó làm một đệ tử tạp dịch ký danh vậy."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.95,
+          "text": "Đệ tử ký danh! Con được ở lại Hằng Nhạc Phái rồi! Tạ ơn chưởng môn! Tạ ơn các vị đạo trưởng!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm dập đầu ba cái thật mạnh xuống sàn ngọc thạch, niềm vui sướng tột cùng dâng trào trong huyết quản."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu được phát một bộ y phục vải gai màu xám thô ráp, một chiếc thẻ bài gỗ khắc chữ Ký Danh, và một chiếc xô gỗ gánh nước."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nơi ở của đệ tử tạp dịch là một dãy nhà vách đất ẩm thấp nằm phía sau ngọn đồi rác của tông môn."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Thằng nhóc mới tới kia! Ngươi tên là gì?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Dạ thưa sư huynh, đệ tên là Vương Lâm."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Từ ngày mai, nhiệm vụ của ngươi là mỗi ngày trước khi mặt trời mọc phải gánh đầy mười vạc nước lớn ở sân sau nhà bếp!"
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.8,
+          "text": "Nước phải lấy từ suối Linh Tuyền dưới chân núi cách đây năm dặm, nếu thiếu một gáo thì ngày hôm đó đừng hòng có cơm ăn!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Đệ đã rõ, xin sư huynh cứ yên tâm, đệ sẽ làm việc chăm chỉ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Những ngày tháng khổ sai nhọc nhằn của một đệ tử tạp dịch bắt đầu từ đó."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi ngày khi sương đêm còn chưa tan, Vương Lâm đã phải thức dậy, đôi vai nhỏ bé quằn quại gánh hai thùng gỗ nặng trĩu leo dốc núi."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Những đệ tử chính thức mặc áo gấm cưỡi mây đi ngang qua thường nhìn đám tạp dịch bằng ánh mắt khinh miệt rẻ rúng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhưng Vương Lâm không hề oán thán một lời, bởi cậu biết rằng đây là cơ hội duy nhất để cậu tiếp cận với thế giới tu chân."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi đêm khi trở về căn phòng vắng, sau khi xoa bóp những vết bầm tím trên vai, cậu lại cẩn thận lấy hạt châu bằng đá ra ngắm nghía."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khu tạp dịch của Hằng Nhạc Phái là nơi tập trung của hàng trăm đệ tử không có linh căn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Họ làm đủ mọi công việc nặng nhọc nhất: từ nấu cơm, gánh nước, bổ củi cho đến dọn dẹp chuồng linh thú."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Vương Lâm! Đống củi cho lò đan ngày mai đã chuẩn bị xong chưa?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thưa sư huynh, đệ đã bổ xong hai mươi bó củi tùng thơm, xếp ngay ngắn ở góc kho rồi ạ."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Tốt, thằng nhóc này được cái chịu thương chịu khó, không lười biếng như mấy đứa con nhà giàu trượt khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhờ sự siêng năng và lễ phép, Vương Lâm dần dần nhận được sự tin tưởng của các tạp dịch lão thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi ngày sau khi hoàn thành công việc, cậu thường tìm một góc khuất trong rừng cây để ngồi thiền."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu quan sát cách các đệ tử chính thức điều động linh lực, ghi nhớ từng động tác thổ nạp hô hấp của họ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Dù chỉ là đệ tử tạp dịch, mình cũng không được buông xuôi, cơ hội chỉ đến với những ai có sự chuẩn bị kỹ càng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khu tạp dịch của Hằng Nhạc Phái là nơi tập trung của hàng trăm đệ tử không có linh căn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Họ làm đủ mọi công việc nặng nhọc nhất: từ nấu cơm, gánh nước, bổ củi cho đến dọn dẹp chuồng linh thú."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Vương Lâm! Đống củi cho lò đan ngày mai đã chuẩn bị xong chưa?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thưa sư huynh, đệ đã bổ xong hai mươi bó củi tùng thơm, xếp ngay ngắn ở góc kho rồi ạ."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Tốt, thằng nhóc này được cái chịu thương chịu khó, không lười biếng như mấy đứa con nhà giàu trượt khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhờ sự siêng năng và lễ phép, Vương Lâm dần dần nhận được sự tin tưởng của các tạp dịch lão thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi ngày sau khi hoàn thành công việc, cậu thường tìm một góc khuất trong rừng cây để ngồi thiền."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu quan sát cách các đệ tử chính thức điều động linh lực, ghi nhớ từng động tác thổ nạp hô hấp của họ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Dù chỉ là đệ tử tạp dịch, mình cũng không được buông xuôi, cơ hội chỉ đến với những ai có sự chuẩn bị kỹ càng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khu tạp dịch của Hằng Nhạc Phái là nơi tập trung của hàng trăm đệ tử không có linh căn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Họ làm đủ mọi công việc nặng nhọc nhất: từ nấu cơm, gánh nước, bổ củi cho đến dọn dẹp chuồng linh thú."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Vương Lâm! Đống củi cho lò đan ngày mai đã chuẩn bị xong chưa?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thưa sư huynh, đệ đã bổ xong hai mươi bó củi tùng thơm, xếp ngay ngắn ở góc kho rồi ạ."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Tốt, thằng nhóc này được cái chịu thương chịu khó, không lười biếng như mấy đứa con nhà giàu trượt khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhờ sự siêng năng và lễ phép, Vương Lâm dần dần nhận được sự tin tưởng của các tạp dịch lão thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi ngày sau khi hoàn thành công việc, cậu thường tìm một góc khuất trong rừng cây để ngồi thiền."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu quan sát cách các đệ tử chính thức điều động linh lực, ghi nhớ từng động tác thổ nạp hô hấp của họ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Dù chỉ là đệ tử tạp dịch, mình cũng không được buông xuôi, cơ hội chỉ đến với những ai có sự chuẩn bị kỹ càng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khu tạp dịch của Hằng Nhạc Phái là nơi tập trung của hàng trăm đệ tử không có linh căn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Họ làm đủ mọi công việc nặng nhọc nhất: từ nấu cơm, gánh nước, bổ củi cho đến dọn dẹp chuồng linh thú."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "angry",
+          "intensity": 0.75,
+          "text": "Vương Lâm! Đống củi cho lò đan ngày mai đã chuẩn bị xong chưa?"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Thưa sư huynh, đệ đã bổ xong hai mươi bó củi tùng thơm, xếp ngay ngắn ở góc kho rồi ạ."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Tốt, thằng nhóc này được cái chịu thương chịu khó, không lười biếng như mấy đứa con nhà giàu trượt khảo hạch."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Nhờ sự siêng năng và lễ phép, Vương Lâm dần dần nhận được sự tin tưởng của các tạp dịch lão thành."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Mỗi ngày sau khi hoàn thành công việc, cậu thường tìm một góc khuất trong rừng cây để ngồi thiền."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu quan sát cách các đệ tử chính thức điều động linh lực, ghi nhớ từng động tác thổ nạp hô hấp của họ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Dù chỉ là đệ tử tạp dịch, mình cũng không được buông xuôi, cơ hội chỉ đến với những ai có sự chuẩn bị kỹ càng."
+        }
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "title": "Chương 5: Bắt đầu tu tiên",
+      "segments": [
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Một buổi chiều nọ, sau khi hoàn thành xong việc chẻ củi cho phòng đan dược, Vương Lâm được một lão đạo nhân trông coi kho sách ban cho một cuốn sách cũ rách."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Đây là cuốn khẩu quyết Ngưng Khí sơ kỳ cơ bản nhất, ghi chép ba tầng đầu tiên của đạo pháp thổ nạp."
+        },
+        {
+          "voice": "Thái Sơn",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Ngươi tuy là tạp dịch không có linh căn, nhưng đọc qua cho biết đạo lý hô hấp của đất trời cũng không hại gì."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Đa tạ Tôn trưởng lão! Đa tạ người đã chỉ điểm cho con!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Cầm cuốn sách mỏng tanh trên tay mà Vương Lâm run lên vì xúc động, như thể đang ôm lấy báu vật vô giá của nhân gian."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu trốn ra một góc rừng trúc thanh tịnh ở sườn đồi phía sau, háo hức lật mở từng trang sách ố vàng."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sách viết: Người muốn tu tiên, trước phải cảm ứng được thiên địa linh khí du đãng xung quanh thân thể."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Dẫn linh khí qua huyệt Bách Hội trên đỉnh đầu, men theo kinh mạch đi xuống đan điền, tích tụ thành một điểm linh quang."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Cảm ứng linh khí... Hít thở sâu, tâm tịnh như nước..."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu ngồi xếp bằng trên tảng đá lớn, nhắm mắt lại theo đúng tư thế chỉ dẫn trong sách."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "sad",
+          "intensity": 0.7,
+          "text": "Một canh giờ... hai canh giờ trôi qua, cơ thể cậu chỉ cảm thấy tê dại vì lạnh buốt, tuyệt nhiên không có nửa điểm cảm giác linh khí ấm áp."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "sad",
+          "intensity": 0.85,
+          "text": "Chẳng lẽ người mang phàm căn như mình thực sự không thể cảm ứng được linh khí của trời đất sao?"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Trong lúc chán nản, cậu thò tay vào ngực áo lấy hạt châu bí ẩn ra đặt trên mặt tảng đá trước mặt."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Đúng lúc ấy, một hiện tượng kỳ dị bỗng nhiên xuất hiện!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hạt châu xám xịt bỗng nhiên tỏa ra một tầng sương mỏng màu lam nhạt, không khí xung quanh nó lập tức trở nên vô cùng nồng đậm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Những giọt sương mai đọng trên lá trúc xung quanh như bị một lực hút vô hình lôi kéo, thi nhau ngưng tụ lại trên đỉnh hạt châu thành một giọt nước trong vắt."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.95,
+          "text": "Giọt nước này... tỏa ra một mùi hương thanh mát kỳ lạ, ngửi một hơi thôi mà toàn thân đã sảng khoái lạ thường!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Không chút do dự, Vương Lâm đưa ngón tay chấm giọt nước kỳ lạ ấy đưa vào đầu lưỡi nếm thử."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Một luồng nhiệt lưu ấm áp như dòng suối nhỏ lập tức từ cổ họng tràn thẳng xuống bụng dưới!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Linh khí! Đây chính là cảm giác linh khí nhập thể mà sách nói đến!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Kinh mạch toàn thân cậu run rẩy reo vui, huyệt đạo vốn bế tắc bấy lâu nay bỗng chốc được khai thông một cách thần kỳ."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu vội vàng vận hành khẩu quyết Ngưng Khí tầng thứ nhất, dẫn dắt luồng nhiệt lưu xoay chuyển một vòng chu thiên."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Khi mở mắt ra, trời đã rạng sáng, khắp người cậu toát ra một lớp cặn bẩn đen ngòm nhớp nháp - đó chính là dấu hiệu của việc phạt mao tẩy tủy!"
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 1.0,
+          "text": "Mình làm được rồi! Mình đã cảm ứng được linh khí! Mình có thể tu tiên rồi!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Vương Lâm ôm chặt hạt châu vào lòng, những giọt nước mắt hạnh phúc lăn dài trên đôi má đen sạm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Hành trình nghịch thiên cải mệnh của thiếu niên thôn dã từ giây phút này đã chính thức bước sang một trang sử hoàn toàn mới."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Rừng trúc phía sau núi Hằng Nhạc quanh năm xanh mướt, gió thổi qua tạo nên những âm thanh rì rào như tiếng suối reo."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đây là nơi bí mật mà Vương Lâm thường tìm đến mỗi khi đêm về để nghiên cứu cuốn khẩu quyết Ngưng Khí sơ kỳ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Khẩu quyết nói rằng: Khí tùy tâm động, tâm tùy ý chuyển, ý hợp thiên địa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu nhắm mắt hít một hơi thật sâu, cố gắng lắng nghe tiếng thở của cỏ cây hoa lá xung quanh."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hạt châu đá đặt trên phiến đá trước mặt bỗng khẽ rung rinh, một vầng hào quang nhàn nhạt bao bọc lấy nó."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Từng giọt sương đêm li ti từ những đọt lá trúc xung quanh từ từ bay lơ lửng trong không trung, hướng về phía hạt châu tụ lại."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.95,
+          "text": "Nước ngưng tụ từ hạt châu này... không phải là nước bình thường! Nó chứa đựng một nguồn linh khí tinh khiết đến kinh người!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi uống giọt sương linh khí, kinh mạch trong người Vương Lâm như được gột rửa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Cảm giác tắc nghẽn ở huyệt đan điền bấy lâu nay bỗng nhiên tan biến như băng tuyết gặp ánh mặt trời."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Một điểm linh quang màu lam nhạt đã xuất hiện ở trung tâm đan điền của mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.95,
+          "text": "Đó chính là dấu hiệu của việc bước vào Ngưng Khí tầng thứ nhất - bước khởi đầu thực sự của một tu sĩ tiên đạo!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Ánh bình minh rực rỡ từ phương đông chiếu rọi lên bóng hình thiếu niên kiên cường giữa rừng trúc bạt ngàn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Hành trình tu chân đầy chông gai, máu và nước mắt của Vương Lâm từ đây bắt đầu mở ra những trang sử hào hùng nhất."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Rừng trúc phía sau núi Hằng Nhạc quanh năm xanh mướt, gió thổi qua tạo nên những âm thanh rì rào như tiếng suối reo."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đây là nơi bí mật mà Vương Lâm thường tìm đến mỗi khi đêm về để nghiên cứu cuốn khẩu quyết Ngưng Khí sơ kỳ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Khẩu quyết nói rằng: Khí tùy tâm động, tâm tùy ý chuyển, ý hợp thiên địa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu nhắm mắt hít một hơi thật sâu, cố gắng lắng nghe tiếng thở của cỏ cây hoa lá xung quanh."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hạt châu đá đặt trên phiến đá trước mặt bỗng khẽ rung rinh, một vầng hào quang nhàn nhạt bao bọc lấy nó."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Từng giọt sương đêm li ti từ những đọt lá trúc xung quanh từ từ bay lơ lửng trong không trung, hướng về phía hạt châu tụ lại."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.95,
+          "text": "Nước ngưng tụ từ hạt châu này... không phải là nước bình thường! Nó chứa đựng một nguồn linh khí tinh khiết đến kinh người!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi uống giọt sương linh khí, kinh mạch trong người Vương Lâm như được gột rửa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Cảm giác tắc nghẽn ở huyệt đan điền bấy lâu nay bỗng nhiên tan biến như băng tuyết gặp ánh mặt trời."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Một điểm linh quang màu lam nhạt đã xuất hiện ở trung tâm đan điền của mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.95,
+          "text": "Đó chính là dấu hiệu của việc bước vào Ngưng Khí tầng thứ nhất - bước khởi đầu thực sự của một tu sĩ tiên đạo!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Ánh bình minh rực rỡ từ phương đông chiếu rọi lên bóng hình thiếu niên kiên cường giữa rừng trúc bạt ngàn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Hành trình tu chân đầy chông gai, máu và nước mắt của Vương Lâm từ đây bắt đầu mở ra những trang sử hào hùng nhất."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Rừng trúc phía sau núi Hằng Nhạc quanh năm xanh mướt, gió thổi qua tạo nên những âm thanh rì rào như tiếng suối reo."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đây là nơi bí mật mà Vương Lâm thường tìm đến mỗi khi đêm về để nghiên cứu cuốn khẩu quyết Ngưng Khí sơ kỳ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Khẩu quyết nói rằng: Khí tùy tâm động, tâm tùy ý chuyển, ý hợp thiên địa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu nhắm mắt hít một hơi thật sâu, cố gắng lắng nghe tiếng thở của cỏ cây hoa lá xung quanh."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hạt châu đá đặt trên phiến đá trước mặt bỗng khẽ rung rinh, một vầng hào quang nhàn nhạt bao bọc lấy nó."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Từng giọt sương đêm li ti từ những đọt lá trúc xung quanh từ từ bay lơ lửng trong không trung, hướng về phía hạt châu tụ lại."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.95,
+          "text": "Nước ngưng tụ từ hạt châu này... không phải là nước bình thường! Nó chứa đựng một nguồn linh khí tinh khiết đến kinh người!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi uống giọt sương linh khí, kinh mạch trong người Vương Lâm như được gột rửa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Cảm giác tắc nghẽn ở huyệt đan điền bấy lâu nay bỗng nhiên tan biến như băng tuyết gặp ánh mặt trời."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Một điểm linh quang màu lam nhạt đã xuất hiện ở trung tâm đan điền của mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.95,
+          "text": "Đó chính là dấu hiệu của việc bước vào Ngưng Khí tầng thứ nhất - bước khởi đầu thực sự của một tu sĩ tiên đạo!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Ánh bình minh rực rỡ từ phương đông chiếu rọi lên bóng hình thiếu niên kiên cường giữa rừng trúc bạt ngàn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Hành trình tu chân đầy chông gai, máu và nước mắt của Vương Lâm từ đây bắt đầu mở ra những trang sử hào hùng nhất."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Rừng trúc phía sau núi Hằng Nhạc quanh năm xanh mướt, gió thổi qua tạo nên những âm thanh rì rào như tiếng suối reo."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Đây là nơi bí mật mà Vương Lâm thường tìm đến mỗi khi đêm về để nghiên cứu cuốn khẩu quyết Ngưng Khí sơ kỳ."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "neutral",
+          "intensity": 0.7,
+          "text": "Khẩu quyết nói rằng: Khí tùy tâm động, tâm tùy ý chuyển, ý hợp thiên địa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Cậu nhắm mắt hít một hơi thật sâu, cố gắng lắng nghe tiếng thở của cỏ cây hoa lá xung quanh."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.85,
+          "text": "Hạt châu đá đặt trên phiến đá trước mặt bỗng khẽ rung rinh, một vầng hào quang nhàn nhạt bao bọc lấy nó."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "surprise",
+          "intensity": 0.9,
+          "text": "Từng giọt sương đêm li ti từ những đọt lá trúc xung quanh từ từ bay lơ lửng trong không trung, hướng về phía hạt châu tụ lại."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "surprise",
+          "intensity": 0.95,
+          "text": "Nước ngưng tụ từ hạt châu này... không phải là nước bình thường! Nó chứa đựng một nguồn linh khí tinh khiết đến kinh người!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Sau khi uống giọt sương linh khí, kinh mạch trong người Vương Lâm như được gột rửa."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.85,
+          "text": "Cảm giác tắc nghẽn ở huyệt đan điền bấy lâu nay bỗng nhiên tan biến như băng tuyết gặp ánh mặt trời."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Một điểm linh quang màu lam nhạt đã xuất hiện ở trung tâm đan điền của mình!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "happy",
+          "intensity": 0.95,
+          "text": "Đó chính là dấu hiệu của việc bước vào Ngưng Khí tầng thứ nhất - bước khởi đầu thực sự của một tu sĩ tiên đạo!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Ánh bình minh rực rỡ từ phương đông chiếu rọi lên bóng hình thiếu niên kiên cường giữa rừng trúc bạt ngàn."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Hành trình tu chân đầy chông gai, máu và nước mắt của Vương Lâm từ đây bắt đầu mở ra những trang sử hào hùng nhất."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Gió đêm vi vu thổi qua từng rặng trúc xanh rờn, mang theo hơi thở của một kỷ nguyên mới."
+        },
+        {
+          "voice": "Minh Quân",
+          "emotion": "happy",
+          "intensity": 0.9,
+          "text": "Con đường phía trước dẫu có vạn dặm chông gai, Thiết Trụ này thề không bao giờ cúi đầu khuất phục!"
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.6,
+          "text": "Bên ngoài ngọn núi, vầng thái dương từ từ nhô lên xua tan bóng tối mịt mù của đêm đông giá rét."
+        },
+        {
+          "voice": "Thanh Bình",
+          "emotion": "neutral",
+          "intensity": 0.5,
+          "text": "Khép lại năm chương khởi đầu của huyền thoại Tiên Nghịch, mở ra con đường tu chân bất hủ của Ma tôn Vương Lâm."
+        }
+      ]
+    }
+  ]
+}

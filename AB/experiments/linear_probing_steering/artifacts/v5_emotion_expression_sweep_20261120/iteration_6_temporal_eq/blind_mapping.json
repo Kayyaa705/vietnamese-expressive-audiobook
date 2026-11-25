@@ -1,0 +1,18 @@
+[
+  {
+    "clip": "clip_A.wav",
+    "condition": "angry_v5_gentle_temporal_eq"
+  },
+  {
+    "clip": "clip_B.wav",
+    "condition": "angry_neutral"
+  },
+  {
+    "clip": "clip_C.wav",
+    "condition": "surprise_v5_gentle_temporal_eq"
+  },
+  {
+    "clip": "clip_D.wav",
+    "condition": "surprise_neutral"
+  }
+]

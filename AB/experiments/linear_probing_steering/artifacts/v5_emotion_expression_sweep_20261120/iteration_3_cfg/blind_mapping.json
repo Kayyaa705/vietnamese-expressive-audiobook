@@ -1,0 +1,20 @@
+[
+  {
+    "clip": "clip_A.wav",
+    "condition": "angry_cfg1.70",
+    "emotion": "angry",
+    "cfg_scale": 1.7
+  },
+  {
+    "clip": "clip_B.wav",
+    "condition": "baseline",
+    "emotion": "neutral",
+    "cfg_scale": 0.0
+  },
+  {
+    "clip": "clip_C.wav",
+    "condition": "surprise_cfg1.25",
+    "emotion": "surprise",
+    "cfg_scale": 1.25
+  }
+]

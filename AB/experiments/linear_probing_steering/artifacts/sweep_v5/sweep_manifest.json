@@ -1,0 +1,82 @@
+[
+  {
+    "voice": "Minh Quân",
+    "emotion": "neutral",
+    "alpha": 0.0,
+    "mode": "none",
+    "renorm": false,
+    "file": "Minh Quân_baseline_neutral.wav"
+  },
+  {
+    "voice": "Minh Quân",
+    "emotion": "angry",
+    "alpha": 0.5,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Minh Quân_angry_alpha0.5_decode_renorm.wav"
+  },
+  {
+    "voice": "Minh Quân",
+    "emotion": "angry",
+    "alpha": 0.8,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Minh Quân_angry_alpha0.8_decode_renorm.wav"
+  },
+  {
+    "voice": "Minh Quân",
+    "emotion": "angry",
+    "alpha": 1.0,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Minh Quân_angry_alpha1.0_decode_renorm.wav"
+  },
+  {
+    "voice": "Minh Quân",
+    "emotion": "angry",
+    "alpha": 1.3,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Minh Quân_angry_alpha1.3_decode_renorm.wav"
+  },
+  {
+    "voice": "Thùy Dung",
+    "emotion": "neutral",
+    "alpha": 0.0,
+    "mode": "none",
+    "renorm": false,
+    "file": "Thùy Dung_baseline_neutral.wav"
+  },
+  {
+    "voice": "Thùy Dung",
+    "emotion": "fear",
+    "alpha": 0.5,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Thùy Dung_fear_alpha0.5_decode_renorm.wav"
+  },
+  {
+    "voice": "Thùy Dung",
+    "emotion": "fear",
+    "alpha": 0.8,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Thùy Dung_fear_alpha0.8_decode_renorm.wav"
+  },
+  {
+    "voice": "Thùy Dung",
+    "emotion": "fear",
+    "alpha": 1.0,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Thùy Dung_fear_alpha1.0_decode_renorm.wav"
+  },
+  {
+    "voice": "Thùy Dung",
+    "emotion": "fear",
+    "alpha": 1.3,
+    "mode": "decode_only",
+    "renorm": true,
+    "file": "Thùy Dung_fear_alpha1.3_decode_renorm.wav"
+  }
+]
