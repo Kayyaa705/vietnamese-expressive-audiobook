@@ -258,10 +258,19 @@ Kết quả thực nghiệm đối chứng chéo trên cùng 5 câu x 4 cảm x�
 
 ### Câu 17: Mốc M2 & chuyển tiếp M3 nộp những gì?
 
-Hồ sơ đồng bộ đầy đủ: (1) Mã nguồn chuẩn hóa tại GitHub repository kèm `run_web_studio.bat`; (2) Bản thảo Khóa luận Toàn văn 5 chương (1 tệp Word duy nhất kèm Nhật ký điều chỉnh, 7 hình vẽ 300 DPI); (3) Cẩm nang hệ thống hóa kiến thức & Giải đáp 17 câu hỏi GVHD; (4) Bộ tệp JSON/CSV thực nghiệm tái lập được (`mcd_vieneu140h_report.json`, `llm_eval_report.json`, `ablation_s0_s1_s3b_report.json`, `six_tones_f0_data.json`, `raw_14_master_metrics.csv`); (5) Kịch bản & Phiếu khảo sát MOS ITU-T P.800 (thống nhất **20 thính giả độc lập** gồm 5 chuyên gia + 15 người nghe phổ thông) chuẩn bị thu thập số liệu thực ở Tuần 23.
+Hồ sơ đồng bộ đầy đủ: (1) Mã nguồn chuẩn hóa tại GitHub repository kèm `run_web_studio.bat`; (2) Bản thảo Khóa luận Toàn văn 5 chương (1 tệp Word duy nhất kèm Nhật ký điều chỉnh, 8 hình vẽ 300 DPI); (3) Cẩm nang hệ thống hóa kiến thức & Giải đáp 18 câu hỏi GVHD; (4) Bộ tệp JSON/CSV thực nghiệm tái lập được (`mcd_vieneu140h_report.json`, `llm_eval_report.json`, `ablation_s0_s1_s3b_report.json`, `six_tones_f0_data.json`, `unified_3arch_report.json`, `raw_14_master_metrics.csv`); (5) Kịch bản & Phiếu khảo sát MOS ITU-T P.800 (thống nhất **20 thính giả độc lập** gồm 5 chuyên gia + 15 người nghe phổ thông) chuẩn bị thu thập số liệu thực ở Tuần 23.
 
 
-## Minh họa Trực quan Hệ thống & Thực nghiệm (7 Hình chuẩn 300 DPI)
+### Câu 18: Khi đặt 3 kiến trúc VieNeu-TTS vs F5-TTS vs IndexTTS2 lên cùng 1 kỹ thuật tham chiếu (RefZeroShot), kết luận học thuật là gì?
+
+Kết quả đối chứng công bằng trên cùng bộ câu chuẩn hóa dấu câu và cùng bộ đo CPU (`unified_3arch_report.json`):
+
+• Kịch bản A (Cùng người nói `umbriel`, `neutral` vs `angry`): cả 3 kiến trúc đều bật F0 `angry` rõ rệt (`VieNeu-RefZeroShot`: `131.0 -> 258.8 Hz`, CER 6.26%; `F5-TTS`: `142.6 -> 239.9 Hz`, CER 5.63%; `IndexTTS2`: `134.5 -> 221.7 Hz`, CER 6.95%).
+
+• Kịch bản B (Cross-Speaker `Minh Quân`): `F5-TTS` nhanh nhất (RTF 1.251, VRAM 746.4 MB) nhưng rò âm sắc sang audio mẫu (S-SIM(MQ)=0.360) và nuốt cụm cảm thán `surprise` (CER câu này 20.34%); `IndexTTS2` tách âm sắc tốt hơn (S-SIM(MQ)=0.607, CER=2.45%) nhưng chạm ngưỡng 4GB (VRAM 3040.8 MB, RTF=5.286); trong khi `VieNeu-M2-Adapter` giữ nhẹ nhất (VRAM 414.5 MB), bảo toàn 6 thanh cao nhất (`r_DTW=0.906`) và không cần audio tham chiếu ngoài.
+
+
+## Minh họa Trực quan Hệ thống & Thực nghiệm (8 Hình chuẩn 300 DPI)
 
 ![Hình 2.1. Sơ đồ kiến trúc tổng thể hệ thống TTS tiếng Việt đa nhân vật biểu cảm.](file:///E:/KLTN/docs/Figures/fig_2_1_pipeline_architecture.png)
 *Hình 2.1. Sơ đồ kiến trúc tổng thể hệ thống TTS tiếng Việt đa nhân vật biểu cảm.*
@@ -283,6 +292,9 @@ Hồ sơ đồng bộ đầy đủ: (1) Mã nguồn chuẩn hóa tại GitHub re
 
 ![Hình 4.3. Ma trận nhầm lẫn UIT-VSMEC test và đối chứng 40 câu Lão Hạc độc lập (*Ghi chú: Điểm UIT-VSMEC ở hình (a) đo trên n=210/693 phân tầng có rò rỉ dữ liệu từ split gộp; xem đối chứng sạch không rò rỉ ở hình (b)).](file:///E:/KLTN/docs/Figures/fig_4_3_llm_confusion_and_40lit.png)
 *Hình 4.3. Ma trận nhầm lẫn UIT-VSMEC test và đối chứng 40 câu Lão Hạc độc lập (*Ghi chú: Điểm UIT-VSMEC ở hình (a) đo trên n=210/693 phân tầng có rò rỉ dữ liệu từ split gộp; xem đối chứng sạch không rò rỉ ở hình (b)).*
+
+![Hình 4.4. Đối chứng công bằng 3 họ kiến trúc TTS (VieNeu vs F5-TTS vs IndexTTS2) trên cùng kỹ thuật tham chiếu cảm xúc (Kịch bản A & B).](file:///E:/KLTN/docs/Figures/fig_4_4_unified_3arch_comparison.png)
+*Hình 4.4. Đối chứng công bằng 3 họ kiến trúc TTS (VieNeu vs F5-TTS vs IndexTTS2) trên cùng kỹ thuật tham chiếu cảm xúc (Kịch bản A & B).*
 
 
 # 8. Tài liệu Tham khảo Chuẩn IEEE (Đã xác minh DOI)
@@ -318,5 +330,9 @@ Hồ sơ đồng bộ đầy đủ: (1) Mã nguồn chuẩn hóa tại GitHub re
 [15] T. Xie, S. Yang, C. Li, D. Yu, and L. Liu, "EmoSteer-TTS: Fine-grained and training-free emotion-controllable text-to-speech via activation steering," arXiv:2508.03543, 2025.
 
 [16] V. A. Ho et al., "Emotion recognition for Vietnamese social media text," arXiv:1911.09339, 2019.
+
+[17] Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen, "F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching," arXiv:2410.06885, 2024.
+
+[18] S. Zhou, Y. Zhou, Y. He, X. Zhou, J. Wang, W. Deng, and J. Shu, "IndexTTS2: A breakthrough in emotionally expressive and duration-controlled auto-regressive zero-shot text-to-speech," arXiv:2506.21619, 2025.
 
 **Khai báo sử dụng AI (Theo quy định Mục 11.1): **Sinh viên sử dụng công cụ AI (Antigravity/Gemini) để hỗ trợ tra cứu bài báo học thuật, cấu trúc hóa mã Python chạy thực nghiệm đối chứng, vẽ biểu đồ trực quan và chuẩn hóa định dạng văn bản; toàn bộ mã nguồn thực thi, số liệu đo đạc và nội dung giải trình đã được sinh viên kiểm chứng trực tiếp trên hệ thống thực tế.

@@ -514,6 +514,94 @@ def fig_4_3_llm_confusion_and_40lit():
     plt.close(fig)
 
 
+def fig_4_4_unified_3arch_comparison():
+    u = json.loads((EVAL_DIR / "unified_3arch_report.json").read_text(encoding="utf-8"))
+    sa = u["scenario_a_same_speaker"]
+    sb = u["scenario_b_cross_speaker"]
+    vp = u["vram_peak_mb"]
+
+    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(16.0, 5.6))
+
+    # Panel (a): Kịch bản A — Cùng người nói umbriel (F0 neutral vs angry + CER / S-SIM)
+    models_a = ["VieNeu-RefZeroShot", "F5-TTS-RefZeroShot", "IndexTTS2-RefZeroShot"]
+    lbls_a = ["VieNeu v3\n(RefZS)", "F5-TTS\n(NAR)", "IndexTTS2\n(Disentangled)"]
+    f0_neu, f0_ang, cer_a, ssim_a = [], [], [], []
+    for k in models_a:
+        recs = {r["emotion"]: r for r in sa[k]["records"]}
+        f0_neu.append(recs["neutral"]["f0_mean_hz"])
+        f0_ang.append(recs["angry"]["f0_mean_hz"])
+        cer_a.append(sa[k]["summary"]["cer_mean_pct"])
+        ssim_a.append(sa[k]["summary"]["ssim_target_mean"])
+
+    xa = np.arange(len(models_a))
+    w = 0.35
+    b_n = ax1.bar(xa - w / 2, f0_neu, w, color="#64748B", label="Neutral F0 (Hz)")
+    b_g = ax1.bar(xa + w / 2, f0_ang, w, color="#DC2626", label="Angry F0 (Hz)")
+    for bn, bg, c, s in zip(b_n, b_g, cer_a, ssim_a):
+        ax1.text(bn.get_x() + bn.get_width() / 2, bn.get_height() + 4, f"{bn.get_height():.0f}", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
+        ax1.text(bg.get_x() + bg.get_width() / 2, bg.get_height() + 4, f"{bg.get_height():.0f} Hz\n(CER {c:.1f}%)\nS-SIM {s:.2f}", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color="#991B1B")
+    ax1.set_xticks(xa)
+    ax1.set_xticklabels(lbls_a, fontsize=8.4)
+    ax1.set_ylim(0, max(f0_ang) * 1.32)
+    ax1.set_ylabel("Tần số cơ bản F0 Mean (Hz)")
+    ax1.set_title("(a) Kịch bản A: Cùng người nói (umbriel)", fontsize=9.8, fontweight="bold")
+    ax1.grid(axis="y", linestyle=":", alpha=0.6)
+    ax1.legend(loc="upper left", fontsize=7.6)
+
+    # Panel (b): Kịch bản B — Khác người nói (Minh Quân): S-SIM(MQ) vs DTW-F0 r + nhãn CER%
+    keys_b = ["VieNeu-RefZeroShot", "F5-TTS-RefZeroShot", "IndexTTS2-RefZeroShot", "VieNeu-DualRef", "VieNeu-M2-Adapter"]
+    lbls_b = ["VieNeu\nRefZS", "F5-TTS\nNAR", "IndexTTS2\nDisent.", "VieNeu\nDualRef", "VieNeu M2\nAdapter"]
+    ssim_b = [sb[k]["summary"]["ssim_target_mean"] for k in keys_b]
+    r_b = [sb[k]["six_tones_summary"]["r_dtw_mean"] for k in keys_b]
+    cer_b = [sb[k]["summary"]["cer_mean_pct"] for k in keys_b]
+
+    xb = np.arange(len(keys_b))
+    b_s = ax2.bar(xb - w / 2, ssim_b, w, color="#2563EB", label="S-SIM vs Minh Quân ↑")
+    b_r = ax2.bar(xb + w / 2, r_b, w, color="#059669", label="6-Thanh DTW-F0 r ↑")
+    for bs, br, c in zip(b_s, b_r, cer_b):
+        ax2.text(bs.get_x() + bs.get_width() / 2, bs.get_height() + 0.02, f"{bs.get_height():.2f}", ha="center", va="bottom", fontsize=7.5, fontweight="bold", color="#1E3A8A")
+        ax2.text(br.get_x() + br.get_width() / 2, br.get_height() + 0.02, f"{br.get_height():.2f}\nCER {c:.1f}%", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#065F46")
+    ax2.set_xticks(xb)
+    ax2.set_xticklabels(lbls_b, fontsize=7.9)
+    ax2.set_ylim(0, 1.28)
+    ax2.set_ylabel("Cosine / Hệ số tương quan")
+    ax2.set_title("(b) Kịch bản B: Cross-Speaker (Minh Quân) & 6 thanh", fontsize=9.8, fontweight="bold")
+    ax2.grid(axis="y", linestyle=":", alpha=0.6)
+    ax2.legend(loc="upper left", ncol=2, fontsize=7.4)
+
+    # Panel (c): Chi phí tài nguyên RTX 2050 4GB (VRAM Peak GB & RTF TB)
+    keys_c = ["VieNeu-M2-Adapter", "VieNeu-DualRef", "F5-TTS-RefZeroShot", "IndexTTS2-RefZeroShot"]
+    lbls_c = ["VieNeu M2\nAdapter", "VieNeu\nDualRef", "F5-TTS\nNAR", "IndexTTS2\nStageOffload"]
+    vram_gb = [vp[k] / 1024.0 for k in keys_c]
+    rtf_c = [sb[k]["summary"]["rtf_mean"] for k in keys_c]
+
+    xc = np.arange(len(keys_c))
+    b_v = ax3.bar(xc - w / 2, vram_gb, w, color="#7C3AED", label="VRAM Peak (GB) ↓")
+    ax3_r = ax3.twinx()
+    b_t = ax3_r.bar(xc + w / 2, rtf_c, w, color="#EA580C", label="RTF TB ↓")
+    ax3.axhline(4.0, color="#DC2626", linestyle="--", lw=1.2, label="Trần VRAM 4.0 GB")
+    for bv, v in zip(b_v, vram_gb):
+        ax3.text(bv.get_x() + bv.get_width() / 2, v + 0.08, f"{v:.2f}G", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#4C1D95")
+    for bt, r in zip(b_t, rtf_c):
+        ax3_r.text(bt.get_x() + bt.get_width() / 2, r + 0.12, f"{r:.2f}", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#9A3412")
+    ax3.set_xticks(xc)
+    ax3.set_xticklabels(lbls_c, fontsize=8.0)
+    ax3.set_ylim(0, 5.4)
+    ax3_r.set_ylim(0, max(rtf_c) * 1.18)
+    ax3.set_ylabel("VRAM Peak (GB)", color="#4C1D95")
+    ax3_r.set_ylabel("RTF (Thời gian / Độ dài audio)", color="#9A3412")
+    ax3.set_title("(c) Tài nguyên GPU RTX 2050 4GB & Tốc độ RTF", fontsize=9.8, fontweight="bold")
+    l1, lb1 = ax3.get_legend_handles_labels()
+    l2, lb2 = ax3_r.get_legend_handles_labels()
+    ax3.legend(l1 + l2, lb1 + lb2, loc="upper left", fontsize=7.2)
+
+    fig.suptitle("Hình 4.4. Đối chứng công bằng 3 họ kiến trúc TTS trên cùng kỹ thuật tham chiếu cảm xúc (Kịch bản A & B)",
+                 fontsize=11.4, fontweight="bold", y=1.02)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_4_4_unified_3arch_comparison.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     print("Sinh Hình 2.1...")
     fig_2_1_pipeline_architecture()
@@ -529,7 +617,9 @@ def main():
     fig_4_2_six_tones_f0_preservation()
     print("Sinh Hình 4.3...")
     fig_4_3_llm_confusion_and_40lit()
-    print("[OK] Đã sinh đủ 7 hình 300 DPI tại:", OUT_DIR)
+    print("Sinh Hình 4.4...")
+    fig_4_4_unified_3arch_comparison()
+    print("[OK] Đã sinh đủ 8 hình 300 DPI tại:", OUT_DIR)
 
 
 if __name__ == "__main__":

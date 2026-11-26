@@ -66,6 +66,7 @@ def main():
         "llm_eval_report.json",
         "ablation_s0_s1_s3b_report.json",
         "six_tones_f0_data.json",
+        "unified_3arch_report.json",
     ]
     for jname in req_jsons:
         jp = EVAL_DIR / jname
@@ -89,6 +90,7 @@ def main():
         "fig_4_1_ablation_s0_s1_s3b.png",
         "fig_4_2_six_tones_f0_preservation.png",
         "fig_4_3_llm_confusion_and_40lit.png",
+        "fig_4_4_unified_3arch_comparison.png",
     ]
     for fn in req_figs:
         fp = FIG_DIR / fn
@@ -99,12 +101,12 @@ def main():
 
     # 3. Kiểm tra tất cả các file Word đồng bộ
     word_targets = [
-        (Path(r"E:\KLTN\docs\Word\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 7, True),
-        (Path(r"E:\Báo cáo\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 7, True),
-        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 7, True),
-        (Path(r"E:\KLTN\docs\Word\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 7, True),
-        (Path(r"E:\Báo cáo\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 7, True),
-        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 7, True),
+        (Path(r"E:\KLTN\docs\Word\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\Báo cáo\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\KLTN\docs\Word\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\Báo cáo\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
         (Path(r"E:\KLTN\docs\Word\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),
         (Path(r"E:\Báo cáo\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),
         (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),

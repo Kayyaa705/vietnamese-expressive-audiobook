@@ -1,0 +1,233 @@
+{
+  "model": "IndexTTS2-Vietnamese (AR+DiT Disentangled, max_mel_tokens=600)",
+  "run_mode": "cuda_staged_offload",
+  "vram_peak_mb": 3040.8,
+  "scenario_a": {
+    "IndexTTS2-RefZeroShot": {
+      "summary": {
+        "n": 2,
+        "cer_mean_pct": 6.95,
+        "ssim_target_mean": 0.6887,
+        "ssim_emodef_mean": 0.652,
+        "f0_mean_hz": 178.1,
+        "f0_std_mean_hz": 53.6,
+        "rtf_mean": 8.297,
+        "hit_max_tokens_count": 0
+      },
+      "records": [
+        {
+          "dur_s": 6.58,
+          "sr": 22050,
+          "cer_pct": 5.26,
+          "ssim_vs_target_spk": 0.7808,
+          "ssim_vs_emo_ref": 0.7808,
+          "f0_mean_hz": 134.5,
+          "f0_std_hz": 41.7,
+          "rms_db": -18.56,
+          "asr_text": "Hôm ấy trời chớm lạnh, những hạt mưa phủn răng kín lối đi trên con đường lạng, quanh co vắng lặng.",
+          "scenario": "A_same_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "neutral",
+          "rtf": 9.805,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_A_umbriel_neutral.wav"
+        },
+        {
+          "dur_s": 6.11,
+          "sr": 22050,
+          "cer_pct": 8.64,
+          "ssim_vs_target_spk": 0.5967,
+          "ssim_vs_emo_ref": 0.5231,
+          "f0_mean_hz": 221.7,
+          "f0_std_hz": 65.6,
+          "rms_db": -11.49,
+          "asr_text": "Đủ rồi đấy, tôi đã cảnh báo anh bao nhiêu lần rồi, đừng có đứng đó mà chờ cháu bị đặt những lời dối trá nữa.",
+          "scenario": "A_same_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "angry",
+          "rtf": 6.79,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_A_umbriel_angry.wav"
+        }
+      ],
+      "six_tones": {
+        "neutral": {
+          "dur_s": 3.33,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.8303,
+          "ssim_vs_emo_ref": 0.8303,
+          "f0_mean_hz": 138.6,
+          "f0_std_hz": 41.4,
+          "rms_db": -17.72,
+          "asr_text": "Tôi đi học ở trường cũ, rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 1.0
+        },
+        "angry": {
+          "dur_s": 3.63,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.5822,
+          "ssim_vs_emo_ref": 0.3156,
+          "f0_mean_hz": 241.3,
+          "f0_std_hz": 91.2,
+          "rms_db": -15.52,
+          "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 0.7039
+        }
+      }
+    }
+  },
+  "scenario_b": {
+    "IndexTTS2-RefZeroShot": {
+      "summary": {
+        "n": 5,
+        "cer_mean_pct": 2.45,
+        "ssim_target_mean": 0.6065,
+        "ssim_emodef_mean": 0.2925,
+        "f0_mean_hz": 208.9,
+        "f0_std_mean_hz": 56.6,
+        "rtf_mean": 5.286,
+        "hit_max_tokens_count": 0
+      },
+      "records": [
+        {
+          "dur_s": 4.23,
+          "sr": 22050,
+          "cer_pct": 2.63,
+          "ssim_vs_target_spk": 0.4329,
+          "ssim_vs_emo_ref": 0.4329,
+          "f0_mean_hz": 253.0,
+          "f0_std_hz": 39.5,
+          "rms_db": -17.51,
+          "asr_text": "Hôm ấy trời chớm lạnh, những hạt mưa phùn răng kín lối đi trên con đường làng quanh co vắng lặng.",
+          "scenario": "B_cross_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "neutral",
+          "rtf": 5.453,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_B_neutral.wav"
+        },
+        {
+          "dur_s": 5.55,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.6111,
+          "ssim_vs_emo_ref": 0.2581,
+          "f0_mean_hz": 224.7,
+          "f0_std_hz": 76.5,
+          "rms_db": -15.81,
+          "asr_text": "Thắng lợi rồi anh em ơi, bao nhiêu công sức thức đêm thức hôm cuối cùng cũng được đền đáp xứng đáng.",
+          "scenario": "B_cross_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "happy",
+          "rtf": 3.674,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_B_happy.wav"
+        },
+        {
+          "dur_s": 6.36,
+          "sr": 22050,
+          "cer_pct": 1.27,
+          "ssim_vs_target_spk": 0.598,
+          "ssim_vs_emo_ref": 0.3448,
+          "f0_mean_hz": 183.2,
+          "f0_std_hz": 42.6,
+          "rms_db": -17.22,
+          "asr_text": "Cậu vàng đi đời rồi, ông giáo ạ khốn nạn, nó có biết gì đâu, nó thấy tôi gọi thì chạy ngay về vậy đuôi mừng.",
+          "scenario": "B_cross_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "sad",
+          "rtf": 5.595,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_B_sad.wav"
+        },
+        {
+          "dur_s": 5.5,
+          "sr": 22050,
+          "cer_pct": 4.94,
+          "ssim_vs_target_spk": 0.814,
+          "ssim_vs_emo_ref": 0.205,
+          "f0_mean_hz": 168.3,
+          "f0_std_hz": 37.2,
+          "rms_db": -15.26,
+          "asr_text": "Đủ rồi đấy, tôi đã cảnh báo anh bao nhiêu lần rồi, đừng có đứng đó mà chơ cháo bịa đặt những lời dối trá nữa.",
+          "scenario": "B_cross_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "angry",
+          "rtf": 5.534,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_B_angry.wav"
+        },
+        {
+          "dur_s": 8.01,
+          "sr": 22050,
+          "cer_pct": 3.39,
+          "ssim_vs_target_spk": 0.5763,
+          "ssim_vs_emo_ref": 0.2219,
+          "f0_mean_hz": 215.4,
+          "f0_std_hz": 87.1,
+          "rms_db": -19.17,
+          "asr_text": "Hả? Thật thế ư? Không thể nào có chuyện ông ấy lại làm chuyện tay đinh ấy được.",
+          "scenario": "B_cross_speaker",
+          "config": "IndexTTS2-RefZeroShot",
+          "emotion": "surprise",
+          "rtf": 6.175,
+          "hit_max_tokens": false,
+          "file": "indextts2_refzs_B_surprise.wav"
+        }
+      ],
+      "six_tones": {
+        "neutral": {
+          "dur_s": 3.61,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.4184,
+          "ssim_vs_emo_ref": 0.4184,
+          "f0_mean_hz": 231.3,
+          "f0_std_hz": 76.9,
+          "rms_db": -18.74,
+          "asr_text": "Tôi đi học ở trường cũ, rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 1.0
+        },
+        "happy": {
+          "dur_s": 3.65,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.663,
+          "ssim_vs_emo_ref": 0.1907,
+          "f0_mean_hz": 191.0,
+          "f0_std_hz": 69.0,
+          "rms_db": -19.9,
+          "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 0.7502
+        },
+        "sad": {
+          "dur_s": 3.65,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.6332,
+          "ssim_vs_emo_ref": 0.4028,
+          "f0_mean_hz": 184.1,
+          "f0_std_hz": 70.7,
+          "rms_db": -19.46,
+          "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 0.7872
+        },
+        "angry": {
+          "dur_s": 11.98,
+          "sr": 22050,
+          "cer_pct": 0.0,
+          "ssim_vs_target_spk": 0.5806,
+          "ssim_vs_emo_ref": 0.1286,
+          "f0_mean_hz": 173.1,
+          "f0_std_hz": 57.4,
+          "rms_db": -23.38,
+          "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm.",
+          "dtw_f0_pearson_r": 0.8407
+        }
+      }
+    }
+  },
+  "elapsed_s": 725.62
+}
