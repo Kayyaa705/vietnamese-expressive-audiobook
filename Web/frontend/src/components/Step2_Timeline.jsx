@@ -142,7 +142,7 @@ export default function Step2_Timeline({ project, segments, onBack, onComplete }
           </span>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-3">
           {/* Option 1: Orthogonal Residual Adapter */}
           <div
             onClick={() => handleTechniqueChange('orthogonal_adapter')}
@@ -162,7 +162,7 @@ export default function Step2_Timeline({ project, segments, onBack, onComplete }
                 </span>
               </div>
               <p className="text-[11px] text-gray-600 leading-relaxed">
-                Adapter thắt hẹp <code className="text-indigo-800 font-mono font-semibold">r=64</code> cắm Layer [4,5,6]. Chiếu trực giao SVD triệt tiêu hoàn toàn rò rỉ âm sắc, CER &le; 2.0%, S-SIM &ge; 0.84.
+                Dùng checkpoint Orthogonal Residual Adapter đã huấn luyện và cắm vào Layer [4,5,6]. SVD là mục tiêu huấn luyện; chế độ này không chạy verifier SVD riêng ở inference.
               </p>
             </div>
             <div className="mt-2 text-[10px] text-indigo-700 font-semibold flex items-center space-x-1">
@@ -194,6 +194,60 @@ export default function Step2_Timeline({ project, segments, onBack, onComplete }
             </div>
             <div className="mt-2 text-[10px] text-gray-600 font-semibold">
               <span>● Độ ổn định: Khá (CER ~3.5%)</span>
+            </div>
+          </div>
+
+          {/* Option 4: Neuro-Symbolic Closed-Loop */}
+          <div
+            onClick={() => handleTechniqueChange('neuro_symbolic_closed_loop')}
+            className={`p-3 rounded-lg border-2 cursor-pointer transition flex flex-col justify-between ${
+              selectedTechnique === 'neuro_symbolic_closed_loop'
+                ? 'border-emerald-600 bg-emerald-50/50 shadow-xs ring-1 ring-emerald-500/20'
+                : 'border-gray-200 bg-white hover:border-gray-300'
+            }`}
+          >
+            <div>
+              <div className="flex items-center justify-between mb-1.5">
+                <span className="font-bold text-xs text-emerald-950">
+                  Neuro-Symbolic Closed-Loop
+                </span>
+                <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-700 text-white">
+                  Verifier + retry
+                </span>
+              </div>
+              <p className="text-[11px] text-gray-600 leading-relaxed">
+                Kết hợp kiểm tra kịch bản với ASR/CER và peak sau khi sinh. Nếu phát hiện lỗi, giảm cường độ và thử lại tối đa 2 lượt.
+              </p>
+            </div>
+            <div className="mt-2 text-[10px] text-emerald-800 font-semibold">
+              Không có Whisper thì báo “chưa xác minh”, không tự nhận đạt.
+            </div>
+          </div>
+
+          {/* Option 5: Experimental BF16 micro-batching */}
+          <div
+            onClick={() => handleTechniqueChange('batch_bf16_experimental')}
+            className={`p-3 rounded-lg border-2 cursor-pointer transition flex flex-col justify-between ${
+              selectedTechnique === 'batch_bf16_experimental'
+                ? 'border-amber-600 bg-amber-50/50 shadow-xs ring-1 ring-amber-500/20'
+                : 'border-gray-200 bg-white hover:border-gray-300'
+            }`}
+          >
+            <div>
+              <div className="flex items-center justify-between mb-1.5">
+                <span className="font-bold text-xs text-amber-950">
+                  BF16 Micro-batch (thử nghiệm)
+                </span>
+                <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-600 text-white">
+                  Chưa batch song song
+                </span>
+              </div>
+              <p className="text-[11px] text-gray-600 leading-relaxed">
+                Gom tối đa 4 câu thành nhóm để theo dõi tiến độ; hiện vẫn sinh tuần tự từng câu. BF16 chỉ áp dụng ở semantic backbone, codec giải mã giữ ngoài autocast.
+              </p>
+            </div>
+            <div className="mt-2 text-[10px] text-amber-900 font-semibold">
+              Thử nghiệm, chưa cam kết tăng tốc hay chất lượng tương đương.
             </div>
           </div>
 
@@ -273,6 +327,8 @@ export default function Step2_Timeline({ project, segments, onBack, onComplete }
                       <option value="orthogonal_adapter">Adapter (M2)</option>
                       <option value="v4_temporal_film">v4 FiLM</option>
                       <option value="baseline">Baseline</option>
+                      <option value="neuro_symbolic_closed_loop">Closed-Loop</option>
+                      <option value="batch_bf16_experimental">BF16 Mẻ thử nghiệm</option>
                     </select>
                   </td>
                   <td className="px-4 py-3">

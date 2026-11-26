@@ -46,9 +46,9 @@ if torch.cuda.is_available():
 
 from v4_calibrated_inference import CalibratedSynthesizer
 try:
-    from engines.formal_verification_loop import ScriptFormalVerifier, AcousticClosedLoopVerifier
+    from engines.formal_verification_loop import synthesize_with_verification
 except ImportError:
-    from formal_verification_loop import ScriptFormalVerifier, AcousticClosedLoopVerifier
+    from formal_verification_loop import synthesize_with_verification
 
 try:
     from v4_adaptive_gating import global_adaptive_gate, RUSSELL_VA, EMOTIONS_7
@@ -75,6 +75,13 @@ OPTIMAL_EMOTION_SEEDS = {
     "surprise": 77,
     "neutral": 42
 }
+
+def require_bf16_support() -> None:
+    if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
+        raise RuntimeError(
+            "Experimental BF16 mode requires a CUDA GPU with native bfloat16 support."
+        )
+
 
 def smooth_clip_edges(clip: np.ndarray, sr: int, fade_ms: float = 15.0) -> np.ndarray:
     """Áp dụng fade-in và fade-out cosine mịn 15ms để khử hoàn toàn tiếng nổ/click tại mép nối âm thanh."""
@@ -220,9 +227,39 @@ class VieNeuTTSEngine(BaseTTSEngine):
     ) -> Tuple[np.ndarray, Dict[str, Any]]:
         emo_key = emotion.lower().strip()
         eff_seed = seed if seed is not None else OPTIMAL_EMOTION_SEEDS.get(emo_key, 42)
+        bf16_experimental = conditioning_mode == "batch_bf16_experimental"
+
+        if bf16_experimental:
+            require_bf16_support()
+
+        if conditioning_mode == "neuro_symbolic_closed_loop":
+            def synthesize_adapter_clip(**verified_options):
+                return self.synthesize_clip(
+                    text=text,
+                    voice_name=voice_name,
+                    emotion=emotion,
+                    intensity=verified_options["intensity"],
+                    gain=gain,
+                    temperature=temperature,
+                    use_contextual_punctuation=use_contextual_punctuation,
+                    cfg_scale=cfg_scale,
+                    use_energy_envelope=verified_options["use_energy_envelope"],
+                    reference_mode=reference_mode,
+                    seed=eff_seed,
+                    conditioning_mode="orthogonal_adapter",
+                )
+
+            return synthesize_with_verification(
+                synthesize_clip=synthesize_adapter_clip,
+                text=text,
+                voice_name=voice_name,
+                emotion=emotion,
+                intensity=intensity,
+                sample_rate=self.sample_rate,
+            )
 
         # Chế độ 1: Orthogonal Residual Adapter (Hướng B - M2 / M2.5 SOTA) + Post-Enhancer
-        if conditioning_mode == "orthogonal_adapter" and self._adapter is not None:
+        if conditioning_mode in ("orthogonal_adapter", "batch_bf16_experimental") and self._adapter is not None:
             EMO_MAPPING = {
                 "neutral": "neutral",
                 "happy": "happy",
@@ -244,14 +281,21 @@ class VieNeuTTSEngine(BaseTTSEngine):
                 eff_alpha = min(0.50, 0.45 * max(float(intensity), 0.70))
                 self._adapter.current_alpha = eff_alpha
 
-            # Gọi mô hình cơ sở với Adapter gắn trong Backbone và tăng tốc Tensor Cores FP16
-            with torch.autocast("cuda", dtype=torch.float16):
+            def generate_adapter_audio():
                 raw_audio, _ = self._synth.synth.clip(
                     text=text,
                     voice_name=voice_name,
                     baseline=True,
-                    seed=eff_seed
+                    seed=eff_seed,
+                    semantic_dtype=torch.bfloat16 if bf16_experimental else None,
                 )
+                return raw_audio
+
+            if bf16_experimental:
+                raw_audio = generate_adapter_audio()
+            else:
+                with torch.autocast("cuda", dtype=torch.float16):
+                    raw_audio = generate_adapter_audio()
 
             # Áp dụng bộ tạo hình âm sắc 5 lớp (Physiological Formant & Dynamics Enhancer)
             from v5_expressive_prosody_enhancer import global_expressive_enhancer
@@ -273,23 +317,27 @@ class VieNeuTTSEngine(BaseTTSEngine):
                 enh_tr = {"applied": False}
 
             trace = {
-                "conditioning_mode": "orthogonal_adapter",
+                "conditioning_mode": conditioning_mode,
                 "target_emotion": emotion,
                 "mapped_adapter_emotion": mapped_emo,
                 "effective_alpha": eff_alpha,
                 "target_layers": self._adapter.target_layers,
                 "voice_name": voice_name,
                 "applied_text": text,
+                "inference_precision": "bf16_experimental" if bf16_experimental else "fp16",
                 "expressive_enhancement": enh_tr
             }
             return audio, trace
 
         # Chế độ 2: Fallback về v4 Temporal FiLM
-        elif conditioning_mode == "v4_temporal_film" or self._adapter is None:
+        elif conditioning_mode in (
+            "v4_temporal_film",
+            "batch_bf16_experimental",
+        ) or self._adapter is None:
             if self._adapter is not None:
                 self._adapter.current_alpha = 0.0  # Bypass adapter
 
-            with torch.autocast("cuda", dtype=torch.float16):
+            def generate_temporal_audio():
                 audio, trace = self._synth.clip_calibrated(
                     text=text,
                     voice_name=voice_name,
@@ -301,9 +349,20 @@ class VieNeuTTSEngine(BaseTTSEngine):
                     use_contextual_punctuation=use_contextual_punctuation,
                     cfg_scale=cfg_scale,
                     use_energy_envelope=use_energy_envelope,
-                    reference_mode=reference_mode
+                    reference_mode=reference_mode,
+                    semantic_dtype=torch.bfloat16 if bf16_experimental else None,
                 )
-            trace["conditioning_mode"] = "v4_temporal_film"
+                return audio, trace
+
+            if bf16_experimental:
+                audio, trace = generate_temporal_audio()
+            else:
+                with torch.autocast("cuda", dtype=torch.float16):
+                    audio, trace = generate_temporal_audio()
+            trace["conditioning_mode"] = (
+                "batch_bf16_experimental" if bf16_experimental else "v4_temporal_film"
+            )
+            trace["inference_precision"] = "bf16_experimental" if bf16_experimental else "fp16"
             return audio, trace
 
         # Chế độ 3: Baseline trung tính thuần túy
@@ -380,7 +439,31 @@ class VieNeuTTSEngine(BaseTTSEngine):
         pause = np.zeros(int(0.35 * sr), dtype=np.float32)
         total_segs = len(segments)
 
-        for idx, s in enumerate(segments):
+        def iter_segment_batches():
+            idx = 0
+            batch_number = 0
+            while idx < total_segs:
+                is_experimental_batch = (
+                    segments[idx].get("conditioning_mode") == "batch_bf16_experimental"
+                )
+                if not is_experimental_batch:
+                    yield idx, segments[idx], 0
+                    idx += 1
+                    continue
+
+                batch_end = idx
+                while (
+                    batch_end < total_segs
+                    and segments[batch_end].get("conditioning_mode") == "batch_bf16_experimental"
+                ):
+                    batch_end += 1
+                for batch_start in range(idx, batch_end, 4):
+                    batch_number += 1
+                    for item_idx in range(batch_start, min(batch_start + 4, batch_end)):
+                        yield item_idx, segments[item_idx], batch_number
+                idx = batch_end
+
+        for idx, s, micro_batch_number in iter_segment_batches():
             voice = s.get("voice_name", "Minh Quân")
             emo = s.get("emotion", "neutral")
             intensity = float(s.get("intensity", 0.88))
@@ -394,10 +477,13 @@ class VieNeuTTSEngine(BaseTTSEngine):
             pct = 10 + int((idx / max(total_segs, 1)) * 80)
             if progress_callback:
                 short_text = text[:40] + "..." if len(text) > 40 else text
+                batch_label = (
+                    f" [Mẻ tuần tự {micro_batch_number}]" if micro_batch_number else ""
+                )
                 progress_callback(
                     idx,
                     total_segs,
-                    f"Đang tổng hợp câu {idx + 1}/{total_segs} [{char} - {emo}]: \"{short_text}\"",
+                    f"Đang tổng hợp câu {idx + 1}/{total_segs}{batch_label} [{char} - {emo}]: \"{short_text}\"",
                     pct
                 )
 
@@ -482,6 +568,8 @@ class VieNeuTTSEngine(BaseTTSEngine):
                 "confidence": seg_conf,
                 "rms_dynamic_db": seg_rms_db,
                 "conditioning_mode": trace.get("conditioning_mode", "orthogonal_adapter"),
+                "inference_precision": trace.get("inference_precision", "fp16"),
+                "verification": trace.get("verification"),
                 "effective_alpha": trace.get("effective_alpha", 0.0)
             })
 
@@ -517,6 +605,26 @@ class VieNeuTTSEngine(BaseTTSEngine):
                 100
             )
 
+        verification_reports = [
+            segment["verification"]
+            for segment in seg_results
+            if segment.get("verification") is not None
+        ]
+        verification_summary = None
+        if verification_reports:
+            verification_summary = {
+                "total_segments": len(verification_reports),
+                "verified": sum(report["is_verified"] for report in verification_reports),
+                "unverified": sum(
+                    report["final_status"] == "VERIFICATION_UNAVAILABLE"
+                    for report in verification_reports
+                ),
+                "failed": sum(
+                    report["final_status"] == "FAILED_VERIFICATION"
+                    for report in verification_reports
+                ),
+            }
+
         return {
             "project_id": project_id,
             "master_filename": master_fname,
@@ -525,6 +633,7 @@ class VieNeuTTSEngine(BaseTTSEngine):
             "generation_time_s": round(gen_time, 2),
             "rtf": round(rtf, 3),
             "segments": seg_results,
+            "verification_summary": verification_summary,
             "acoustic_stats": stats,
             "f0_contour": f0_curve,
             "rms_profile": rms_curve,
@@ -593,4 +702,3 @@ class VieNeuTTSEngine(BaseTTSEngine):
             "dynamic_range_db": round(dyn_db, 2)
         }
         return f0_points, rms_points, stats
-

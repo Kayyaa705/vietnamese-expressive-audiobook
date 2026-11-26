@@ -160,7 +160,8 @@ class CalibratedSynthesizer:
         reference_mode: str = "auto",
         cfg_scale: Union[str, float] = "auto",
         use_energy_envelope: bool = True,
-        prosody_options: Optional[dict] = None
+        prosody_options: Optional[dict] = None,
+        semantic_dtype: Optional[torch.dtype] = None
     ) -> Tuple[np.ndarray, dict]:
         """Generate high-quality emotional Vietnamese speech with calibrated gains, CFG, and dynamic schedule."""
         emo = emotion.lower()
@@ -218,7 +219,8 @@ class CalibratedSynthesizer:
                 seed=seed,
                 gain=effective_gain,
                 baseline=(emo == "neutral"),
-                reference_mode=effective_ref_mode
+                reference_mode=effective_ref_mode,
+                semantic_dtype=semantic_dtype
             )
 
             # 7. Apply acoustic energy envelope if enabled

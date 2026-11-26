@@ -218,7 +218,7 @@ def scrape_url(url: str) -> Dict[str, Any]:
     if not content_candidates and soup.body:
         content_candidates.append(soup.body.get_text(separator="\n"))
 
-    raw_text = content_candidates[0] if content_candidates else ""
+    raw_text = max(content_candidates, key=len) if content_candidates else ""
     cleaned = clean_extracted_text(raw_text)
     # Lọc bỏ sạch sẽ header metadata, license, public domain của các trang truyện
     cleaned = clean_story_boilerplate(cleaned)
@@ -285,4 +285,3 @@ def extract_from_file(file_path: Path, original_filename: str) -> Dict[str, Any]
         "character_count": len(cleaned),
         "content": cleaned
     }
-

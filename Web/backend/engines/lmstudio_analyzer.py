@@ -99,6 +99,21 @@ class LMStudioEmotionAnalyzer(BaseEmotionAnalyzer):
                 self._fallback_analyzer = RuleLexiconEmotionAnalyzer()
         return self._fallback_analyzer
 
+    def _analyze_with_fallback(self, text: str) -> List[Dict[str, Any]]:
+        """Phân tích bằng mô hình dự phòng; chuyển sang luật nếu mô hình local không nạp được."""
+        fallback = self._get_fallback_analyzer()
+        try:
+            return fallback.analyze_script(text)
+        except Exception as e:
+            from engines.rule_lexicon_analyzer import RuleLexiconEmotionAnalyzer
+
+            if isinstance(fallback, RuleLexiconEmotionAnalyzer):
+                raise
+
+            print(f"[LMStudio Error] Fallback analyzer failed ({e}); switching to RuleLexicon...")
+            self._fallback_analyzer = RuleLexiconEmotionAnalyzer()
+            return self._fallback_analyzer.analyze_script(text)
+
     def parse_script_into_units(self, text: str) -> List[Dict[str, Any]]:
         """Phân tách văn bản kịch bản thành các câu thoại kèm nhân vật."""
         units = []
@@ -177,7 +192,7 @@ class LMStudioEmotionAnalyzer(BaseEmotionAnalyzer):
         # Kiểm tra xem LM Studio có đang chạy không
         if not self.is_available():
             print(f"[LMStudio] Endpoint {self.api_url} không phản hồi -> Kích hoạt Fallback Pipeline...")
-            return self._get_fallback_analyzer().analyze_script(text, batch_size)
+            return self._analyze_with_fallback(text)
 
         print(f"[LMStudio] Đang phân tích kịch bản qua LM Studio ({self.api_url})...")
         labeled_map = {}
@@ -198,7 +213,7 @@ class LMStudioEmotionAnalyzer(BaseEmotionAnalyzer):
                     labeled_map[item.get("id")] = item
         except Exception as e:
             print(f"[LMStudio Warning] Lỗi trong quá trình gọi LM Studio: {e} -> Chuyển sang Fallback...")
-            return self._get_fallback_analyzer().analyze_script(text, batch_size)
+            return self._analyze_with_fallback(text)
 
         # Định hình kết quả trả về với 2 giọng nòng cốt Minh Quân & Thùy Dung
         segments = []

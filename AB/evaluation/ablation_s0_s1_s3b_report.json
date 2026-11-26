@@ -1,0 +1,130 @@
+{
+  "created_at": "2026-11-27 02:19:03",
+  "voice": "Minh Quân",
+  "cer_normalization": "lowercase + strip punctuation + collapse spaces",
+  "summary_by_config": {
+    "CFG-S0-BASE": {
+      "total_trials": 5,
+      "crash_count": 0,
+      "cer_mean_pct": 0.0,
+      "cer_std_pct": 0.0,
+      "s_sim_mean": 1.0,
+      "f0_mean_hz": 162.0,
+      "f0_std_mean_hz": 41.2,
+      "rms_db_mean": -19.52,
+      "rtf_mean": 1.015
+    },
+    "CFG-S1-REF": {
+      "total_trials": 20,
+      "crash_count": 0,
+      "cer_mean_pct": 2.3,
+      "cer_std_pct": 4.48,
+      "s_sim_mean": 0.8644,
+      "f0_mean_hz": 161.0,
+      "f0_std_mean_hz": 40.5,
+      "rms_db_mean": -19.32,
+      "rtf_mean": 1.584
+    },
+    "CFG-S3B-ADAPT": {
+      "total_trials": 20,
+      "crash_count": 0,
+      "cer_mean_pct": 0.31,
+      "cer_std_pct": 1.37,
+      "s_sim_mean": 0.8376,
+      "f0_mean_hz": 163.6,
+      "f0_std_mean_hz": 45.4,
+      "rms_db_mean": -19.67,
+      "rtf_mean": 1.498
+    },
+    "CFG-S3B-STUDIO": {
+      "total_trials": 20,
+      "crash_count": 0,
+      "cer_mean_pct": 1.03,
+      "cer_std_pct": 2.55,
+      "s_sim_mean": 0.441,
+      "f0_mean_hz": 172.6,
+      "f0_std_mean_hz": 44.2,
+      "rms_db_mean": -22.63,
+      "rtf_mean": 1.356
+    }
+  },
+  "rtf_by_length": {
+    "CFG-S0-BASE": {
+      "short": {
+        "rtf_mean": 0.958,
+        "rtf_std": 0.042,
+        "wall_s_mean": 1.098
+      },
+      "medium": {
+        "rtf_mean": 0.991,
+        "rtf_std": 0.057,
+        "wall_s_mean": 3.12
+      },
+      "long": {
+        "rtf_mean": 1.047,
+        "rtf_std": 0.015,
+        "wall_s_mean": 7.26
+      }
+    },
+    "CFG-S3B-ADAPT": {
+      "short": {
+        "rtf_mean": 1.084,
+        "rtf_std": 0.038,
+        "wall_s_mean": 1.33
+      },
+      "medium": {
+        "rtf_mean": 1.077,
+        "rtf_std": 0.018,
+        "wall_s_mean": 3.364
+      },
+      "long": {
+        "rtf_mean": 1.083,
+        "rtf_std": 0.019,
+        "wall_s_mean": 7.395
+      }
+    }
+  },
+  "six_tones_summary": {
+    "S0_Baseline": {
+      "f0_mean_hz": 169.0,
+      "f0_std_hz": 49.7,
+      "dtw_f0_pearson_r": 1.0,
+      "s_sim": 1.0,
+      "cer_pct": 0.0,
+      "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm."
+    },
+    "S3B_Happy_a0.4": {
+      "f0_mean_hz": 192.2,
+      "f0_std_hz": 58.2,
+      "dtw_f0_pearson_r": 0.9266,
+      "s_sim": 0.797,
+      "cer_pct": 0.0,
+      "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm."
+    },
+    "S3B_Sad_a0.4": {
+      "f0_mean_hz": 175.5,
+      "f0_std_hz": 59.4,
+      "dtw_f0_pearson_r": 0.9146,
+      "s_sim": 0.7703,
+      "cer_pct": 0.0,
+      "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm."
+    },
+    "S3B_Angry_a0.4": {
+      "f0_mean_hz": 180.6,
+      "f0_std_hz": 50.9,
+      "dtw_f0_pearson_r": 0.8775,
+      "s_sim": 0.861,
+      "cer_pct": 0.0,
+      "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhõm."
+    },
+    "S3B_Studio_Angry": {
+      "f0_mean_hz": 194.3,
+      "f0_std_hz": 57.0,
+      "dtw_f0_pearson_r": 0.8758,
+      "s_sim": 0.5238,
+      "cer_pct": 2.94,
+      "asr_text": "Tôi đi học ở trường cũ rất vui vẻ và nhẹ nhóm."
+    }
+  },
+  "elapsed_s": 1728.66
+}

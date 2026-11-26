@@ -115,3 +115,11 @@ Web/backend/outputs/
 *.sqlite
 *.bak*
 test_create.docx
+
+AB/_runtime_cache/
+AB/scratch/
+AB/evaluation/ablation_wavs/
+AB/evaluation/mcd_vieneu140h_wavs/
+AB/evaluation/*.csv
+AB/experiments/*/artifacts/*/*.wav
+AB/experiments/*/artifacts/*/*/*.wav

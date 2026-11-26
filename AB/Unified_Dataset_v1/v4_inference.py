@@ -108,7 +108,7 @@ class Synthesizer:
         self.frame_rate=self.sample_rate/int(self.codec.config.downsample_rate)
 
     @torch.inference_mode()
-    def generate_codes(self,phones,voice_vector,emotion,strength,latent=None,seed=42,gain=1.,baseline=False,ref_codes=None):
+    def generate_codes(self,phones,voice_vector,emotion,strength,latent=None,seed=42,gain=1.,baseline=False,ref_codes=None,semantic_dtype=None):
         from vieneu._v3_turbo_engine.prompt_v3_turbo import build_prompt_2d
         from vieneu._v3_turbo_engine.rep_history import RepetitionHistory, DEFAULT_REP_WINDOW
         cfg=self.model.config
@@ -127,7 +127,12 @@ class Synthesizer:
             else: context=FiLMSession(self.model,self.adapter,eid,strength,z,gain=gain,lock=self.lock)
         else: context=contextlib.nullcontext()
         # Outer lock also protects unconditioned calls and seed/RNG. No batch worker race.
-        with self.lock, context as session:
+        semantic_autocast = (
+            torch.autocast(device_type='cuda', dtype=semantic_dtype)
+            if semantic_dtype is not None
+            else contextlib.nullcontext()
+        )
+        with self.lock, context as session, semantic_autocast:
             seed_all(seed)
             embeds=self.model._build_inputs_embeds(prompt,speaker)
             out=self.model.semantic_backbone(inputs_embeds=embeds,use_cache=True,return_dict=True)
@@ -168,7 +173,7 @@ class Synthesizer:
             return np.asarray(data[prompt]['latent'],np.float32)
         raise ValueError(source)
 
-    def clip(self,text,voice_name,emotion='neutral',strength=0.,seed=42,gain=1.,baseline=False,source='prototype',depth=0,prompt=None,reference_mode=None):
+    def clip(self,text,voice_name,emotion='neutral',strength=0.,seed=42,gain=1.,baseline=False,source='prototype',depth=0,prompt=None,reference_mode=None,semantic_dtype=None):
         from vieneu_utils.phonemize_text import phonemize_text_with_emotions
         if emotion not in EMOTIONS or not 0<=strength<=1: raise ValueError('Emotion/strength invalid')
         if (self.adapter and not baseline and strength>0 and emotion!='neutral' and
@@ -181,7 +186,7 @@ class Synthesizer:
         if reference_mode not in (None,'target','none'): raise ValueError(reference_mode)
         reference,reference_info=preset_reference(self.voices[voice_name]) if use_reference else (None,{'reference_origin':'none'})
         codes,status=self.generate_codes(phones,self.voices[voice_name]['speaker_emb'],emotion,strength,
-            self.condition(emotion,source,prompt),seed,gain,baseline,reference)
+            self.condition(emotion,source,prompt),seed,gain,baseline,reference,semantic_dtype)
         status.update(reference_info)
         if not status['eos_hit']:
             del codes
@@ -191,7 +196,7 @@ class Synthesizer:
             arrays=[]; traces=[]
             for i,s in enumerate(spans):
                 if not s['text'].strip(): continue
-                wav,tr=self.clip(s['text'],voice_name,emotion,strength,seed+i,gain,baseline,source,depth+1,prompt,reference_mode)
+                wav,tr=self.clip(s['text'],voice_name,emotion,strength,seed+i,gain,baseline,source,depth+1,prompt,reference_mode,semantic_dtype)
                 arrays.append(wav); traces.append({**s,**tr})
             return join_spans(arrays,traces,self.sample_rate),{'eos_hit':all(t['eos_hit'] for t in traces),'termination_reason':'split_retry',
                 'retries':depth+1,'children':traces,'generated_frames':sum(t['generated_frames'] for t in traces)}

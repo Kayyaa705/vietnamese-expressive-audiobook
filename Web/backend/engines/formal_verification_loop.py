@@ -224,9 +224,10 @@ class AcousticClosedLoopVerifier:
         rms_db = float(20 * np.log10(rms_lin + 1e-9))
 
         transcript = ""
-        cer_pct = 0.0
+        cer_pct = None
+        verification_available = whisper is not None and len(audio) > 0
 
-        if whisper is not None and len(audio) > 0:
+        if verification_available:
             import tempfile
             import soundfile as sf
             with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
@@ -242,15 +243,21 @@ class AcousticClosedLoopVerifier:
 
         # Đánh giá các tiên đề hình thức
         violations = []
-        status = "PASSED"
+        status = "PASSED" if verification_available else (
+            "INVALID_AUDIO" if len(audio) == 0 else "VERIFICATION_UNAVAILABLE"
+        )
         adjustment = {}
 
         # 1. Tiên đề chống nuốt chữ (Phoneme Completeness Invariant: CER <= 3.5%)
-        if cer_pct > max_cer_allowed:
+        if cer_pct is not None and cer_pct > max_cer_allowed:
             status = "REJECT_SWALLOWED_WORDS"
             violations.append(f"CER={cer_pct}% vượt ngưỡng {max_cer_allowed}%. Phát hiện nuốt chữ hoặc lặp từ cuối câu.")
             adjustment["scale_intensity"] = 0.88  # Giảm nhẹ lực can thiệp
             adjustment["disable_energy_envelope"] = True  # Tránh suy giảm kép
+        elif status == "VERIFICATION_UNAVAILABLE":
+            violations.append("Không thể xác minh CER vì Faster-Whisper chưa khả dụng.")
+        elif status == "INVALID_AUDIO":
+            violations.append("Không có dữ liệu âm thanh để xác minh.")
 
         # 2. Tiên đề chống vỡ tiếng (Acoustic Headroom Invariant: Peak <= 0.95)
         if peak > max_peak_allowed:
@@ -270,6 +277,85 @@ class AcousticClosedLoopVerifier:
             "violations": violations,
             "recommended_adjustment": adjustment
         }
+
+
+def synthesize_with_verification(
+    synthesize_clip,
+    text: str,
+    voice_name: str,
+    emotion: str,
+    intensity: float,
+    sample_rate: int,
+    max_retries: int = 2,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Run schema validation, acoustic verification, and bounded intensity retries."""
+    if max_retries < 1:
+        raise ValueError("max_retries must be at least 1")
+
+    segment = {
+        "text": text,
+        "voice_name": voice_name,
+        "emotion": emotion,
+        "intensity": intensity,
+    }
+    valid, violations, clean_segment = ScriptFormalVerifier.verify_segment(segment)
+    if not valid:
+        raise ValueError(f"Script verification failed: {'; '.join(violations)}")
+
+    current_intensity = clean_segment["intensity"]
+    use_energy_envelope = True
+    attempts = []
+
+    for trial in range(1, max_retries + 1):
+        audio, trace = synthesize_clip(
+            text=clean_segment["text"],
+            voice_name=clean_segment["voice_name"],
+            emotion=clean_segment["emotion"],
+            intensity=current_intensity,
+            use_energy_envelope=use_energy_envelope,
+        )
+        report = AcousticClosedLoopVerifier.verify_speech_clip(
+            audio=audio,
+            reference_text=clean_segment["text"],
+            sample_rate=sample_rate,
+        )
+        report["trial"] = trial
+        report["intensity"] = current_intensity
+        attempts.append((audio, trace, report))
+
+        if report["is_verified"] or report["status"] in (
+            "VERIFICATION_UNAVAILABLE",
+            "INVALID_AUDIO",
+        ):
+            break
+
+        adjustment = report["recommended_adjustment"]
+        current_intensity *= float(adjustment.get("scale_intensity", 1.0))
+        if adjustment.get("disable_energy_envelope"):
+            use_energy_envelope = False
+
+    audio, trace, final_report = next(
+        (attempt for attempt in attempts if attempt[2]["is_verified"]),
+        min(
+            attempts,
+            key=lambda attempt: (
+                attempt[2]["cer_pct"] if attempt[2]["cer_pct"] is not None else float("inf"),
+                attempt[2]["true_peak"],
+            ),
+        ),
+    )
+    final_report["audit_trail"] = [attempt[2] for attempt in attempts]
+    if final_report["is_verified"]:
+        final_report["final_status"] = "FORMALLY_VERIFIED_SUCCESS"
+    elif final_report["status"] == "VERIFICATION_UNAVAILABLE":
+        final_report["final_status"] = "VERIFICATION_UNAVAILABLE"
+    else:
+        final_report["final_status"] = "FAILED_VERIFICATION"
+
+    trace["script_verification_violations"] = violations
+    trace["verification"] = final_report
+    trace["conditioning_mode"] = "neuro_symbolic_closed_loop"
+    return audio, trace
 
 
 # ==============================================================================
@@ -336,10 +422,14 @@ class NeuroSymbolicClosedLoopOrchestrator:
             ver_report["elapsed_s"] = round(elapsed, 2)
             audit_trail.append(ver_report)
 
-            if ver_report["is_verified"]:
+            if ver_report["is_verified"] or ver_report["status"] == "VERIFICATION_UNAVAILABLE":
                 # Tiên đề thỏa mãn hoàn hảo
                 ver_report["audit_trail"] = audit_trail
-                ver_report["final_status"] = "FORMALLY_VERIFIED_SUCCESS"
+                ver_report["final_status"] = (
+                    "FORMALLY_VERIFIED_SUCCESS"
+                    if ver_report["is_verified"]
+                    else "VERIFICATION_UNAVAILABLE"
+                )
                 return raw_audio, ver_report
 
             # Nếu phát hiện vi phạm (Ảo giác nuốt chữ / méo tiếng):
@@ -351,7 +441,13 @@ class NeuroSymbolicClosedLoopOrchestrator:
                 disable_envelope = True
 
         # Sau tối đa số lần thử, trả về bản tốt nhất kèm nhật ký kiểm định
-        best_report = min(audit_trail, key=lambda x: x["cer_pct"])
+        best_report = min(
+            audit_trail,
+            key=lambda item: (
+                item["cer_pct"] if item["cer_pct"] is not None else float("inf"),
+                item["true_peak"],
+            ),
+        )
         best_report["audit_trail"] = audit_trail
-        best_report["final_status"] = "PASSED_WITH_CONDITIONAL_REPAIR"
+        best_report["final_status"] = "FAILED_VERIFICATION"
         return raw_audio, best_report
