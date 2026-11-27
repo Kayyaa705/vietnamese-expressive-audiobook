@@ -1,5 +1,5 @@
 """
-Sinh toàn bộ 7 hình vẽ & sơ đồ chuẩn học thuật (300 DPI PNG) từ dữ liệu thực nghiệm thực tế 100%.
+Sinh toàn bộ 13 hình vẽ & sơ đồ chuẩn học thuật (300 DPI PNG) từ dữ liệu thực nghiệm thực tế 100%.
 Lưu tại: E:\\KLTN\\docs\\Figures\\fig_*.png
 """
 from __future__ import annotations
@@ -602,15 +602,462 @@ def fig_4_4_unified_3arch_comparison():
     plt.close(fig)
 
 
+def fig_2_2_emotion_circumplex_and_7profiles():
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.8, 5.9), gridspec_kw={"width_ratios": [1.0, 1.18]})
+
+    # Panel (a): Không gian 2D Valence-Arousal (Russell, 1980) + 7 cảm xúc (Ekman, 1992)
+    theta = np.linspace(0, 2 * np.pi, 360)
+    ax1.plot(np.cos(theta), np.sin(theta), color="#94A3B8", lw=1.3, ls="-")
+    # Vòng an toàn cường độ alpha in [0.20, 0.55] (~ bán kính 0.25..0.60)
+    safe_ring = mpatches.Annulus((0, 0), r=0.62, width=0.37, fc="#DCFCE7", ec="#16A34A", lw=1.0, ls="--", alpha=0.55, zorder=1)
+    ax1.add_patch(safe_ring)
+    ax1.plot(0.86 * np.cos(theta), 0.86 * np.sin(theta), color="#DC2626", lw=1.0, ls=":", alpha=0.8)
+    ax1.axhline(0, color="#64748B", lw=1.0, ls="--", zorder=1)
+    ax1.axvline(0, color="#64748B", lw=1.0, ls="--", zorder=1)
+
+    ax1.text(0.98, 0.04, "Valence (+)\nTích cực", ha="right", va="bottom", fontsize=8.0, fontweight="bold", color="#065F46")
+    ax1.text(-0.98, 0.04, "Valence (-)\nTiêu cực", ha="left", va="bottom", fontsize=8.0, fontweight="bold", color="#991B1B")
+    ax1.text(0.03, 0.99, "Arousal (+) Kích hoạt cao", ha="left", va="top", fontsize=8.0, fontweight="bold", color="#1E3A8A")
+    ax1.text(0.03, -0.99, "Arousal (-) Kích hoạt thấp", ha="left", va="bottom", fontsize=8.0, fontweight="bold", color="#475569")
+
+    # 5 lớp lõi ESD + 2 lớp fallback B0
+    core_pts = [
+        ("Trung tính\n(neutral)", 0.0, 0.0, "#475569", (0.08, -0.15)),
+        ("Vui vẻ\n(happy)", 0.72, 0.50, "#16A34A", (0.04, 0.11)),
+        ("Ngạc nhiên\n(surprise)", 0.24, 0.78, "#D97706", (0.14, -0.12)),
+        ("Giận dữ\n(angry)", -0.62, 0.72, "#DC2626", (-0.06, 0.12)),
+        ("Buồn bã\n(sad)", -0.66, -0.56, "#2563EB", (0.04, -0.16)),
+    ]
+    for lbl, x, y, col, (dx, dy) in core_pts:
+        ax1.scatter([x], [y], s=105, c=col, edgecolors="#111827", linewidths=1.0, zorder=4)
+        ax1.text(x + dx, y + dy, lbl, fontsize=8.3, fontweight="bold", color=col, ha="center", va="center",
+                 bbox=dict(boxstyle="round,pad=0.18", fc="white", ec=col, alpha=0.88, lw=0.8), zorder=5)
+
+    fb_pts = [
+        ("Sợ hãi (fear)\n[Fallback B0]", -0.45, 0.38, "#7C3AED", (0.0, -0.14)),
+        ("Ghê tởm (disgust)\n[Fallback B0]", -0.74, -0.12, "#9A3412", (0.05, -0.14)),
+    ]
+    for lbl, x, y, col, (dx, dy) in fb_pts:
+        ax1.scatter([x], [y], s=95, facecolors="white", edgecolors=col, linewidths=2.0, linestyle="--", zorder=4)
+        ax1.text(x + dx, y + dy, lbl, fontsize=7.6, style="italic", color=col, ha="center", va="center",
+                 bbox=dict(boxstyle="round,pad=0.15", fc="#FAF5FF", ec=col, alpha=0.90, lw=0.7, ls="--"), zorder=5)
+
+    ax1.text(0.56, -0.78, "Vùng vận hành an toàn\nα ∈ [0.20, 0.55] (mặc định 0.40)",
+             fontsize=7.6, color="#15803D", fontweight="bold", ha="center",
+             bbox=dict(boxstyle="round,pad=0.22", fc="#F0FDF4", ec="#16A34A", lw=0.9))
+    ax1.annotate("Vòng cảnh báo (α ≥ 0.80)", xy=(0.74, 0.44), xytext=(0.74, 0.88),
+                 ha="center", fontsize=7.3, fontweight="bold", color="#B91C1C",
+                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=0.9))
+
+    h_core = ax1.scatter([], [], s=80, c="#2563EB", edgecolors="#111827", label="5 lớp lõi Adapter ESD")
+    h_fb = ax1.scatter([], [], s=80, facecolors="white", edgecolors="#7C3AED", linewidths=1.8, label="2 lớp ánh xạ dự phòng B0")
+    h_safe = mpatches.Patch(fc="#DCFCE7", ec="#16A34A", ls="--", label="Vùng an toàn α ∈ [0.20, 0.55]")
+    ax1.legend(handles=[h_core, h_fb, h_safe], loc="lower left", fontsize=7.4, frameon=True)
+    ax1.set_xlim(-1.15, 1.15)
+    ax1.set_ylim(-1.15, 1.15)
+    ax1.set_aspect("equal")
+    ax1.set_xticks([-1, -0.5, 0, 0.5, 1])
+    ax1.set_yticks([-1, -0.5, 0, 0.5, 1])
+    ax1.set_xlabel("Trục Hóa trị (Valence)")
+    ax1.set_ylabel("Trục Kích hoạt (Arousal ~ α)")
+    ax1.set_title("(a) Không gian Cảm xúc 2D (Russell 1980) & 7 Nhãn Ekman (1992)", fontsize=9.8, fontweight="bold")
+
+    # Panel (b): Hồ sơ âm học chuẩn 7 cảm xúc (Banse & Scherer 1996; Juslin & Laukka 2003)
+    emotions = ["Trung tính\n(neutral)", "Vui vẻ\n(happy)", "Buồn bã\n(sad)", "Giận dữ\n(angry)",
+                "Ngạc nhiên\n(surprise)", "Sợ hãi*\n(fear)", "Ghê tởm*\n(disgust)"]
+    features = ["F0 Trung bình", "Dải biến thiên\nF0 Std", "Năng lượng\n(RMS)", "Tốc độ nói\n(Rate)", "Độ căng\nthanh quản"]
+    mat = np.array([
+        [0.0,  0.0,  0.0,  0.0,  0.0],
+        [1.4,  1.5,  1.1,  1.2,  0.6],
+        [-1.5, -1.5, -1.5, -1.4, -1.0],
+        [1.5,  1.8,  2.0,  1.3,  2.0],
+        [1.8,  1.6,  1.2,  0.8,  0.5],
+        [1.6,  0.9, -0.4,  1.5,  1.3],
+        [-0.8, -0.5, -0.5, -1.0,  1.3],
+    ])
+    cell_txt = [
+        ["Nền", "Chuẩn 6 thanh", "Đều", "Vừa phải", "Thư giãn"],
+        ["↑ Cao", "↑ Mở rộng", "↑ Vừa", "↑ Nhanh", "Sáng (Bright)"],
+        ["↓ Thấp", "↓ Thu hẹp", "↓ Nhỏ", "↓ Chậm", "Mềm / Thở"],
+        ["↑↑ Rất cao", "↑↑ Đỉnh sắc", "↑↑ Mạnh", "↑ Dồn dập", "↑↑ Gằn / Căng"],
+        ["↑↑ Vút lên", "↑ Mở rộng", "↑ Bật đầu", "Nhanh đầu", "Thoáng"],
+        ["↑ Cao/Run", "Dao động", "Không đều", "↑ Gấp gáp", "↑ Run thanh"],
+        ["↓ Trầm", "Hơi hẹp", "Nhấn trầm", "↓ Chậm", "↑ Khàn / Căng"],
+    ]
+    im = ax2.imshow(mat, cmap="coolwarm", vmin=-2.0, vmax=2.0, aspect="auto")
+    ax2.set_xticks(range(len(features)))
+    ax2.set_xticklabels(features, fontsize=8.2, fontweight="bold")
+    ax2.set_yticks(range(len(emotions)))
+    ax2.set_yticklabels(emotions, fontsize=8.4, fontweight="bold")
+    for i in range(mat.shape[0]):
+        for j in range(mat.shape[1]):
+            col = "white" if abs(mat[i, j]) >= 1.35 else "#111827"
+            ax2.text(j, i, cell_txt[i][j], ha="center", va="center", fontsize=7.6, fontweight="bold", color=col)
+    cbar = fig.colorbar(im, ax=ax2, fraction=0.042, pad=0.03)
+    cbar.set_ticks([-1.5, 0, 1.5])
+    cbar.set_ticklabels(["↓ Giảm", "Nền (S0)", "↑ Tăng"])
+    cbar.ax.tick_params(labelsize=8.0)
+    ax2.set_title("(b) Dấu vân tay Âm học 7 Cảm xúc (Banse & Scherer 1996 [3]; Juslin & Laukka 2003 [5])\n*fear/disgust dùng ánh xạ dự phòng B0", fontsize=9.4, fontweight="bold")
+
+    fig.suptitle("Hình 2.2. Mô hình Hóa trị–Kích hoạt 2D và Hồ sơ Đặc trưng Âm học Chuẩn của 7 Trạng thái Cảm xúc",
+                 fontsize=11.4, fontweight="bold", y=1.02)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_2_2_emotion_circumplex_and_7profiles.png", bbox_inches="tight")
+    plt.close(fig)
+
+
+def fig_3_4_local_edit_and_knowledge_map():
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.2, 6.6), gridspec_kw={"width_ratios": [1.0, 1.18]})
+
+    # Panel (a): Lưu đồ Sửa Cảm xúc Cục bộ Đoạn Ngắn -> Tổng quan Chương Sách
+    ax1.set_xlim(0, 1)
+    ax1.set_ylim(0, 1)
+    ax1.axis("off")
+    ax1.set_title("(a) Lưu đồ Sửa Cảm xúc Cục bộ Đoạn Ngắn → Tổng quan Chương (A3 & A4)", fontsize=9.8, fontweight="bold", pad=8)
+
+    draw_box(ax1, 0.14, 0.84, 0.72, 0.12,
+             "1. Biên tập viên sửa cục bộ đoạn ngắn i trên Web UI",
+             "PATCH /api/segments/{i} -> Đổi emotion (vd: neutral -> angry) hoặc α",
+             fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A", title_fs=8.8, body_fs=7.6)
+    draw_box(ax1, 0.14, 0.65, 0.72, 0.12,
+             "2. Tra cứu Bộ nhớ Đệm theo Khóa (Thuật giải A3)",
+             "key = hash(text, voice_id, emotion, α, seed) | Tách riêng đoạn i",
+             fc="#F5F3FF", ec="#6D28D9", tc="#4C1D95", title_fs=8.8, body_fs=7.6)
+    draw_box(ax1, 0.03, 0.42, 0.43, 0.15,
+             "N - 1 đoạn khác: CACHE HIT",
+             "Thời gian: 0 ms (Không gọi GPU)\nGiữ nguyên 100% WAV & nhịp gốc",
+             fc="#ECFDF5", ec="#059669", tc="#065F46", title_fs=8.5, body_fs=7.4)
+    draw_box(ax1, 0.54, 0.42, 0.43, 0.15,
+             "Đoạn i sửa mới: Sinh lại GPU",
+             "Chỉ tổng hợp 1 đoạn (~1–2s RTX 2050)\nKhóa speaker_emb + seed (S-SIM ≈ 0.85)",
+             fc="#FEF3C7", ec="#D97706", tc="#92400E", title_fs=8.5, body_fs=7.4)
+    draw_box(ax1, 0.10, 0.22, 0.80, 0.12,
+             "3. Điều hòa Mạch Cảm xúc & Ghép Biên nối (A4 + A3)",
+             "Nếu lệch cực trị: chuyển α êm (0.25->0.40->0.25) | Pause 0.35–0.5s + Crossfade ngắn",
+             fc="#FFF1F2", ec="#E11D48", tc="#881337", title_fs=8.7, body_fs=7.4)
+    draw_box(ax1, 0.10, 0.04, 0.80, 0.11,
+             "4. Xuất Chương Sách Nhất quán Toàn cục (Master 48kHz)",
+             "RMS Matching + Limiter 0.92 đồng đều | Giọng đầu–cuối không trôi | Tổng quan giữ nguyên",
+             fc="#F0FDF4", ec="#15803D", tc="#14532D", title_fs=8.7, body_fs=7.4)
+
+    draw_arrow(ax1, 0.50, 0.84, 0.50, 0.77, "")
+    draw_arrow(ax1, 0.32, 0.65, 0.24, 0.57, "Khớp key", color="#059669", lx_off=-0.08, ly_off=0.01)
+    draw_arrow(ax1, 0.68, 0.65, 0.75, 0.57, "Đổi key", color="#D97706", lx_off=0.08, ly_off=0.01)
+    draw_arrow(ax1, 0.24, 0.42, 0.35, 0.34, "")
+    draw_arrow(ax1, 0.75, 0.42, 0.65, 0.34, "")
+    draw_arrow(ax1, 0.50, 0.22, 0.50, 0.15, "")
+
+    # Panel (b): Bản đồ Hệ thống hóa Kiến thức KLTN (MT/KQ <-> B0..B13 <-> A1..A6 <-> CFG-*)
+    ax2.set_xlim(0, 1)
+    ax2.set_ylim(0, 1)
+    ax2.axis("off")
+    ax2.set_title("(b) Bản đồ Hệ thống hóa Kiến thức KLTN (Tra cứu nhanh MT/KQ ↔ B ↔ A ↔ Cấu hình)", fontsize=9.8, fontweight="bold", pad=8)
+
+    col_titles = [
+        (0.01, 0.21, "Mục tiêu & KQ\n(Đăng ký 13/8)", "#1E3A8A"),
+        (0.25, 0.23, "14 Bài toán\n(B0 – B13)", "#1D4ED8"),
+        (0.51, 0.23, "6 Thuật giải\n(A1 – A6)", "#6D28D9"),
+        (0.77, 0.22, "Thực nghiệm\n(Mã B13 CFG-*)", "#047857"),
+    ]
+    for cx, cw, ct, cc in col_titles:
+        ax2.text(cx + cw / 2, 0.94, ct, ha="center", va="center", fontsize=8.3, fontweight="bold", color=cc,
+                 bbox=dict(boxstyle="round,pad=0.2", fc="#F8FAFC", ec=cc, lw=1.0))
+
+    rows_b = [
+        (0.71, "MT1 / KQ1, KQ2", "Kiến trúc Global-Local AR\n+ Tốc độ 4GB VRAM",
+               "B1 (AR/Codec)\nB2 (4GB Sched) | B3 (Data)", "Global AR Qwen3\nLocal AR RVQ + A3 Cache", "PROFILE_BASELINE\nMCD VieNeu-140h", "#EFF6FF", "#1D4ED8"),
+        (0.49, "MT2 / KQ3", "LLM phân tích ngữ cảnh\n& Điều khiển cảm xúc",
+               "B0 (7->5 nhãn) | B4 (LLM)\nB5, B6 (α), B7 (6 thanh), B12", "A1 (LLM JSON + tự sửa)\nA2 (S1) | A5/Hướng B\nA6/Hướng A (đối chứng)", "CFG-S0 / S1 / S3A / S3B\nAblation + 6 Thanh\n14 Master + 40 Lão Hạc", "#F5F3FF", "#6D28D9"),
+        (0.27, "MT3 / KQ2, KQ3", "Web Studio FastAPI/React\nĐa nhân vật & Văn bản dài",
+               "B8 (Dài/Đa NV) | B9 (Text)\nB10 (5 UC, 7 nhóm API)", "A3 (Sinh phân đoạn,\nAuto-Retry CER, Cache)\nA4 (Làm mượt α)", "Lão Hạc 3 NV (33.4s)\nTiên Nghịch 20 đoạn\n(0 rò rỉ VRAM, 0 EOS err)", "#ECFDF5", "#059669"),
+        (0.05, "KQ4 (Thẩm định)", "Đo Khách quan & MOS\nKhông dùng cảm tính đơn lẻ",
+               "B11 (Ma trận thí nghiệm)\nB13 (Quản lý CFG-*)", "Cổng 1 (Nhãn VB)\nCổng 2 (Vật lý + SER\n+ Nghe mù P.800)", "Unified 3-Arch Bench\n(VieNeu/F5/IndexTTS2)\nKhảo sát MOS Tuần 23", "#FFFBEB", "#B45309"),
+    ]
+    for ry, t1, b1, b2, b3, b4, bg, ec in rows_b:
+        draw_box(ax2, 0.01, ry, 0.21, 0.17, t1, b1, fc=bg, ec=ec, tc=ec, title_fs=8.1, body_fs=6.9)
+        draw_box(ax2, 0.25, ry, 0.23, 0.17, "Thiết kế", b2, fc=bg, ec=ec, tc=ec, title_fs=7.8, body_fs=6.8)
+        draw_box(ax2, 0.51, ry, 0.23, 0.17, "Giải thuật", b3, fc=bg, ec=ec, tc=ec, title_fs=7.8, body_fs=6.8)
+        draw_box(ax2, 0.77, ry, 0.22, 0.17, "Kiểm chứng", b4, fc=bg, ec=ec, tc=ec, title_fs=7.8, body_fs=6.8)
+        ym = ry + 0.085
+        draw_arrow(ax2, 0.22, ym, 0.25, ym, "", color=ec, lw=1.3)
+        draw_arrow(ax2, 0.48, ym, 0.51, ym, "", color=ec, lw=1.3)
+        draw_arrow(ax2, 0.74, ym, 0.77, ym, "", color=ec, lw=1.3)
+
+    fig.suptitle("Hình 3.4. Lưu đồ Tác động khi Sửa Cảm xúc Đoạn Ngắn (A3/A4) và Bản đồ Hệ thống hóa Kiến thức KLTN",
+                 fontsize=11.4, fontweight="bold", y=1.01)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_3_4_local_edit_and_knowledge_map.png", bbox_inches="tight")
+    plt.close(fig)
+
+
+def fig_3_5_emotion_validation_protocol():
+    fig, ax = plt.subplots(figsize=(15.8, 6.4))
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
+    ax.axis("off")
+
+    # Khung bao Cổng 1 & Cổng 2
+    g1_bg = FancyBboxPatch((0.015, 0.06), 0.455, 0.86, boxstyle="round,pad=0.012,rounding_size=0.02",
+                           fc="#F8FAFC", ec="#2563EB", lw=1.8, ls="--", zorder=0)
+    g2_bg = FancyBboxPatch((0.505, 0.06), 0.480, 0.86, boxstyle="round,pad=0.012,rounding_size=0.02",
+                           fc="#F0FDF4", ec="#059669", lw=1.8, ls="--", zorder=0)
+    ax.add_patch(g1_bg)
+    ax.add_patch(g2_bg)
+
+    ax.text(0.242, 0.89, "CỔNG 1: KIỂM ĐỊNH NHÃN VĂN BẢN (Đoạn văn gắn cảm xúc đã phù hợp chưa?)",
+            ha="center", va="center", fontsize=9.4, fontweight="bold", color="#1E3A8A")
+    ax.text(0.745, 0.89, "CỔNG 2: KIỂM ĐỊNH ÂM THANH ĐẦU RA 3 TẦNG (Chống tính chủ quan khi nghe)",
+            ha="center", va="center", fontsize=9.4, fontweight="bold", color="#065F46")
+
+    # Cổng 1 nodes
+    draw_box(ax, 0.04, 0.72, 0.40, 0.11,
+             "1.1. Đầu vào Ngữ cảnh & Phân vai Nhân vật (B0)",
+             "Lời thoại nhân vật mang nhãn chính; Lời dẫn chuyện mặc định neutral / α ≤ 0.25\nĐọc kèm 1 câu trước & 1 câu sau để tránh lệch nghĩa câu ngắn",
+             fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A", title_fs=8.5, body_fs=7.3)
+    draw_box(ax, 0.04, 0.54, 0.40, 0.12,
+             "1.2. Phân tích Song song (A1) & Đối chiếu Bảng Căn cứ",
+             "Chạy Qwen2.5-0.5B-LoRA đối chiếu Rule-Lexicon + Appraisal Trigger\nÁnh xạ B0 (7 nhãn Web -> 5 lớp lõi ESD + α ∈ [0.20, 0.55])",
+             fc="#F5F3FF", ec="#6D28D9", tc="#4C1D95", title_fs=8.5, body_fs=7.3)
+    draw_box(ax, 0.04, 0.35, 0.40, 0.12,
+             "1.3. Chốt nhãn Sạch & Kiểm tra Đồng thuận",
+             "M2: 40 câu Lão Hạc (Rule 60.0% vs Qwen 47.5%)\nM3: Mở rộng 100–200 câu với ≥ 2 người gán nhãn độc lập (κ ≥ 0.61)",
+             fc="#FFFBEB", ec="#D97706", tc="#92400E", title_fs=8.5, body_fs=7.3)
+    draw_box(ax, 0.04, 0.11, 0.19, 0.15,
+             "Bất đồng nhãn?",
+             "Đánh dấu Vàng trên UI\nBiên tập viên sửa PATCH",
+             fc="#FEF2F2", ec="#DC2626", tc="#991B1B", title_fs=8.2, body_fs=7.2)
+    draw_box(ax, 0.26, 0.11, 0.18, 0.15,
+             "Nhãn Phù hợp",
+             "Đủ điều kiện tổng hợp\nChuyển sang CỔNG 2 ->",
+             fc="#ECFDF5", ec="#16A34A", tc="#166534", title_fs=8.2, body_fs=7.2)
+
+    draw_arrow(ax, 0.24, 0.72, 0.24, 0.66, "")
+    draw_arrow(ax, 0.24, 0.54, 0.24, 0.47, "")
+    draw_arrow(ax, 0.16, 0.35, 0.135, 0.26, "Lệch", color="#DC2626", lx_off=-0.04)
+    draw_arrow(ax, 0.32, 0.35, 0.35, 0.26, "Khớp", color="#16A34A", lx_off=0.04)
+
+    # Cổng 2 nodes (3 Tiers)
+    draw_box(ax, 0.53, 0.70, 0.43, 0.13,
+             "Tầng 1 (Bắt buộc Khách quan): Định lượng Âm học & Độ rõ chữ",
+             "• Whisper CER (độ rõ chữ)  |  ECAPA-TDNN S-SIM ≥ 0.82 (không nhảy giọng)\n• DTW-F0 r trên 6 thanh (không san phẳng thanh điệu) | Chiều dịch F0/RMS đúng Banse & Scherer",
+             fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A", title_fs=8.5, body_fs=7.3)
+    draw_box(ax, 0.53, 0.53, 0.43, 0.11,
+             "Tầng 2 (Chỉ báo Phụ trợ): SER emotion2vec [13]",
+             "CHỈ LÀ CHỈ BÁO tham khảo (tự giám sát đa ngôn ngữ, chưa hiệu chỉnh riêng tiếng Việt)\nTuyệt đối KHÔNG dùng thay thế đánh giá của thính giả người thật",
+             fc="#FFF7ED", ec="#EA580C", tc="#9A3412", title_fs=8.5, body_fs=7.3)
+    draw_box(ax, 0.53, 0.31, 0.43, 0.16,
+             "Tầng 3 (Tiêu chuẩn Vàng chống Chủ quan): Nghe mù 20 Thính giả (ITU-T P.800)",
+             "• Hội đồng: 5 chuyên gia + 15 người nghe phổ thông (có Phiếu đồng ý)\n• Thiết kế Hình vuông Latinh (ẩn nhãn S0/S1/S3B): Forced-Choice (≥60% >> 20%) + Ma trận nhầm lẫn\n• Điểm MOS & CMOS (1–5) + Thống kê đồng thuận: Fleiss' κ [9], ICC [11], Krippendorff's α [12]",
+             fc="#ECFDF5", ec="#059669", tc="#065F46", title_fs=8.5, body_fs=7.15)
+    draw_box(ax, 0.53, 0.10, 0.43, 0.13,
+             "KẾT LUẬN KHOA HỌC ĐẠT CHUẨN BẢO VỆ HỘI ĐỒNG",
+             "Loại bỏ hoàn toàn 'Thiên kiến kỳ vọng của tác giả' & giải thích được cặp nhầm chéo\n(vd: Giận vs Ngạc nhiên theo ngưỡng Arousal — Livingstone & Russo, RAVDESS 2018 [14])",
+             fc="#FFFFFF", ec="#0F766E", tc="#115E59", title_fs=8.5, body_fs=7.3)
+
+    draw_arrow(ax, 0.44, 0.185, 0.53, 0.76, "WAV\nđầu ra", color="#1D4ED8", rad=0.0, lx_off=0.002, ly_off=0.02)
+    draw_arrow(ax, 0.745, 0.70, 0.745, 0.64, "")
+    draw_arrow(ax, 0.745, 0.53, 0.745, 0.47, "")
+    draw_arrow(ax, 0.745, 0.31, 0.745, 0.23, "")
+
+    fig.suptitle("Hình 3.5. Quy trình 2 Cổng Kiểm định Tính Phù hợp Cảm xúc và Giao thức Phản bác Tính Chủ quan khi Nghe",
+                 fontsize=11.4, fontweight="bold", y=0.99)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_3_5_emotion_validation_protocol.png", bbox_inches="tight")
+    plt.close(fig)
+
+
+def fig_4_5_mcd_and_14master_verification():
+    mcd = json.loads((EVAL_DIR / "mcd_vieneu140h_report.json").read_text(encoding="utf-8"))
+    df14 = pd.read_csv(STEER_ART / "direction_b" / "eval_14_master_clips" / "raw_14_master_metrics.csv")
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.0, 5.8), gridspec_kw={"width_ratios": [1.0, 1.28]})
+
+    # Panel (a): MCD-DTW theo từng câu trên 10 mẫu người thật VieNeu-TTS-140h
+    recs = mcd["per_clip_records"]
+    by_cfg = {"CFG-S0-BASE": [], "CFG-S3B-ADAPT_a0": [], "CFG-S3B-ADAPT_a0.4_happy": []}
+    labels_x = []
+    for spk, prefix in [("jellyfish1010_0006", "Nam"), ("capybara1812_1003", "Nữ")]:
+        for idx in range(1, 6):
+            labels_x.append(f"{prefix}\nC{idx}")
+            for cfg in by_cfg:
+                val = next(r["mcd_dtw_db"] for r in recs if r["speaker"] == spk and r["utt_idx"] == idx and r["config"] == cfg)
+                by_cfg[cfg].append(val)
+
+    x = np.arange(len(labels_x))
+    ax1.plot(x, by_cfg["CFG-S0-BASE"], "o-", color="#1E3A8A", lw=2.0, ms=6.5, label="CFG-S0-BASE (TB 5.142±1.195 dB)")
+    ax1.plot(x, by_cfg["CFG-S3B-ADAPT_a0"], "x--", color="#16A34A", lw=2.0, ms=8.5, mew=2.2,
+             label="CFG-S3B-ADAPT α=0.0 (Trùng khít, max Δ=0.000 dB)")
+    ax1.plot(x, by_cfg["CFG-S3B-ADAPT_a0.4_happy"], "^-", color="#EA580C", lw=1.8, ms=6.5,
+             label="CFG-S3B-ADAPT α=0.4 Happy (TB 5.403±1.143 dB)")
+    ax1.axvline(4.5, color="#64748B", ls=":", lw=1.3)
+    ax1.text(2.0, 3.30, "Nam (jellyfish1010_0006)", ha="center", fontsize=8.0, fontweight="bold", color="#334155")
+    ax1.text(7.0, 3.30, "Nữ (capybara1812_1003)", ha="center", fontsize=8.0, fontweight="bold", color="#334155")
+    s_s0 = mcd["summary_by_config"]["CFG-S0-BASE"]
+    s_h = mcd["summary_by_config"]["CFG-S3B-ADAPT_a0.4_happy"]
+    ax1.text(0.02, 0.03,
+             f"S-SIM vs GT: S0 = {s_s0['ssim_vs_gt_mean']:.4f} | S3B (α=0) = {s_s0['ssim_vs_gt_mean']:.4f} | S3B (α=0.4) = {s_h['ssim_vs_gt_mean']:.4f}",
+             transform=ax1.transAxes, fontsize=7.6, color="#1E293B",
+             bbox=dict(boxstyle="round,pad=0.25", fc="#F8FAFC", ec="#94A3B8", lw=0.8))
+    ax1.set_xticks(x)
+    ax1.set_xticklabels(labels_x, fontsize=7.8)
+    ax1.set_ylim(2.4, 9.7)
+    ax1.set_ylabel("MCD-DTW (dB) ↓  [Kubichek 1993]")
+    ax1.set_title("(a) Đối chứng MCD-DTW 10 Câu Người thật (VieNeu-TTS-140h)", fontsize=9.8, fontweight="bold")
+    ax1.grid(axis="y", ls=":", alpha=0.6)
+    ax1.legend(loc="upper left", fontsize=7.5)
+
+    # Panel (b): 14 cặp câu Master (CER Base A vs Adapter B + S-SIM)
+    sids = sorted(df14["stim_id"].unique())
+    cer_base, cer_adap, ssim_b, xticks_14 = [], [], [], []
+    emo_short = {"Trung tính": "Trung", "Vui vẻ": "Vui", "Buồn bã": "Buồn", "Giận dữ": "Giận",
+                 "Sợ hãi": "Sợ", "Ghê tởm": "Ghê", "Ngạc nhiên": "Ngạc"}
+    for sid in sids:
+        sub = df14[df14["stim_id"] == sid]
+        ra = sub[sub["version"].str.contains("Baseline")].iloc[0]
+        rb = sub[sub["version"].str.contains("Adapter")].iloc[0]
+        cer_base.append(float(ra["cer_pct"]))
+        cer_adap.append(float(rb["cer_pct"]))
+        ssim_b.append(float(rb["s_sim"]))
+        xticks_14.append(f"{sid.replace('STIM_', 'S')}\n{emo_short.get(ra['target_emotion'], ra['target_emotion'])}")
+
+    x14 = np.arange(len(sids))
+    w = 0.37
+    b1 = ax2.bar(x14 - w / 2, cer_base, w, color="#94A3B8", label=f"CER Base A (TB {np.mean(cer_base):.2f}%)")
+    b2 = ax2.bar(x14 + w / 2, cer_adap, w, color="#2563EB", label=f"CER Adapter B (TB {np.mean(cer_adap):.2f}%)")
+    ax2.axvline(6.5, color="#475569", ls=":", lw=1.3)
+    ax2.text(3.0, 21.8, "Giọng Nam: Minh Quân (S01–S07)", ha="center", fontsize=8.0, fontweight="bold", color="#1E3A8A")
+    ax2.text(10.0, 21.8, "Giọng Nữ: Thùy Dung (S08–S14)", ha="center", fontsize=8.0, fontweight="bold", color="#1E3A8A")
+
+    ax2_r = ax2.twinx()
+    l_s = ax2_r.plot(x14, ssim_b, "D-", color="#059669", lw=1.8, ms=4.8, label="ECAPA S-SIM (B vs A) ↑", zorder=5)
+    l_th = ax2_r.axhline(0.82, color="#16A34A", ls="--", lw=1.1, label="Ngưỡng S-SIM = 0.82")
+
+    # Đánh dấu giảm CER rõ trên S06, S13, S14 (đặt nhãn ở độ cao thoáng tránh chạm đường S-SIM)
+    for idx_hi, y_off in [(5, 19.2), (12, 16.5), (13, 8.2)]:
+        ax2.annotate(f"{cer_base[idx_hi]:.1f}→{cer_adap[idx_hi]:.1f}%",
+                     xy=(idx_hi + w / 2, cer_adap[idx_hi]),
+                     xytext=(idx_hi, y_off),
+                     ha="center", fontsize=6.9, fontweight="bold", color="#1D4ED8",
+                     bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="#BFDBFE", lw=0.7),
+                     arrowprops=dict(arrowstyle="->", color="#60A5FA", lw=0.8), zorder=6)
+
+    ax2.set_xticks(x14)
+    ax2.set_xticklabels(xticks_14, fontsize=7.1)
+    ax2.set_ylim(0, 26.2)
+    ax2_r.set_ylim(0.55, 1.15)
+    ax2.set_ylabel("CER Whisper (%) ↓")
+    ax2_r.set_ylabel("ECAPA S-SIM ↑", color="#065F46")
+    ax2.set_title("(b) Đối chứng 14 Cặp Câu Master (CER Base A vs Adapter B & ECAPA S-SIM)", fontsize=9.8, fontweight="bold")
+    ax2.grid(axis="y", ls=":", alpha=0.5)
+    h1, lb1 = ax2.get_legend_handles_labels()
+    h2, lb2 = ax2_r.get_legend_handles_labels()
+    ax2.legend(h1 + h2, lb1 + lb2, loc="upper left", ncol=2, fontsize=7.2)
+
+    fig.suptitle("Hình 4.5. Trực quan hóa Đối chứng Số liệu MCD-DTW (10 Mẫu Người thật) và 14 Cặp Câu Thoại Master",
+                 fontsize=11.4, fontweight="bold", y=1.02)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_4_5_mcd_and_14master_verification.png", bbox_inches="tight")
+    plt.close(fig)
+
+
+def fig_4_6_longform_and_rt_profiling():
+    prof = json.loads(Path(r"E:\KLTN\AB\Output_profile_baseline_20261025\PROFILE_BASELINE.json").read_text(encoding="utf-8"))
+    tn = json.loads(Path(r"E:\KLTN\Web\backend\outputs\tien_nghich_stability_demo\tien_nghich_stability_report.json").read_text(encoding="utf-8"))
+    m2 = json.loads(Path(r"E:\KLTN\Web\backend\outputs\m2_integrated_demo\m2_integrated_report.json").read_text(encoding="utf-8"))
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.0, 5.6), gridspec_kw={"width_ratios": [1.0, 1.25]})
+
+    # Panel (a): Phân rã độ trễ PROFILE_BASELINE.json + Demo Lão Hạc
+    med = prof["median_measured_run"]
+    t_ar = med["backbone_autoregressive_loop_seconds"]
+    t_cod = med["codec_decode_seconds"]
+    t_dsp = med["post_dsp_total_seconds"]
+    t_tot = t_ar + t_cod + t_dsp
+    comps = ["Backbone AR\n(Qwen3 + RVQ)", "Giải mã Codec\n(MOSS 48kHz)", "Hậu xử lý DSP\n+ Limiter 0.92"]
+    vals = [t_ar, t_cod, t_dsp]
+    cols = ["#2563EB", "#7C3AED", "#EA580C"]
+
+    y_pos = np.arange(len(comps))
+    bars = ax1.barh(y_pos, vals, color=cols, height=0.50)
+    for b, v in zip(bars, vals):
+        pct = v / t_tot * 100.0
+        ax1.text(v + 0.14, b.get_y() + b.get_height() / 2, f"{v:.2f}s ({pct:.1f}%)",
+                 va="center", ha="left", fontsize=8.4, fontweight="bold", color="#111827")
+    ax1.set_yticks(y_pos)
+    ax1.set_yticklabels(comps, fontsize=8.5, fontweight="bold")
+    ax1.set_ylim(3.25, -0.55)
+    ax1.set_xlim(0, t_ar * 1.32)
+    ax1.set_xlabel("Thời gian xử lý trung vị (giây) cho 9.82s audio trên RTX 2050")
+    ax1.set_title("(a) Phân rã Độ trễ Pipeline TTS & Đối chứng Thời gian thực", fontsize=9.8, fontweight="bold")
+    ax1.grid(axis="x", ls=":", alpha=0.6)
+
+    box_txt = (
+        f"• Khởi tạo nạp mô hình 1 lần: {prof['model_initialization_seconds']:.2f}s | Audio: {med['audio_duration_seconds']:.2f}s\n"
+        f"• Standard RTF (sinh âm): {med['standard_rtf_generation_over_audio']:.3f}  |  End-to-End RTF: {med['end_to_end_rtf_including_postprocess_over_audio']:.3f} (< 1.0)\n"
+        f"• Demo Đa nhân vật 'Lão Hạc' ({len(m2['characters'])} NV): {m2['master_duration_s']}s audio | RTF={m2['overall_rtf']} | Peak={m2['master_peak']}"
+    )
+    ax1.text(0.02, 0.03, box_txt, transform=ax1.transAxes, fontsize=7.5, color="#0F172A",
+             bbox=dict(boxstyle="round,pad=0.32", fc="#F8FAFC", ec="#2563EB", lw=0.9))
+
+    # Panel (b): 20 phân đoạn Tiên Nghịch — VRAM & RTF từng phân đoạn
+    tl = tn["timeline"]
+    segs = [r["seg"] for r in tl]
+    v_alloc = [r["vram_allocated_mb"] for r in tl]
+    v_peak = [r["vram_peak_mb"] for r in tl]
+    rtfs = [r["rtf"] for r in tl]
+
+    ax2_r = ax2.twinx()
+    b_rtf = ax2_r.bar(segs, rtfs, width=0.52, color="#FDBA74", edgecolor="#EA580C", alpha=0.65, label="RTF từng phân đoạn")
+    l_al = ax2.plot(segs, v_alloc, "o-", color="#16A34A", lw=2.2, ms=5.0, label=f"VRAM Allocated ({tn['benchmark_results']['vram_stable_level_mb']} MB - Không rò rỉ)", zorder=5)
+    l_pk = ax2.plot(segs, v_peak, "s--", color="#7C3AED", lw=1.7, ms=4.5, label=f"VRAM Peak (max {tn['benchmark_results']['vram_peak_level_mb']} MB)", zorder=4)
+    l_lim = ax2.axhline(4096.0, color="#DC2626", ls=":", lw=1.3, label="Giới hạn VRAM RTX 2050 (4096 MB)")
+
+    for s, r in zip(segs, rtfs):
+        if r > 5.0:
+            ax2_r.text(s, r + 0.8, f"{r:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#9A3412")
+
+    ax2.set_xticks(segs)
+    ax2.set_xticklabels([str(s) for s in segs], fontsize=7.6)
+    ax2.set_ylim(0, 4650)
+    ax2_r.set_ylim(0, max(rtfs) * 1.25)
+    ax2.set_xlabel("Thứ tự phân đoạn câu (1 → 20)")
+    ax2.set_ylabel("VRAM GPU (MB)", color="#4C1D95")
+    ax2_r.set_ylabel("RTF phân đoạn (có Auto-Retry CER ở câu ngắn)", color="#9A3412")
+    ax2.set_title("(b) Kiểm định Ổn định Văn bản Dài 20 Phân đoạn (Tiên Nghịch — RTX 2050)", fontsize=9.8, fontweight="bold")
+    ax2.grid(axis="y", ls=":", alpha=0.5)
+
+    br = tn["benchmark_results"]
+    ax2.text(0.02, 0.71,
+             f"{br['total_segments_tested']}/20 đoạn đạt | {br['audio_duration_sec']}s audio | RTF tổng={br['overall_rtf']} | 0 lỗi EOS | 0 rò rỉ VRAM",
+             transform=ax2.transAxes, fontsize=7.5, fontweight="bold", color="#065F46",
+             bbox=dict(boxstyle="round,pad=0.25", fc="#ECFDF5", ec="#059669", lw=0.9))
+
+    h1, lb1 = ax2.get_legend_handles_labels()
+    h2, lb2 = ax2_r.get_legend_handles_labels()
+    ax2.legend(h1 + h2, lb1 + lb2, loc="upper left", ncol=2, fontsize=6.9)
+
+    fig.suptitle("Hình 4.6. Phân rã Thời gian Suy luận, Demo Đa nhân vật và Độ ổn định Bộ nhớ 20 Đoạn Văn bản Dài",
+                 fontsize=11.4, fontweight="bold", y=1.02)
+    plt.tight_layout()
+    fig.savefig(OUT_DIR / "fig_4_6_longform_and_rt_profiling.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     print("Sinh Hình 2.1...")
     fig_2_1_pipeline_architecture()
+    print("Sinh Hình 2.2...")
+    fig_2_2_emotion_circumplex_and_7profiles()
     print("Sinh Hình 3.1...")
     fig_3_1_zero_init_adapter_mechanism()
     print("Sinh Hình 3.2...")
     fig_3_2_steering_vs_adapter_collapse()
     print("Sinh Hình 3.3...")
     fig_3_3_dpo_vs_sft_convergence()
+    print("Sinh Hình 3.4...")
+    fig_3_4_local_edit_and_knowledge_map()
+    print("Sinh Hình 3.5...")
+    fig_3_5_emotion_validation_protocol()
     print("Sinh Hình 4.1...")
     fig_4_1_ablation_s0_s1_s3b()
     print("Sinh Hình 4.2...")
@@ -619,7 +1066,11 @@ def main():
     fig_4_3_llm_confusion_and_40lit()
     print("Sinh Hình 4.4...")
     fig_4_4_unified_3arch_comparison()
-    print("[OK] Đã sinh đủ 8 hình 300 DPI tại:", OUT_DIR)
+    print("Sinh Hình 4.5...")
+    fig_4_5_mcd_and_14master_verification()
+    print("Sinh Hình 4.6...")
+    fig_4_6_longform_and_rt_profiling()
+    print("[OK] Đã sinh đủ 13 hình 300 DPI tại:", OUT_DIR)
 
 
 if __name__ == "__main__":

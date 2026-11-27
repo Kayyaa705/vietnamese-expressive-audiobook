@@ -1,23 +1,34 @@
-# CẨM NANG HỆ THỐNG HÓA KIẾN THỨC CẢM XÚC & GIẢI ĐÁP 17 CÂU HỎI GVHD
+# CẨM NANG HỆ THỐNG HÓA KIẾN THỨC CẢM XÚC & GIẢI ĐÁP TOÀN DIỆN GÓP Ý GVHD (30/10 & 07/11/2026)
 
 
-# 1. Cơ sở khoa học về Cảm xúc và Hồ sơ Âm học 7 Cảm xúc
+# 1. Cơ sở Khoa học: Vì sao có Cảm xúc, Khái niệm Không Mơ hồ & Bảng Căn cứ 7 Cảm xúc
 
-Để bảo vệ tính khoa học của đề tài trước Hội đồng và giải thích rõ cơ chế âm học tạo cảm xúc, khái niệm cảm xúc trong nghiên cứu tổng hợp tiếng nói (Emotional TTS) dựa trên hai mô hình nền tảng trong tâm lý học và ngữ âm học thực nghiệm:
 
-- **Mô hình phân loại rời rạc (Discrete Basic Emotions — Ekman, 1992 [1]): **Con người có các trạng thái cảm xúc cơ bản mang tính phổ quát sinh học gồm 6 lớp kinh điển: Vui vẻ (Happiness), Buồn bã (Sadness), Giận dữ (Anger), Sợ hãi (Fear), Ghê tởm (Disgust), Ngạc nhiên (Surprise), cộng với trạng thái nền Trung tính (Neutral). Đây là cơ sở tạo ra 7 nhãn rời rạc trong hầu hết các bộ dữ liệu cảm xúc chuẩn quốc tế (RAVDESS, TESS, CREMA-D) và bộ văn bản tiếng Việt UIT-VSMEC.
-- **Mô hình không gian hai chiều (Circumplex Model of Affect — Russell, 1980 [2]): **Mỗi cảm xúc được ánh xạ liên tục lên hai trục trực giao: Hóa trị (Valence — mức độ tích cực/tiêu cực) và Mức kích hoạt sinh lý (Arousal — mức độ hưng phấn cao/thấp). Hệ thống TTS của đề tài kết hợp cả hai mô hình: sử dụng nhãn rời rạc e (Ekman) làm đầu vào định tính và hệ số cường độ α ∈ [0, 1] (ứng với trục Arousal của Russell) để điều khiển độ mạnh biểu cảm.
-- **Lý thuyết biểu hiện thanh học (Acoustic Expression of Emotion — Banse & Scherer, 1996 [3]; Scherer, 2003 [4]; Juslin & Laukka, 2003 [5]): **Theo mô hình đẩy-kéo của Scherer, trạng thái kích hoạt hệ thần kinh giao cảm làm thay đổi trực tiếp áp suất dưới thanh môn, độ căng dây thanh quản và tốc độ cấu âm, tạo thành dấu vân tay âm học đặc trưng cho từng cảm xúc trên 4 nhóm tham số: (1) Cao độ cơ bản F0 (trung bình, độ lệch chuẩn, biên độ biến thiên), (2) Năng lượng/Cường độ (RMS, độ dốc biên độ), (3) Nhịp điệu & Tốc độ phát âm (Speech rate, tỉ lệ ngắt nghỉ), và (4) Chất lượng giọng (Voice quality — độ rền thanh quản, HNR, độ rộng dải tần F1–F2).
+## 1.1. Vì sao có cảm xúc trong giọng nói & Khái niệm khoa học không mơ hồ
 
-| Cảm xúc (Nhãn) | Valence / Arousal (Russell 1980) | Đặc trưng F0 & Độ rộng (Banse & Scherer 1996 [3]; Juslin & Laukka 2003 [5]) | Năng lượng, Tốc độ & Chất giọng | Ngữ cảnh văn học minh họa (Lão Hạc) |
+Trước Hội đồng bảo vệ, không nên định nghĩa cảm xúc một cách cảm tính (ví dụ 'đọc có hồn' hay 'hay hơn'). Trong khoa học giọng nói (Affective Speech Synthesis), nguồn gốc phát sinh cảm xúc và biểu hiện của nó được giải thích tường minh bằng chuỗi nhân quả sinh lý – nhận thức gồm 3 mô hình kinh điển:
+
+- **1. Nguyên nhân phát sinh — Mô hình Xử lý Thành phần (Component Process Model — Scherer, 2003 [4]): **Con người CÓ cảm xúc khi bộ não thực hiện đánh giá nhận thức (Cognitive Appraisal) một sự kiện kích thích theo mức độ mới lạ, lợi/hại và khả năng kiểm soát. Phản ứng đánh giá này kích hoạt hệ thần kinh tự chủ (Autonomic Nervous System), làm thay đổi trực tiếp 3 cơ quan phát âm: (a) Áp suất hơi dưới thanh môn, (b) Độ căng và tần số rung dây thanh quản, (c) Hình dáng khoang cộng hưởng họng–miệng. Nhờ đó, mỗi cảm xúc đều để lại dấu vân tay vật lý đo được bằng F0, RMS, tốc độ và phổ thanh quản.
+- **2. Phân loại rời rạc phổ quát — Mô hình 6+1 Cảm xúc Cơ bản (Ekman, 1992 [1]): **Con người sở hữu các trạng thái cảm xúc cơ bản mang tính phổ quát sinh học gồm 6 lớp: Vui vẻ (Happiness), Buồn bã (Sadness), Giận dữ (Anger), Sợ hãi (Fear), Ghê tởm (Disgust), Ngạc nhiên (Surprise), cộng với trạng thái nền Trung tính (Neutral). Đây là bộ 7 nhãn chuẩn của UIT-VSMEC và RAVDESS/TESS.
+- **3. Biểu diễn liên tục cường độ — Mô hình Không gian 2D (Circumplex Model — Russell, 1980 [2]): **Mỗi trạng thái rời rạc được định vị bởi 2 trục trực giao: Hóa trị (Valence: Tích cực + / Tiêu cực -) và Mức kích hoạt sinh lý (Arousal: Hưng phấn cao / Thấp).
+> **Định nghĩa 3 câu chuẩn Hội đồng:** (1) Định tính = nhãn `e` theo Ekman; (2) Cường độ = `α ∈ [0.20, 0.55]` theo trục Arousal của Russell; (3) Kiểm chứng vật lý = dịch chuyển F0/RMS/tốc độ theo Banse & Scherer [3] nhưng giữ nguyên hình dáng 6 thanh điệu (`DTW-F0 r`).
+
+
+## 1.2. Bảng Căn Cứ Mô Tả Chi Tiết 7 Cảm Xúc (Nhận thức, Âm học, Bẫy Nhầm lẫn & Văn học)
+
+
+| Cảm xúc (Nhãn) | Tác nhân Nhận thức & Valence/Arousal (Scherer 2003 / Russell 1980) | Đặc trưng F0, Năng lượng, Tốc độ & Chất giọng (Banse & Scherer 1996 [3]; Juslin & Laukka 2003 [5]) | Cặp dễ nhầm & Ánh xạ B0 trên 6 thanh Việt | Ngữ cảnh văn học (Lão Hạc) |
 | --- | --- | --- | --- | --- |
-| Trung tính (neutral) | Trung bình / Trung bình-thấp | F0 ổn định quanh nền giọng tự nhiên, đường nét F0 theo đúng 6 thanh điệu chuẩn. | RMS đều, nhịp độ vừa phải, không nhấn đột biến. | Lời dẫn chuyện mô tả khách quan. |
-| Vui vẻ (happy) | Dương (+) / Arousal Cao | F0 trung bình tăng, dải biến thiên F0 mở rộng lên trên, đường kết câu có xu hướng nâng sáng. | Cường độ RMS tăng vừa, tốc độ nói nhanh và linh hoạt hơn, độ sáng phổ cao (bright timbre). | Lời mừng rỡ, kỳ vọng tích cực. |
-| Buồn bã (sad) | Âm (-) / Arousal Thấp | F0 trung bình hạ thấp, dải dao động F0 thu hẹp (monotone nhẹ), đường nét có xu hướng hạ xuống cuối cụm. | Năng lượng RMS giảm rõ, tốc độ chậm rãi, kéo dài nguyên âm và tăng khoảng lặng ngắt hơi. | "Khốn nạn... ông giáo ơi!" |
-| Giận dữ (angry) | Âm (-) / Arousal Rất cao | F0 trung bình tăng mạnh kèm các đỉnh F0 sắc nhọn ở âm tiết trọng tâm; F0 Std lớn. | Năng lượng đỉnh và RMS tăng mạnh, tốc độ dồn dập hoặc nhấn gằn từng tiếng, phổ năng lượng cao ở 1–3 kHz. | Lời quát tháo, phản ứng gay gắt. |
-| Ngạc nhiên (surprise) | Trung-Dương / Arousal Cao | F0 vút tăng đột biến (steep F0 rise) ngay từ đầu âm tiết mang trọng âm. | Âm lượng bật nhanh ở pha mở đầu (fast attack), câu thường ngắn gọn, ngắt đột ngột. | Tiếng thốt bất ngờ trước biến cố. |
-| Sợ hãi (fear) | Âm (-) / Arousal Cao | F0 trung bình tăng cao, kèm dao động run (jitter/micro-tremor) và biên độ hẹp cục bộ. | Tốc độ nói nhanh hoặc ngập ngừng đứt quãng, hơi thở gấp, năng lượng dao động không đều. | Khoảng khắc hoảng loạn, lo âu tột độ. |
-| Ghê tởm (disgust) | Âm (-) / Arousal Trung-thấp | F0 hạ thấp nhẹ ở cuối âm tiết nhấn mạnh với độ trễ kéo dài. | Tốc độ chậm, căng thanh quản/ngạt mũi nhẹ (creaky/tense quality), nhấn âm trầm. | Thái độ khinh bỉ, chán ghét sâu sắc. |
+| Trung tính (neutral) | Trạng thái cân bằng / Trung bình - Thấp | F0 ổn định quanh nền giọng nhân vật, đường F0 tuân thủ 6 thanh chuẩn, RMS đều, thanh quản thư giãn. | Không nhầm ở người bình tĩnh. Thực thi trực tiếp ESD (α = 0.0). | Lời dẫn chuyện mô tả khách quan. |
+| Vui vẻ (happy) | Sự kiện thuận lợi, đạt kỳ vọng / Valence (+) - Arousal Cao | F0 Mean tăng, dải F0 Std mở rộng lên trên; RMS tăng vừa; tốc độ nhanh hoạt bát; phổ sáng (bright timbre). | Vui nhẹ dễ nhầm với Trung tính; thực thi trực tiếp ESD ID=1 (α=0.40). | Lời mừng rỡ khi kể tin vui. |
+| Buồn bã (sad) | Mất mát, bất lực / Valence (-) - Arousal Thấp | F0 Mean hạ thấp, dải F0 thu hẹp; RMS giảm rõ; tốc độ chậm rãi, kéo dài nguyên âm, hơi thở mềm/thở dài. | Buồn nén dễ nhầm Ghê tởm/Trung tính; thực thi trực tiếp ESD ID=2 (α=0.40). | "Khốn nạn... ông giáo ơi!" |
+| Giận dữ (angry) | Bị cản trở, bất công / Valence (-) - Arousal Rất cao | F0 Mean tăng mạnh, đỉnh F0 sắc nhọn; RMS rất lớn; tốc độ dồn dập hoặc gằn từng tiếng; thanh quản căng (1–3 kHz). | Cùng Arousal rất cao nên dễ nhầm Ngạc nhiên; thực thi trực tiếp ESD ID=3. | Lời quát tháo, phản ứng gay gắt. |
+| Ngạc nhiên (surprise) | Biến cố bất ngờ đột ngột / Trung-Dương - Arousal Cao | F0 vút tăng đột biến ngay đầu âm tiết trọng tâm; năng lượng bật nhanh (fast attack); ngắt hơi đột ngột. | Dễ nhầm Giận dữ hoặc Vui tột độ; thực thi trực tiếp ESD ID=4 (α=0.40). | "Cụ bán rồi?" |
+| Sợ hãi (fear) | Mối đe dọa khó kiểm soát / Valence (-) - Arousal Cao | F0 Mean tăng cao kèm dao động run nhẹ (micro-tremor); năng lượng không đều; tốc độ gấp gáp hoặc ngập ngừng. | KHÔNG có trong ESD -> Ánh xạ B0 có kiểm soát (`sad`/`surprise`, α=0.35). | Khoảng khắc hoảng loạn, lo âu. |
+| Ghê tởm (disgust) | Đối tượng gây ghê tởm / Valence (-) - Arousal Trung-thấp | F0 hạ trầm ở âm tiết nhấn; tốc độ chậm; chất giọng khàn căng/nhấn nặng ở phần đuôi. | KHÔNG có trong ESD -> Ánh xạ B0 có kiểm soát (`angry` nhẹ α=0.25). | Thái độ khinh bỉ, chán ghét. |
+
+![Hình 2.2](file:///E:/KLTN/docs/Figures/fig_2_2_emotion_circumplex_and_7profiles.png)
+*Hình 1.1. Mô hình Hóa trị–Kích hoạt 2D và Dấu vân tay Âm học 7 Cảm xúc.*
 
 
 # 2. Nguồn gốc Khoa học của Toàn bộ Chỉ số Đánh giá
@@ -38,7 +49,10 @@ Mọi chỉ số định lượng và định tính trong đề tài đều có 
 | RTF & TTFA | Real-Time Factor (tỉ số thời gian xử lý / thời lượng audio) và thời gian ra âm thanh đầu tiên. | Chỉ số hiệu năng suy luận thời gian thực chuẩn hệ thống TTS. | Chứng minh khả năng đáp ứng thời gian thực trên RTX 2050 (KQ2). |
 
 
-# 3. Giải trình Khoa học về Tính Chủ quan khi Nghe Cảm xúc
+# 3. Giải trình Tính Chủ quan và Quy trình 2 Cổng Kiểm định Cảm xúc Đúng / Phù hợp
+
+
+## 3.1. Giải trình khoa học khi 'tác giả nghe đúng nhưng người khác nghe thành cảm xúc khác'
 
 Một câu hỏi thực tế rất quan trọng là: "Tại sao tác giả nghe một đoạn thấy đúng cảm xúc, nhưng người khác lại nghe thành cảm xúc khác?" Đây là hiện tượng đã được chứng minh rộng rãi trong ngành Ngữ âm học cảm xúc chứ không phải sai sót cá biệt, do 4 nguyên nhân khoa học sau:
 
@@ -46,6 +60,20 @@ Một câu hỏi thực tế rất quan trọng là: "Tại sao tác giả nghe 
 - **2. Hiện tượng chồng lấn F0 thanh điệu trong tiếng Việt (Tone–Intonation Interaction): **Tiếng Việt là ngôn ngữ thanh điệu 6 thanh (ngang, huyền, sắc, hỏi, ngã, nặng). Một câu chứa nhiều thanh sắc/ngã vốn đã có F0 vút cao nên người nghe khác dễ cảm nhận mang sắc thái Ngạc nhiên/Vui vẻ, trong khi câu chứa nhiều thanh huyền/nặng dễ tạo cảm giác Trầm buồn.
 - **3. Thiên kiến kỳ vọng của tác giả (Experimenter Confirmation Bias): **Khi người xây dựng hệ thống nghe một đoạn âm thanh do chính mình thiết kế nhãn, não bộ đã biết trước nhãn mục tiêu (ví dụ 'angry') và nội dung văn bản, từ đó tự động điền khuyết các tín hiệu âm học mờ thành cảm xúc mong muốn. Người nghe mới không biết trước nhãn chỉ dựa hoàn toàn vào tín hiệu âm thanh thuần túy.
 - **4. Chuẩn quy trình đánh giá để kết luận khách quan (Giao thức phản bác thiên kiến): **Chính vì không thể lấy cảm nhận đơn lẻ của một cá nhân để khẳng định, đề tài thiết kế quy trình đánh giá 3 lớp nhằm tách bạch ngữ nghĩa văn bản khỏi âm thanh: (i) Nghe mù hoàn toàn theo hình vuông Latinh (Blind Randomized A/B + CMOS) không hiện nhãn; (ii) Thử nghiệm chọn bắt buộc (Forced-Choice) kèm Ma trận nhầm lẫn để thấy rõ tỷ lệ đồng thuận thực tế; (iii) Tính độ đồng thuận giữa các thính giả bằng Fleiss' Kappa [9] (giải thích ngưỡng theo Landis & Koch [10]) và ICC [11]. Trong mọi trường hợp, cảm xúc tổng hợp phải có độ nhận diện vượt rõ mức ngẫu nhiên (20% cho 5 lớp / 14.3% cho 7 lớp) của đa số thính giả độc lập mới được coi là đạt.
+> **Cách trả lời Hội đồng về tính chủ quan:** (1) Nhắc RAVDESS diễn viên thật cũng chỉ ~60–72% và hay nhầm cặp cùng Arousal; (2) Thừa nhận Author Confirmation Bias; (3) M2 tách riêng đo vật lý + SER chỉ báo; (4) Kết luận cuối buộc phải qua nghe mù 20 người (Forced-Choice + Ma trận nhầm lẫn + Fleiss' κ + ICC).
+
+
+## 3.2. Quy trình 2 Cổng Kiểm định: 'Đoạn gắn cảm xúc phù hợp chưa?' & 'Giọng đọc đúng cảm xúc chưa?'
+
+Để trả lời dứt khoát hai câu hỏi 'Đoạn đó gắn cảm xúc đã phù hợp chưa?' và 'Làm sao để đánh giá đúng cảm xúc đó?', hệ thống áp dụng Quy trình Kiểm định 2 Cổng (Hình 3.5):
+
+- **Cổng 1 — Kiểm định Nhãn Văn bản (Đoạn văn gắn cảm xúc đã phù hợp chưa?): **(1) Xét ngữ cảnh trước/sau 1–2 câu và phân vai theo B0 (lời thoại nhân vật mang nhãn chính, lời dẫn mặc định `neutral` hoặc `α ≤ 0.25`); (2) Đối chiếu Bảng Căn cứ 7 Cảm xúc (tác nhân nhận thức + dấu câu + mức cường độ `α`); (3) Chạy đối chiếu song song `Qwen2.5-0.5B-LoRA` vs `Rule-Lexicon` (trên 40 câu Lão Hạc, Rule đạt 60.0% làm tuyến tham chiếu tin cậy); (4) Giai đoạn M3 mở rộng tập chuẩn lên 100–200 câu với ≥ 2 người gán nhãn độc lập (`κ ≥ 0.61`); đoạn bất đồng nhãn được gắn cờ trên Web UI để biên tập viên duyệt tay trước khi tổng hợp.
+- **Cổng 2 — Kiểm định Âm thanh Đầu ra 3 Tầng (Giọng đọc đã đúng cảm xúc chưa?): **• Tầng 1 (Bắt buộc khách quan): Whisper CER kiểm tra tròn vành rõ chữ + ECAPA-TDNN `S-SIM ≥ 0.82` chống nhảy giọng + `DTW-F0 r` bảo toàn 6 thanh + kiểm tra chiều dịch F0/RMS đúng Banse & Scherer [3];
+• Tầng 2 (Chỉ báo phụ trợ): `emotion2vec` [13] chỉ ghi nhận tham khảo (vì chưa hiệu chỉnh riêng cho tiếng Việt);
+• Tầng 3 (Tiêu chuẩn vàng chống chủ quan): Nghe mù đôi 20 người (ITU-T P.800) với bài nghe chọn nhãn bắt buộc (Forced-Choice ≥ 60% >> ngẫu nhiên 20%), CMOS so bản A/B, MOS 1–5 và kiểm định Fleiss' κ [9] / ICC [11] / Krippendorff's α [12].
+![Hình 3.5](file:///E:/KLTN/docs/Figures/fig_3_5_emotion_validation_protocol.png)
+*Hình 3.5. Quy trình 2 Cổng Kiểm định Cảm xúc Đúng/Phù hợp.*
+
 
 # 4. Bản đồ Hệ thống hóa Kiến thức KLTN (Để tra cứu nhanh khi bảo vệ)
 
@@ -84,7 +112,20 @@ Toàn bộ khung nghiên cứu của khóa luận được chuẩn hóa theo tr�
 | B13 | Quản lý cấu hình & Tái lập thực nghiệm | Bảng mã `CFG-*` cố định seed, commit, checkpoint, bật/tắt DSP rõ ràng ở mọi bảng Chương 4. |
 
 
-## 4.3. Bảng mã Cấu hình Chuẩn (Bài toán B13)
+## 4.3. Danh mục 6 Thuật giải Cốt lõi (A1–A6) — Phân biệt rõ để không nhầm lẫn
+
+
+| Mã | Tên Thuật giải | Phục vụ Bài toán / MT | Cơ chế & Tình trạng kiểm chứng thực tế |
+| --- | --- | --- | --- |
+| A1 | Phân tích kịch bản có kiểm soát & Tự sửa JSON | B4, B12 / MT2, KQ3 | Qwen2.5-0.5B-LoRA + tự sửa lược đồ k=2 lần + Fallback Rule-Lexicon (40 câu Lão Hạc: Rule 60.0% vs Qwen 47.5%). |
+| A2 | Chọn & ghép điều kiện tham chiếu cảm xúc (S1) | B5, B6 / MT2 | Cấu hình CFG-S1-REF: giữ `speaker_emb` gốc, ghép `ref_codes` ESD. Chứng minh bị rò âm sắc & CER tăng lên 2.30%. |
+| A3 | Tổng hợp văn bản dài theo luồng, Cache & Retry CER | B2, B8 / MT1, MT3, KQ2 | Sinh đoạn 5–20s, Cache theo hash, Auto-Retry CER, Pause + Crossfade + Limiter 0.92. Chứng minh 20 đoạn Tiên Nghịch 0 EOS lỗi. |
+| A4 | Làm mượt cảm xúc & cường độ theo chuỗi lời | B6, B8 / MT2, MT3 | Cửa sổ trượt hoặc chuyển tiếp α dần (0.25 -> 0.40 -> 0.25) tránh nhảy sốc cảm xúc; tôn trọng chỉnh sửa tay của biên tập viên. |
+| A5 (Hướng B) | Huấn luyện & Suy luận ZeroInitOrthogonalAdapter | B5, B6, B7 / MT2, KQ4 | MÔ-ĐUN ĐỀ XUẤT CHÍNH: 295,232 tham số tại Layer [4,5,6], r=64, τ=0.12, SFT ESD + DPO 232 cặp Việt (~0.41 GB VRAM). |
+| A6 (Hướng A) | Activation Steering không huấn luyện (EmoSteer) | B5, B6 / MT2 | ĐỐI CHỨNG PHẢN NGHIỆM: h_l + λ·v_e. Thực nghiệm chứng minh CER bùng nổ ở λ=0.25 và sụp đổ no_eos ở λ=0.35. |
+
+
+## 4.4. Bảng mã Cấu hình Chuẩn (Bài toán B13)
 
 
 | Mã Cấu hình | Mô tả kỹ thuật chính xác theo mã nguồn | Hậu xử lý DSP v5.2 | Mục đích sử dụng |
@@ -126,6 +167,17 @@ Một tính năng thực tiễn quan trọng trong Web Audiobook Studio là cho 
 - **2. Khóa cứng danh tính giọng (Frozen Speaker Anchor): **Hồ sơ nhân vật khóa cố định `speaker_emb` gốc và `seed` ngẫu nhiên. Đặc biệt, tính chất Zero-Init Orthogonal của Adapter Hướng B giữ cho S-SIM đạt trung bình 0.849 ở α=0.40 nên tránh được hiện tượng nhảy giọng sang người khác khi ghép lại với các đoạn xung quanh.
 - **3. Mượt hóa biên nối (Crossfade & Context Pause): **Đoạn mới được chuẩn hóa độ to (RMS matching / Limiter 0.92) tương thích với đoạn lân cận, ghép nối bằng khoảng lặng ngữ cảnh (0.35–0.5s) và crossfade ngắn để không có tiếng 'tách' pha tại biên cắt.
 - **4. Điều kiện giữ mạch cảm xúc tổng thể (Thuật giải A4 - làm mượt): **Trong kịch bản dài, tác giả chỉ nên sửa cảm xúc ở những câu cao trào mang tính bước ngoặt nhân vật hoặc đi kèm điều chỉnh cường độ α chuyển tiếp dần (ví dụ 0.25 -> 0.40 -> 0.25); tránh đảo cực trị cảm xúc đối nghịch liên tục giữa hai câu kề nhau của cùng một nhân vật.
+
+| Khía cạnh tác động | Khi sửa cục bộ 1 đoạn ngắn i (`PATCH /segments/{i}`) | Ảnh hưởng lên tổng quan toàn chương sách (~100 đoạn) |
+| --- | --- | --- |
+| Thời gian & Tài nguyên GPU | Chỉ chạy lại duy nhất đoạn i (~1–2 giây trên RTX 2050). | 99 đoạn còn lại lấy từ Cache (0 ms); tổng quan tiến độ không đổi. |
+| Âm sắc nhân vật (Identity) | Khóa cứng `speaker_emb` & `seed` của nhân vật, S-SIM đạt ~0.849. | Giọng nhân vật từ đầu đến cuối chương vẫn đồng nhất, không nhảy giọng. |
+| Âm lượng & Biên nối (Boundary) | Tính lại độ to đoạn i theo RMS chung, cắt ghép pause 0.35–0.5s + crossfade. | Không bị giật cục âm lượng hay tiếng 'tách' pha tại vị trí ghép nối. |
+| Mạch cảm xúc kịch bản (A4) | Đoạn i đổi nhãn/α (vd `neutral` -> `angry` ở câu cao trào). | Nhờ A4 khuyên giữ α chuyển tiếp, tổng quan kịch tính hợp lý; chỉ bị 'sốc' nếu ép đổi cực trị liên tục. |
+
+![Hình 3.4](file:///E:/KLTN/docs/Figures/fig_3_4_local_edit_and_knowledge_map.png)
+*Hình 3.4. Lưu đồ Sửa Cảm xúc Cục bộ Đoạn Ngắn và Bản đồ Hệ thống hóa Kiến thức KLTN.*
+
 
 # 7. Giải đáp Toàn diện 17 Câu hỏi của GVHD ThS. Hoàng Ngọc Long
 
@@ -270,7 +322,44 @@ Kết quả đối chứng công bằng trên cùng bộ câu chuẩn hóa dấu
 • Kịch bản B (Cross-Speaker `Minh Quân`): `F5-TTS` nhanh nhất (RTF 1.251, VRAM 746.4 MB) nhưng rò âm sắc sang audio mẫu (S-SIM(MQ)=0.360) và nuốt cụm cảm thán `surprise` (CER câu này 20.34%); `IndexTTS2` tách âm sắc tốt hơn (S-SIM(MQ)=0.607, CER=2.45%) nhưng chạm ngưỡng 4GB (VRAM 3040.8 MB, RTF=5.286); trong khi `VieNeu-M2-Adapter` giữ nhẹ nhất (VRAM 414.5 MB), bảo toàn 6 thanh cao nhất (`r_DTW=0.906`) và không cần audio tham chiếu ngoài.
 
 
-## Minh họa Trực quan Hệ thống & Thực nghiệm (8 Hình chuẩn 300 DPI)
+## 7.2. Bảng Đối chiếu Giải đáp Toàn bộ Góp ý Ngày 30/10/2026 (Mục 3, 8, 10, 11, 12, 14)
+
+Ngoài 17 câu hỏi của tệp M1 (07/11) và Câu 18 mở rộng ở trên, bảng dưới đây chốt dứt điểm mọi câu hỏi riêng của tệp Góp ý 30/10/2026 để hai tệp góp ý khớp nhau hoàn toàn:
+
+
+| Chủ đề trong Góp ý 30/10 | Câu hỏi / Điểm GVHD yêu cầu | Giải trình & Bằng chứng Thực tế Đã Hoàn tất |
+| --- | --- | --- |
+| Mục 3.1: Đề cương 13/8 vs Tuần 4–9 | Vì sao đề cương 13/8 viết kế hoạch trong khi tuần 4–9 ghi Xong? | Giai đoạn tháng 8–9 là thử nghiệm thăm dò nhánh cũ (`v4` + DSP); kết quả chính thức chỉ khóa từ mốc v3 Turbo (30/10), ghi minh bạch trong Nhật ký điều chỉnh & chuyển code vào GitHub repo. |
+| Mục 3.2: 'Méo pha vocoder' | VieNeu dùng codec rời rạc, cụm 'méo pha vocoder' xuất phát từ đâu? | Là diễn đạt chưa chính xác trong ghi chú cũ cho hiện tượng méo tần số/dao động khung của mô hình khi bị kéo giãn thời gian bằng DSP (nhầm với vocoder HiFi-GAN); đã đính chính dùng MOSS Codec 48kHz. |
+| Mục 3.3: Baseline 18.8% vs 14.3% | Baseline 18.8% trên Val 47 mẫu là gì? | Là tỉ lệ lớp đa số/baseline thô trên phân lớp tuyến tính phụ trợ ở nhánh v4 cũ (gần mức ngẫu nhiên 7 lớp = 14.3% và 5 lớp = 20%); toàn bộ nhánh đánh giá cũ này đã bị thay thế bằng đo trực tiếp trên WAV đầu ra. |
+| Mục 10.1: Sửa số liệu dữ liệu | RAVDESS 1,440 tệp, ESD 17,500 tệp, nhiễu gộp TESS/SAVEE? | Đã đính chính đúng trong Chương 3: RAVDESS audio-only = 1,440 tệp (neutral không có mức mạnh), ESD = 17,500 tệp 5 cảm xúc (thiếu fear/disgust), tách tập theo người nói tránh nhiễu gộp TESS (chỉ nữ) / SAVEE (chỉ nam). |
+| Mục 5.1 & 12: v3 Turbo vs v3 Nano | Có so được v3 Turbo (AR) và v3 Nano (NAR flow matching) không? | Đã mở rộng thành Thực nghiệm đối chứng 3 họ kiến trúc công bằng (Câu 18 & Mục 4.5 Khóa luận): AR-RVQ (`VieNeu`) vs NAR Flow-Matching (`F5-TTS-6000h`) vs Disentangled (`IndexTTS2`). |
+| Mục 12: Định nghĩa 'Thời gian thực' | RTF < 1 và TTFA trên RTX 2050? | Chốt ngưỡng `RTF < 1.0` ở suy luận TTS đơn lẻ (`PROFILE_BASELINE`: Standard RTF = 0.785, E2E RTF = 0.802) kết hợp streaming phát ngay đoạn đầu (TTFA ~1.0–1.5s) trong khi tổng hợp đoạn kế (Thuật giải A3). |
+| Mục 12 & 14: Bản quyền & Phiếu đồng ý | Dùng truyện nào demo công khai? Thu thập MOS thế nào? | `Lão Hạc` (Nam Cao mất 1951, đã hết thời hạn bảo hộ) dùng làm demo công khai & tập 40 câu; `Dế Mèn Phiêu Lưu Ký` chỉ dùng kiểm thử nội bộ. Mốc Tuần 23 (20 thính giả) áp dụng Phiếu đồng ý tự nguyện (Informed Consent). |
+| Mục 3.5 & 11.2: Kế hoạch viết chương & Trình bày | Phân bổ viết Chương 1–5 theo mốc M1–M5 & chuẩn Word Mục 11.2? | M1 (Chương 1, 2, khung 3) -> M2 (Hoàn thiện Chương 3 + thực nghiệm khách quan 4.1–4.5) -> M3 (Tuần 23 MOS thực tế Mục 4.6) -> M4–M5 (Chương 5 & nộp trước 25/01/2027). 100% file Word dùng Times New Roman 13pt, bảng ≥11pt, Heading/List Word. |
+
+
+## 7.3. Phụ lục Bảng Thuật ngữ Anh–Việt Thống nhất (Theo Phụ lục Góp ý 30/10/2026)
+
+
+| Thuật ngữ tiếng Anh | Nghĩa tiếng Việt thống nhất | Thuật ngữ tiếng Anh | Nghĩa tiếng Việt thống nhất |
+| --- | --- | --- | --- |
+| Speech language model | Mô hình ngôn ngữ tiếng nói | Streaming | Phát theo luồng |
+| Codec (audio codec) | Bộ mã hóa – giải mã âm thanh | RTF (Real-Time Factor) | Hệ số thời gian thực |
+| Speaker embedding | Véc-tơ đặc trưng người nói | TTFA (Time To First Audio) | Thời gian ra âm thanh đầu tiên |
+| Reference audio / codes | Âm thanh / chuỗi mã tham chiếu | MOS / CMOS | Điểm ý kiến trung bình / so sánh |
+| Voice cloning | Nhân bản giọng nói | MCD & DTW | Độ méo phổ cepstral Mel & Căn chỉnh thời gian động |
+| LoRA / Adapter | Tinh chỉnh hạng thấp / Mô-đun thích nghi | ASR & CER | Nhận dạng tiếng nói tự động & Tỉ lệ lỗi ký tự |
+| FiLM | Điều biến tuyến tính theo đặc trưng | SER | Nhận dạng cảm xúc qua giọng nói |
+| SupCon / VIB / Gradient reversal | Học đối chiếu / Cổ chai thông tin / Đảo gradient | Forced-choice test | Bài nghe chọn bắt buộc |
+| Baseline / Ablation | Hệ thống đối chứng / Thí nghiệm lược bỏ | Valence / Arousal / Dominance | Hóa trị / Mức kích hoạt / Mức chủ động |
+| Prompt | Câu lệnh đầu vào cho LLM | Quotation attribution | Gán lời thoại cho nhân vật |
+| Classifier-free guidance | Dẫn hướng không phân loại | Confounding | Nhiễu gộp |
+
+
+## 7.4. Thư viện Hình vẽ & Biểu đồ Đối chứng Mọi Số liệu (13 Hình chuẩn 300 DPI)
+
+Mọi số liệu định lượng và quy trình khái niệm đều có hình vẽ hoặc biểu đồ đối chứng đi kèm (3 hình sơ đồ khái niệm & quy trình đã nhúng trực tiếp ở Mục 1, 3, 6; 10 hình kiến trúc & thực nghiệm đối chứng trình bày dưới đây, tổng cộng 13 hình trong toàn tài liệu):
 
 ![Hình 2.1. Sơ đồ kiến trúc tổng thể hệ thống TTS tiếng Việt đa nhân vật biểu cảm.](file:///E:/KLTN/docs/Figures/fig_2_1_pipeline_architecture.png)
 *Hình 2.1. Sơ đồ kiến trúc tổng thể hệ thống TTS tiếng Việt đa nhân vật biểu cảm.*
@@ -295,6 +384,12 @@ Kết quả đối chứng công bằng trên cùng bộ câu chuẩn hóa dấu
 
 ![Hình 4.4. Đối chứng công bằng 3 họ kiến trúc TTS (VieNeu vs F5-TTS vs IndexTTS2) trên cùng kỹ thuật tham chiếu cảm xúc (Kịch bản A & B).](file:///E:/KLTN/docs/Figures/fig_4_4_unified_3arch_comparison.png)
 *Hình 4.4. Đối chứng công bằng 3 họ kiến trúc TTS (VieNeu vs F5-TTS vs IndexTTS2) trên cùng kỹ thuật tham chiếu cảm xúc (Kịch bản A & B).*
+
+![Hình 4.5. Trực quan hóa đối chứng từng câu MCD-DTW (10 mẫu VieNeu-TTS-140h) và 14 cặp câu Master (CER & S-SIM).](file:///E:/KLTN/docs/Figures/fig_4_5_mcd_and_14master_verification.png)
+*Hình 4.5. Trực quan hóa đối chứng từng câu MCD-DTW (10 mẫu VieNeu-TTS-140h) và 14 cặp câu Master (CER & S-SIM).*
+
+![Hình 4.6. Phân rã độ trễ suy luận RTX 2050 (PROFILE_BASELINE), Demo Lão Hạc và độ ổn định 20 phân đoạn Tiên Nghịch.](file:///E:/KLTN/docs/Figures/fig_4_6_longform_and_rt_profiling.png)
+*Hình 4.6. Phân rã độ trễ suy luận RTX 2050 (PROFILE_BASELINE), Demo Lão Hạc và độ ổn định 20 phân đoạn Tiên Nghịch.*
 
 
 # 8. Tài liệu Tham khảo Chuẩn IEEE (Đã xác minh DOI)

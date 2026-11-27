@@ -81,16 +81,21 @@ def main():
             if diff != 0.0 or not (0.5 < mcd_s0 < 20.0):
                 errors.append(f"MCD không hợp lệ: s0={mcd_s0}, diff={diff}")
 
-    # 2. Kiểm tra 7 hình 300 DPI
+    # 2. Kiểm tra 13 hình 300 DPI
     req_figs = [
         "fig_2_1_pipeline_architecture.png",
+        "fig_2_2_emotion_circumplex_and_7profiles.png",
         "fig_3_1_zero_init_adapter_mechanism.png",
         "fig_3_2_steering_vs_adapter_collapse.png",
         "fig_3_3_dpo_vs_sft_convergence.png",
+        "fig_3_4_local_edit_and_knowledge_map.png",
+        "fig_3_5_emotion_validation_protocol.png",
         "fig_4_1_ablation_s0_s1_s3b.png",
         "fig_4_2_six_tones_f0_preservation.png",
         "fig_4_3_llm_confusion_and_40lit.png",
         "fig_4_4_unified_3arch_comparison.png",
+        "fig_4_5_mcd_and_14master_verification.png",
+        "fig_4_6_longform_and_rt_profiling.png",
     ]
     for fn in req_figs:
         fp = FIG_DIR / fn
@@ -101,12 +106,12 @@ def main():
 
     # 3. Kiểm tra tất cả các file Word đồng bộ
     word_targets = [
-        (Path(r"E:\KLTN\docs\Word\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
-        (Path(r"E:\Báo cáo\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
-        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 8, True),
-        (Path(r"E:\KLTN\docs\Word\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
-        (Path(r"E:\Báo cáo\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
-        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 8, True),
+        (Path(r"E:\KLTN\docs\Word\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 13, True),
+        (Path(r"E:\Báo cáo\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 13, True),
+        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Cam_Nang_He_Thong_Kien_Thuc_Va_Giai_Dap_GVHD_NguyenTanDuc_2311110116.docx"), 13, True),
+        (Path(r"E:\KLTN\docs\Word\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 13, True),
+        (Path(r"E:\Báo cáo\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 13, True),
+        (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Khoa_Luan_Tot_Nghiep_NguyenTanDuc_2311110116.docx"), 13, True),
         (Path(r"E:\KLTN\docs\Word\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),
         (Path(r"E:\Báo cáo\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),
         (Path(r"E:\Báo cáo\KLTN_HIU_NguyenTanDuc_2311110116_MinhChung\06_Ket_Qua_Thuc_Nghiem_Am_Thanh_MOS_CER_KQ4\Giai_Dap_8_Cau_Hoi_Uu_Tien_M1_NguyenTanDuc.docx"), 0, False),
