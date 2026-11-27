@@ -1,6 +1,6 @@
 {
-  "verified_at": "2026-11-27 13:57:15",
-  "elapsed_s": 2.35,
+  "verified_at": "2026-11-27 14:49:50",
+  "elapsed_s": 1.53,
   "checkpoint_audit": {
     "path": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\artifacts\\direction_b\\orthogonal_adapter_best.pt",
     "target_layers": [
@@ -112,7 +112,7 @@
     "recomputed_mcd_a04_mean_db": 5.403,
     "recomputed_mcd_a04_std_db": 1.143
   },
-  "wav_inventory_total": 239,
+  "wav_inventory_total": 287,
   "wav_inventories": {
     "mcd_vieneu140h_wavs": {
       "folder": "E:\\KLTN\\AB\\evaluation\\mcd_vieneu140h_wavs",
@@ -128,6 +128,21 @@
       "folder": "E:\\Báo cáo\\So_Sanh_Cong_Bang_3_Kien_Truc_TTS",
       "wav_count": 57,
       "total_mb": 17.44
+    },
+    "showcase_7emo_namnu_A": {
+      "folder": "E:\\Báo cáo\\07_Kho_Am_Thanh_Thuc_Nghiem_Phan_Loai_Theo_Ky_Thuat\\14_KyThuat_A_VieNeu_ContrastiveCFG_Adapter_7CamXuc_NamNu",
+      "wav_count": 16,
+      "total_mb": 14.66
+    },
+    "showcase_7emo_namnu_B": {
+      "folder": "E:\\Báo cáo\\07_Kho_Am_Thanh_Thuc_Nghiem_Phan_Loai_Theo_Ky_Thuat\\15_KyThuat_B_F5TTS_FlowMatching_NAR_7CamXuc_NamNu",
+      "wav_count": 16,
+      "total_mb": 6.67
+    },
+    "showcase_7emo_namnu_C": {
+      "folder": "E:\\Báo cáo\\07_Kho_Am_Thanh_Thuc_Nghiem_Phan_Loai_Theo_Ky_Thuat\\16_KyThuat_C_IndexTTS2_Disentangled_7CamXuc_NamNu",
+      "wav_count": 16,
+      "total_mb": 7.68
     },
     "eval_14_master_clips": {
       "folder": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\artifacts\\direction_b\\eval_14_master_clips",
