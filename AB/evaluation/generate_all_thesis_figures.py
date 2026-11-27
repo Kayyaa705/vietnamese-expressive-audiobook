@@ -97,8 +97,8 @@ def fig_2_1_pipeline_architecture():
     ax.text(0.035, 0.625, "TẦNG 2: MÔ HÌNH TỔNG HỢP PHÂN CẤP TOÀN CỤC – CỤC BỘ AR (VIENEU-TTS-V3-TURBO ĐÓNG BĂNG + ADAPTER HƯỚNG B)", fontsize=8.8, fontweight="bold", color="#334155")
 
     draw_box(ax, 0.04, 0.325, 0.17, 0.20, "Hồ sơ Giọng & Phoneme", "Speaker Encoder ONNX (0.86+)\n+ MOSS Ref Codes (48kHz)\n+ Phonemizer 6 thanh tiếng Việt", fc="#EFF6FF", ec="#2563EB", tc="#1E3A8A")
-    draw_box(ax, 0.26, 0.32, 0.25, 0.15, "Global AR: Qwen3Model\n(24 Layers, ĐÓNG BĂNG)", "Sinh tuần tự Semantic Tokens\ntheo trục thời gian t = 1..T (d=1024)", fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A", title_fs=9.2, body_fs=7.8)
-    draw_box(ax, 0.265, 0.495, 0.24, 0.10, "ZeroInitOrthogonalAdapter (S3B)", "Hook Layers [4,5,6] | r=64 (295K)\nh'_l = h_l + α·clamp(Δh_l, τ=0.12)", fc="#ECFDF5", ec="#059669", tc="#065F46", title_fs=8.8, body_fs=7.5)
+    draw_box(ax, 0.26, 0.32, 0.25, 0.15, "Global AR: Qwen3Model\n(24 Layers, ĐÓNG BĂNG)", "Sinh tuần tự Semantic Tokens\ntheo trục thời gian t = 1..T (d=768)", fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A", title_fs=9.2, body_fs=7.8)
+    draw_box(ax, 0.265, 0.495, 0.24, 0.10, "ZeroInitOrthogonalAdapter (S3B)", "Hook Layers [4,5,6] | r=64 (295,232)\nh'_l = h_l + α·Δh_l (L_trust τ=0.12)", fc="#ECFDF5", ec="#059669", tc="#065F46", title_fs=8.8, body_fs=7.5)
     draw_box(ax, 0.56, 0.325, 0.19, 0.20, "Local Causal AR:\nAcousticDecoder", "is_causal=True (ĐÓNG BĂNG)\nDự đoán tuần tự 16 tầng\nRVQ codebooks tại mỗi frame t", fc="#EFF6FF", ec="#1D4ED8", tc="#1E3A8A")
     draw_box(ax, 0.79, 0.325, 0.17, 0.20, "MOSS-Audio-Tokenizer\n-Nano Codec Decode", "ĐÓNG BĂNG\nGiải mã sóng âm thô\nSample Rate = 48,000 Hz", fc="#EFF6FF", ec="#2563EB", tc="#1E3A8A")
 
@@ -152,7 +152,7 @@ def fig_3_1_zero_init_adapter_mechanism():
     ax.add_patch(FancyBboxPatch((0.03, 0.10), 0.34, 0.78, boxstyle="round,pad=0.012", fc="#EFF6FF", ec="#1D4ED8", lw=1.5, ls="--", zorder=1))
     ax.text(0.20, 0.85, "Qwen3Model Layer l ∈ {4, 5, 6}\n(Trọng số ĐÓNG BĂNG)", ha="center", va="center", fontsize=10, fontweight="bold", color="#1E3A8A")
 
-    draw_box(ax, 0.08, 0.15, 0.24, 0.11, "Hidden state vào h_l^(in)", "Tensor ∈ R^(B × T × d)\n(d = 1024)", fc="white", ec="#3B82F6", tc="#1E3A8A")
+    draw_box(ax, 0.08, 0.15, 0.24, 0.11, "Hidden state vào h_l^(in)", "Tensor ∈ R^(B × T × d)\n(d = 768)", fc="white", ec="#3B82F6", tc="#1E3A8A")
     draw_box(ax, 0.08, 0.34, 0.24, 0.13, "Self-Attention + MLP Block", "Tính ngữ cảnh ngôn ngữ &\nthanh điệu tiếng Việt (Frozen)", fc="#DBEAFE", ec="#2563EB", tc="#1E3A8A")
     draw_box(ax, 0.08, 0.56, 0.24, 0.11, "Hidden state thô h_l", "Chưa mang điều biến cảm xúc", fc="white", ec="#3B82F6", tc="#1E3A8A")
     draw_box(ax, 0.15, 0.73, 0.10, 0.07, "Cộng (+)\nh'_l", "", fc="#ECFDF5", ec="#059669", tc="#065F46", title_fs=10)
@@ -163,29 +163,29 @@ def fig_3_1_zero_init_adapter_mechanism():
 
     # Right: ZeroInitOrthogonalAdapter detail
     ax.add_patch(FancyBboxPatch((0.43, 0.10), 0.54, 0.78, boxstyle="round,pad=0.012", fc="#ECFDF5", ec="#059669", lw=1.5, zorder=1))
-    ax.text(0.70, 0.85, "Nhánh rẽ ZeroInitOrthogonalAdapter (r = 64, Tổng = 295,232 tham số)", ha="center", va="center", fontsize=10, fontweight="bold", color="#065F46")
+    ax.text(0.70, 0.85, "Nhánh rẽ ZeroInitOrthogonalAdapter (r=64 | 295,232 tham số = 3×2×768×64 + 5×64)", ha="center", va="center", fontsize=8.4, fontweight="bold", color="#065F46")
 
-    draw_box(ax, 0.46, 0.56, 0.21, 0.12, "Nén hạng thấp W_down", "Linear(d=1024 → r=64)\n+ Ràng buộc trực giao SVD:\nL_ortho = ||U^T U - I||_F^2", fc="white", ec="#059669", tc="#065F46")
-    draw_box(ax, 0.72, 0.56, 0.22, 0.12, "Nhúng cảm xúc E_emo", "Embedding(7 lớp → r=64)\nCộng hợp ngữ cảnh cảm xúc\n+ Hàm kích hoạt SiLU", fc="white", ec="#059669", tc="#065F46")
-    draw_box(ax, 0.55, 0.35, 0.30, 0.12, "Khôi phục Zero-Init W_up", "Linear(r=64 → d=1024)\nKHỞI TẠO W_up = 0, bias = 0\n=> Khi khởi đầu/α=0: Δh_l ≡ 0", fc="#D1FAE5", ec="#047857", tc="#064E3B")
-    draw_box(ax, 0.46, 0.14, 0.23, 0.13, "Trust-Region Clamping", "Khống chế độ lệch:\n||Δh_l|| ≤ τ · ||h_l|| (τ = 0.12)\n& L_trust = max(0, ratio - τ)^2", fc="#FEF3C7", ec="#D97706", tc="#92400E")
-    draw_box(ax, 0.73, 0.14, 0.21, 0.13, "Nhân cường độ α", "α ∈ [0, 1] từ LLM / Web UI\nh'_l = h_l + α · Δh_l^(clamped)\n(Khuyên dùng α = 0.40)", fc="#FFF7ED", ec="#EA580C", tc="#9A3412")
+    draw_box(ax, 0.46, 0.56, 0.22, 0.12, "Nén hạng thấp W_down", "Linear(d=768 → r=64)\nTrực giao không gian người nói:\nL_ortho = E[||Δh_l · U_spk||_2^2]", fc="white", ec="#059669", tc="#065F46", body_fs=7.6)
+    draw_box(ax, 0.72, 0.56, 0.22, 0.12, "Nhúng cảm xúc E_emo", "Embedding(5 lớp ESD → r=64)\nCộng hợp ngữ cảnh cảm xúc\n+ Hàm kích hoạt SiLU", fc="white", ec="#059669", tc="#065F46", body_fs=7.6)
+    draw_box(ax, 0.55, 0.35, 0.30, 0.12, "Khôi phục Zero-Init W_up", "Linear(r=64 → d=768)\nKHỞI TẠO W_up = 0 (bias=False)\n=> Khi α=0 / neutral: h'_l ≡ h_l", fc="#D1FAE5", ec="#047857", tc="#064E3B")
+    draw_box(ax, 0.46, 0.14, 0.24, 0.13, "Ràng buộc Vùng tin cậy (τ=0.12)", "Huấn luyện phạt mềm:\nL_trust = E[max(0, ||Δh_l||/||h_l|| - τ)^2]\nGiữ ổn định vùng α ∈ [0.20, 0.55]", fc="#FEF3C7", ec="#D97706", tc="#92400E", body_fs=7.2)
+    draw_box(ax, 0.73, 0.14, 0.21, 0.13, "Nhân cường độ α", "α ∈ [0, 1] từ LLM / Web UI\nh'_l = h_l + α · Δh_l\n(Khuyên dùng α = 0.40)", fc="#FFF7ED", ec="#EA580C", tc="#9A3412")
 
     draw_arrow(ax, 0.32, 0.615, 0.46, 0.615, "h_l", color="#059669")
-    draw_arrow(ax, 0.67, 0.62, 0.72, 0.62, "+")
+    draw_arrow(ax, 0.68, 0.62, 0.72, 0.62, "+")
     draw_arrow(ax, 0.70, 0.56, 0.70, 0.47)
-    draw_arrow(ax, 0.65, 0.35, 0.575, 0.27)
-    draw_arrow(ax, 0.69, 0.205, 0.73, 0.205)
+    draw_arrow(ax, 0.65, 0.35, 0.58, 0.27)
+    draw_arrow(ax, 0.70, 0.205, 0.73, 0.205)
     # Đường hồi tiếp α · Δh_l đi vòng gọn gàng ở biên ngoài bên phải & phía trên các hộp
     ax.plot([0.94, 0.958, 0.958, 0.39], [0.205, 0.205, 0.775, 0.775], color="#EA580C", lw=1.8, zorder=2)
     draw_arrow(ax, 0.39, 0.775, 0.255, 0.765, "", color="#EA580C")
-    ax.text(0.62, 0.793, "Cộng phần dư: α · Δh_l^(clamped)", ha="center", va="center", fontsize=8.4, fontweight="bold", color="#EA580C",
+    ax.text(0.62, 0.793, "Cộng phần dư: α · Δh_l", ha="center", va="center", fontsize=8.4, fontweight="bold", color="#EA580C",
             bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="#FDBA74", alpha=0.95), zorder=5)
 
     # Bottom Loss formula callout
     ax.text(0.50, 0.04,
-            "Hàm mục tiêu huấn luyện đa thành phần:  L_total = L_CE + λ_trust · L_trust (10.0) + λ_ortho · L_ortho (5.0) [+ β · L_DPO trên 232 cặp đối chứng Việt]",
-            ha="center", va="center", fontsize=9.2, fontweight="bold", color="#1F2937",
+            "Hàm mục tiêu huấn luyện trên 1,000 cặp ESD:  L_total = L_CE + 10.0·L_trust + 5.0·L_ortho (+ 1.0·L_DPO + 2.0·L_Contrast)",
+            ha="center", va="center", fontsize=9.1, fontweight="bold", color="#1F2937",
             bbox=dict(boxstyle="round,pad=0.35", fc="#F3F4F6", ec="#9CA3AF"))
 
     plt.tight_layout()
@@ -270,41 +270,54 @@ def fig_3_3_dpo_vs_sft_convergence():
     df_sft = pd.read_csv(STEER_ART / "direction_b" / "training_metrics.csv")
     df_dpo = pd.read_csv(STEER_ART / "direction_b" / "dpo_training_metrics.csv")
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.2))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.4))
 
-    # Giai đoạn 1: SFT trên ESD (bỏ qua step 1 khởi tạo ấm máy hoặc plot đủ từ step 25 để scale rõ ràng, kèm note)
-    sft_post = df_sft[df_sft["global_step"] >= 25]
-    ax1.plot(sft_post["global_step"], sft_post["loss_ce"], "o-", color="#2563EB", lw=2.0, ms=5, label="SFT L_CE (ESD 1,000 mẫu)")
-    ax1.plot(sft_post["global_step"], sft_post["loss_total"], "s--", color="#1E40AF", lw=1.6, ms=4, alpha=0.75, label="SFT L_total")
+    # Giai đoạn 1: SFT trên 1,000 cặp ESD (3 Epochs, accum=8 => 375 steps; chia theo số steps trong cửa sổ log 24 ở step 25, 25 từ step 50)
+    sft_post = df_sft[df_sft["global_step"] >= 25].copy()
+    sft_win = np.where(sft_post["global_step"] == 25, 24.0, 25.0)
+    sft_ce_norm = sft_post["loss_ce"] / sft_win
+    sft_tot_norm = sft_post["loss_total"] / sft_win
+    ax1.plot(sft_post["global_step"], sft_ce_norm, "o-", color="#2563EB", lw=2.0, ms=5, label="SFT L_CE / bước (ESD 1,000 cặp)")
+    ax1.plot(sft_post["global_step"], sft_tot_norm, "s--", color="#1E40AF", lw=1.6, ms=4, alpha=0.75, label="SFT L_total / bước")
     ax1.set_title("(a) Huấn luyện SFT (CE + Trust-Region + SVD Ortho) trên ESD", fontsize=10.2, fontweight="bold")
-    ax1.set_xlabel("Global Step (Epoch 1–10)", fontsize=9.5)
-    ax1.set_ylabel("Giá trị hàm mất mát", fontsize=9.5)
+    ax1.set_xlabel("Global Step (1,000 cặp × 3 Epochs / accum 8 = 375 steps)", fontsize=9.2)
+    ax1.set_ylabel("Mất mát chuẩn hóa trên mỗi optimizer step", fontsize=9.2)
     ax1.grid(True, linestyle=":", alpha=0.6)
-    ax1.legend(loc="upper right", fontsize=8.5)
-    ax1.text(0.03, 0.06, f"VRAM Peak: {df_sft['vram_gb'].max():.3f} GB\nStep 25 -> {df_sft['global_step'].max()}: L_CE {sft_post['loss_ce'].iloc[0]:.2f} -> {sft_post['loss_ce'].iloc[-1]:.2f}",
-             transform=ax1.transAxes, fontsize=8.2, bbox=dict(boxstyle="round,pad=0.3", fc="#EFF6FF", ec="#93C5FD"))
+    ax1.legend(loc="upper right", fontsize=8.3)
+    ax1.text(0.03, 0.06,
+             f"VRAM Peak: {df_sft['vram_gb'].max():.3f} GB (< 0.42 GB)\n"
+             f"CE/bước: {sft_ce_norm.iloc[0]:.2f} -> {sft_ce_norm.iloc[-1]:.2f}\n"
+             f"(CSV tổng cửa sổ 25 bước: {sft_post['loss_ce'].iloc[0]:.2f} -> {sft_post['loss_ce'].iloc[-1]:.2f})",
+             transform=ax1.transAxes, fontsize=7.9, bbox=dict(boxstyle="round,pad=0.3", fc="#EFF6FF", ec="#93C5FD"))
 
-    # Giai đoạn 2: DPO Contrastive trên 232 cặp Việt
-    dpo_post = df_dpo[df_dpo["global_step"] >= 25]
-    ax2.plot(dpo_post["global_step"], dpo_post["loss_dpo"], "o-", color="#059669", lw=2.2, ms=5, label="DPO Contrastive Loss (L_DPO)")
+    # Giai đoạn 2: DPO + Contrastive trên cùng 1,000 cặp Same-Speaker ESD (3 Epochs = 375 steps)
+    dpo_post = df_dpo[df_dpo["global_step"] >= 25].copy()
+    dpo_win = np.where(dpo_post["global_step"] == 25, 24.0, 25.0)
+    dpo_loss_norm = dpo_post["loss_dpo"] / dpo_win
+    dpo_trust_norm = dpo_post["loss_trust"] / dpo_win
+    dpo_ortho_norm = dpo_post["loss_ortho"] / dpo_win
+    ax2.plot(dpo_post["global_step"], dpo_loss_norm, "o-", color="#059669", lw=2.2, ms=5, label="DPO Loss / bước (L_DPO)")
     ax2_r = ax2.twinx()
-    ax2_r.plot(dpo_post["global_step"], dpo_post["loss_trust"], "^--", color="#D97706", lw=1.6, ms=4.5, label="L_trust (Vùng tin cậy τ=0.12)")
-    ax2_r.plot(dpo_post["global_step"], dpo_post["loss_ortho"], "d:", color="#7C3AED", lw=1.6, ms=4.5, label="L_ortho (Trực giao SVD)")
+    ax2_r.plot(dpo_post["global_step"], dpo_trust_norm, "^--", color="#D97706", lw=1.6, ms=4.5, label="L_trust / bước (τ=0.12)")
+    ax2_r.plot(dpo_post["global_step"], dpo_ortho_norm, "d:", color="#7C3AED", lw=1.6, ms=4.5, label="L_ortho / bước (SVD U_spk)")
 
-    ax2.set_title("(b) Tinh chỉnh DPO Contrastive (232 mẫu tiếng Việt)", fontsize=10.2, fontweight="bold")
-    ax2.set_xlabel("Global Step", fontsize=9.5)
-    ax2.set_ylabel("L_DPO", fontsize=9.5, color="#059669")
-    ax2_r.set_ylabel("L_trust & L_ortho", fontsize=9.5, color="#B45309")
+    ax2.set_title("(b) Huấn luyện DPO + Contrastive (1,000 cặp Same-Speaker ESD)", fontsize=10.2, fontweight="bold")
+    ax2.set_xlabel("Global Step (1,000 cặp × 3 Epochs / accum 8 = 375 steps)", fontsize=9.2)
+    ax2.set_ylabel("L_DPO / bước", fontsize=9.2, color="#059669")
+    ax2_r.set_ylabel("L_trust & L_ortho / bước", fontsize=9.2, color="#B45309")
     ax2.grid(True, linestyle=":", alpha=0.6)
 
     lines1, labels1 = ax2.get_legend_handles_labels()
     lines2, labels2 = ax2_r.get_legend_handles_labels()
-    ax2.legend(lines1 + lines2, labels1 + labels2, loc="upper right", fontsize=8.0)
-    ax2.text(0.45, 0.46, f"VRAM Peak: {df_dpo['vram_gb'].max():.3f} GB (< 0.42 GB)\nL_DPO giảm từ {dpo_post['loss_dpo'].iloc[0]:.2f} xuống {dpo_post['loss_dpo'].iloc[-1]:.2f}",
-             transform=ax2.transAxes, fontsize=8.2, bbox=dict(boxstyle="round,pad=0.35", fc="#ECFDF5", ec="#6EE7B7"))
+    ax2.legend(lines1 + lines2, labels1 + labels2, loc="upper right", fontsize=7.8)
+    ax2.text(0.32, 0.43,
+             f"VRAM Peak: {df_dpo['vram_gb'].max():.3f} GB (< 0.42 GB)\n"
+             f"L_DPO/bước: {dpo_loss_norm.iloc[0]:.3f} -> {dpo_loss_norm.iloc[-1]:.3f}\n"
+             f"(CSV tổng 25 bước: {dpo_post['loss_dpo'].iloc[0]:.2f} -> {dpo_post['loss_dpo'].iloc[-1]:.2f})",
+             transform=ax2.transAxes, fontsize=7.9, bbox=dict(boxstyle="round,pad=0.32", fc="#ECFDF5", ec="#6EE7B7"))
 
-    fig.suptitle("Hình 3.3. Đường cong hội tụ huấn luyện thực tế ZeroInitOrthogonalAdapter trên RTX 2050 (4GB VRAM)",
-                 fontsize=11.5, fontweight="bold", y=1.01)
+    fig.suptitle("Hình 3.3. Đường cong hội tụ huấn luyện thực tế ZeroInitOrthogonalAdapter trên RTX 2050 (3 Epochs, 375 Steps)",
+                 fontsize=11.4, fontweight="bold", y=1.01)
     plt.tight_layout()
     fig.savefig(OUT_DIR / "fig_3_3_dpo_vs_sft_convergence.png", bbox_inches="tight")
     plt.close(fig)

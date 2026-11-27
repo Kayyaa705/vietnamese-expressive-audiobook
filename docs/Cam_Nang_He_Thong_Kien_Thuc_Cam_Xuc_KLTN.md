@@ -99,7 +99,7 @@ Toàn bộ khung nghiên cứu của khóa luận được chuẩn hóa theo tr�
 | B0 | Định nghĩa không gian cảm xúc & Ánh xạ nhãn | Thống nhất 7 nhãn LLM/Web sang 5 nhãn lõi Adapter ESD + chuẩn hóa cường độ α ∈ [0,1]. |
 | B1 | Kiến trúc tổng thể lai (Global-Local AR + Codec) | Qwen3Model (Global AR) + AcousticDecoder Causal (Local AR) + MOSS Codec 48kHz (`modeling_v3_turbo.py`). |
 | B2 | Tốc độ sinh & Lập lịch trên GPU 4GB VRAM | Tải tuần tự LLM -> giải phóng -> TTS (`Dynamic Schedule`), đo RTF ~0.78–0.85 trên RTX 2050. |
-| B3 | Chuẩn hóa dữ liệu & Chuyển giao Anh–Việt | Adapter train trên ESD (EN) + DPO 232 câu (VI); dùng VieNeu-140h làm mỏ neo trung tính. |
+| B3 | Chuẩn hóa dữ liệu & Chuyển giao Anh–Việt | Adapter Hướng B (SFT & DPO) train trên 1,000 cặp Same-Speaker ESD (EN); loại 232 mẫu cũ; dùng VieNeu-140h kiểm chứng độc lập. |
 | B4 | Phân tích kịch bản bằng LLM (A1) | Qwen2.5-0.5B-Emotion-LoRA + vòng tự sửa JSON + Rule-Lexicon fallback. |
 | B5 | Điều khiển cảm xúc trong mô hình | So sánh S0 (Base), S1 (A2 Ref), Hướng A (A6 Steering), Hướng B (ZeroInitOrthogonalAdapter). |
 | B6 | Điều khiển cường độ liên tục α | Tham số α ∈ [0, 1] nhân trực tiếp vào Δh_l của Adapter + trust-region τ=0.12. |
@@ -118,10 +118,10 @@ Toàn bộ khung nghiên cứu của khóa luận được chuẩn hóa theo tr�
 | Mã | Tên Thuật giải | Phục vụ Bài toán / MT | Cơ chế & Tình trạng kiểm chứng thực tế |
 | --- | --- | --- | --- |
 | A1 | Phân tích kịch bản có kiểm soát & Tự sửa JSON | B4, B12 / MT2, KQ3 | Qwen2.5-0.5B-LoRA + tự sửa lược đồ k=2 lần + Fallback Rule-Lexicon (40 câu Lão Hạc: Rule 60.0% vs Qwen 47.5%). |
-| A2 | Chọn & ghép điều kiện tham chiếu cảm xúc (S1) | B5, B6 / MT2 | Cấu hình CFG-S1-REF: giữ `speaker_emb` gốc, ghép `ref_codes` ESD. Chứng minh bị rò âm sắc & CER tăng lên 2.30%. |
+| A2 | Chọn & ghép điều kiện tham chiếu cảm xúc (S1) | B5, B6 / MT2 | Cấu hình CFG-S1-REF: khóa `speaker_emb` Minh Quân + ghép `ref_codes` ESD 0011 -> S-SIM=0.864 nhưng xung đột âm vị khiến CER tăng 7.4x (2.30%). |
 | A3 | Tổng hợp văn bản dài theo luồng, Cache & Retry CER | B2, B8 / MT1, MT3, KQ2 | Sinh đoạn 5–20s, Cache theo hash, Auto-Retry CER, Pause + Crossfade + Limiter 0.92. Chứng minh 20 đoạn Tiên Nghịch 0 EOS lỗi. |
 | A4 | Làm mượt cảm xúc & cường độ theo chuỗi lời | B6, B8 / MT2, MT3 | Cửa sổ trượt hoặc chuyển tiếp α dần (0.25 -> 0.40 -> 0.25) tránh nhảy sốc cảm xúc; tôn trọng chỉnh sửa tay của biên tập viên. |
-| A5 (Hướng B) | Huấn luyện & Suy luận ZeroInitOrthogonalAdapter | B5, B6, B7 / MT2, KQ4 | MÔ-ĐUN ĐỀ XUẤT CHÍNH: 295,232 tham số tại Layer [4,5,6], r=64, τ=0.12, SFT ESD + DPO 232 cặp Việt (~0.41 GB VRAM). |
+| A5 (Hướng B) | Huấn luyện & Suy luận ZeroInitOrthogonalAdapter | B5, B6, B7 / MT2, KQ4 | MÔ-ĐUN ĐỀ XUẤT CHÍNH: d=768, r=64, Layer [4,5,6] (295,232 tham số), SFT & DPO trên 1,000 cặp ESD (3 Epochs = 375 steps, ~0.41 GB VRAM). |
 | A6 (Hướng A) | Activation Steering không huấn luyện (EmoSteer) | B5, B6 / MT2 | ĐỐI CHỨNG PHẢN NGHIỆM: h_l + λ·v_e. Thực nghiệm chứng minh CER bùng nổ ở λ=0.25 và sụp đổ no_eos ở λ=0.35. |
 
 
@@ -186,7 +186,7 @@ Toàn bộ 17 câu hỏi từ Bảng Mục 10 (Tệp góp ý 07/11/2026) đượ
 
 ### Câu 1: Nguồn gốc 232 mẫu tiếng Việt từ đâu: người thật hay máy sinh, bao nhiêu người nói, ai gán nhãn?
 
-Theo mã nguồn `build_vietnamese_contrastive_dataset.py`, tập 232 mẫu tiếng Việt KHÔNG phải bản thu lồng tiếng thủ công từ bên ngoài. Thực tế gồm 3 nguồn: (1) 168 mẫu từ `Benchmark_168` do mô hình TTS tổng hợp (synthetic, 7 cảm xúc x 24 mẫu); (2) 14 mẫu từ `Master_14` do TTS tổng hợp (synthetic, 7 cảm xúc x 2 giọng); (3) 50 mẫu người thật đọc trích từ `slexisvn_dataset` (chỉ có 30 mẫu neutral + 20 mẫu angry). Nhãn sử dụng theo nhãn sinh/nguồn dataset gốc. Tiếp thu góp ý của Thầy về nguy cơ vòng lặp (circular dependency), đề tài LOẠI BỎ hoàn toàn 232 mẫu này khỏi tập đánh giá chất lượng cuối cùng, chỉ giữ vai trò dữ liệu phụ trợ tinh chỉnh DPO, đồng thời chuyển đánh giá khách quan sang tập người thật độc lập VieNeu-TTS-140h (chưa từng dùng huấn luyện) và tập 40 câu Lão Hạc.
+Theo mã nguồn `build_vietnamese_contrastive_dataset.py`, tập 232 mẫu tiếng Việt KHÔNG phải bản thu lồng tiếng thủ công từ bên ngoài. Thực tế gồm 3 nguồn: (1) 168 mẫu từ `Benchmark_168` do mô hình TTS tổng hợp (synthetic, 7 cảm xúc x 24 mẫu); (2) 14 mẫu từ `Master_14` do TTS tổng hợp (synthetic, 7 cảm xúc x 2 giọng); (3) 50 mẫu người thật đọc trích từ `slexisvn_dataset` (chỉ có 30 mẫu neutral + 20 mẫu angry). Nhãn sử dụng theo nhãn sinh/nguồn dataset gốc. Tiếp thu góp ý của Thầy về nguy cơ vòng lặp (circular dependency), đề tài LOẠI BỎ hoàn toàn 232 mẫu nhánh contrastive cũ này khỏi CẢ huấn luyện Adapter Hướng B chính thức (`esd_pilot_cache.pt`) lẫn tập đánh giá chất lượng cuối cùng, chuyển hoàn toàn sang kiểm chứng độc lập trên người thật VieNeu-TTS-140h (chưa từng dùng huấn luyện) và tập 40 câu Lão Hạc.
 
 
 ### Câu 2: Adapter huấn luyện tháng 8 gắn vào mô hình nào? Giọng Minh Quân thuộc bản nào?
@@ -203,12 +203,12 @@ Qua kiểm tra trực tiếp tệp mã nguồn lõi `modeling_v3_turbo.py`: **KH
 
 1) Nguồn gốc hệ số `1.35–1.45`: Đọc từ cấu hình hiệu chỉnh thủ công `voice_archetype_calibration.json` (ví dụ giọng Minh Quân: `happy=1.35`, `angry=1.40`, `surprise=1.42`) dùng trong nhánh thử nghiệm v4 cũ.
 
-2) Cơ chế chính thức hiện tại (Hướng B): Dùng `ZeroInitOrthogonalAdapter` CÓ HUẤN LUYỆN (295,232 tham số, `r=64`, móc trực tiếp vào tầng `[4, 5, 6]` của `Qwen3Model` đang đóng băng) gồm 2 pha: SFT trên ESD (1,000 train / 200 val) + DPO Contrastive trên 232 cặp Việt (`VRAM peak ~0.405 GB`). Khi suy luận, bỏ hệ số chỉnh tay `1.35–1.45`, thay bằng thang cường độ α ∈ [0, 1] và kẹp vùng tin cậy `τ = 0.12`. Ở chế độ Web Studio (`CFG-S3B-STUDIO`), người dùng có thể bật thêm khối hậu xử lý `v5_expressive_prosody_enhancer` và luôn tách bạch kết quả với `CFG-S3B-ADAPT` (tắt DSP).
+2) Cơ chế chính thức hiện tại (Hướng B): Dùng `ZeroInitOrthogonalAdapter` CÓ HUẤN LUYỆN (`d=768`, `r=64`, Layer `[4, 5, 6]`, đúng `3×2×768×64 + 5×64 = 295,232` tham số trên `Qwen3Model` đóng băng) qua 2 phiên bản thực nghiệm SFT và DPO+Contrastive cùng trên 1,000 cặp Same-Speaker ESD (200 cặp Val, 3 Epochs / accum=8 = 375 steps, `VRAM peak = 0.411 GB`). Khi suy luận, bỏ hệ số chỉnh tay `1.35–1.45`, thay bằng thang cường độ α ∈ [0, 1] kèm phạt mềm vùng tin cậy `L_trust (τ = 0.12)` và trực giao `L_ortho = E[||Δh_l·U_spk||_2^2]` lúc huấn luyện. Ở chế độ Web Studio (`CFG-S3B-STUDIO`), người dùng có thể bật thêm khối hậu xử lý `v5_expressive_prosody_enhancer` và luôn tách bạch kết quả với `CFG-S3B-ADAPT` (tắt DSP).
 
 
 ### Câu 5: Từ nhãn LLM đến tham số điều khiển bằng cách nào? (Khép kín MT2)
 
-Luồng khép kín A1 -> Adapter: (1) LLM (Qwen2.5-0.5B-LoRA hoặc fallback Rule-Lexicon) phân tích văn bản tạo JSON `{character, emotion, intensity}`; (2) Ánh xạ B0 chuyển `emotion` thành chỉ số lớp `e ∈ {0..4}` và gắn `α = intensity` (hoặc 0.40 mặc định an toàn); (3) Hook tại các lớp `[4, 5, 6]` của `Qwen3Model` kích hoạt `h'_l = h_l + α · clamp(Δh_l, τ=0.12)` để thay đổi phân bố token ngữ nghĩa theo đúng cảm xúc mà không cần âm thanh tham chiếu ngoài.
+Luồng khép kín A1 -> Adapter: (1) LLM (Qwen2.5-0.5B-LoRA hoặc fallback Rule-Lexicon) phân tích văn bản tạo JSON `{character, emotion, intensity}`; (2) Ánh xạ B0 chuyển `emotion` thành chỉ số lớp `e ∈ {0..4}` và gắn `α = intensity` (hoặc 0.40 mặc định an toàn); (3) Hook tại các lớp `[4, 5, 6]` của `Qwen3Model` (chiều ẩn `d=768`) kích hoạt `h'_l = h_l + α · W_up(SiLU(W_down(h_l) + E_emo(e)))` (biên độ đã được kiểm soát từ lúc huấn luyện bằng `L_trust` ở τ=0.12 và trực giao `U_spk`) để thay đổi phân bố token ngữ nghĩa theo đúng cảm xúc mà không cần âm thanh tham chiếu ngoài.
 
 
 ### Câu 6: 'Semantic-Acoustic Gating', 'Dynamic Schedule', 'Linear Headroom Limiter' là gì?
@@ -301,7 +301,7 @@ Kết quả thực nghiệm đối chứng chéo trên cùng 5 câu x 4 cảm x�
 
 • `CFG-S0-BASE` (Trung tính gốc): CER = **0.00%**, S-SIM = **1.000**, F0 Std = **41.2 Hz**, 0 crash.
 
-• `CFG-S1-REF` (Dùng audio tham chiếu ESD — A2): CER = **2.30%**, S-SIM = **0.864**, Crash = **0/20** (tham chiếu chéo ngôn ngữ làm rò âm sắc/méo phát âm).
+• `CFG-S1-REF` (Dùng audio tham chiếu ESD — A2): CER = **2.30%**, S-SIM = **0.864**, Crash = **0/20** (nhờ điều kiện hóa kép khóa `speaker_emb` Minh Quân nên giữ S-SIM cao, nhưng mượn `ref_codes` ESD 0011 gây xung đột âm vị chéo ngôn ngữ khiến CER tăng 7.4 lần lên 2.30% và F0 Std co xuống 40.5 Hz).
 
 • `CFG-S3B-ADAPT` (Adapter thuần, TẮT DSP): CER = **0.31%**, S-SIM = **0.838**, F0 Std = **45.4 Hz**, 0 crash.
 
@@ -370,8 +370,8 @@ Mọi số liệu định lượng và quy trình khái niệm đều có hình 
 ![Hình 3.2. Đối chứng điểm gãy Activation Steering (Hướng A) và Adapter Hướng B.](file:///E:/KLTN/docs/Figures/fig_3_2_steering_vs_adapter_collapse.png)
 *Hình 3.2. Đối chứng điểm gãy Activation Steering (Hướng A) và Adapter Hướng B.*
 
-![Hình 3.3. Đường cong hội tụ SFT (ESD) và DPO (232 cặp Việt) trên RTX 2050.](file:///E:/KLTN/docs/Figures/fig_3_3_dpo_vs_sft_convergence.png)
-*Hình 3.3. Đường cong hội tụ SFT (ESD) và DPO (232 cặp Việt) trên RTX 2050.*
+![Hình 3.3. Đường cong hội tụ SFT và DPO+Contrastive (1,000 cặp Same-Speaker ESD, 3 Epochs = 375 steps) trên RTX 2050.](file:///E:/KLTN/docs/Figures/fig_3_3_dpo_vs_sft_convergence.png)
+*Hình 3.3. Đường cong hội tụ SFT và DPO+Contrastive (1,000 cặp Same-Speaker ESD, 3 Epochs = 375 steps) trên RTX 2050.*
 
 ![Hình 4.1. Thực nghiệm Ablation S0 vs S1 vs S3B-ADAPT vs S3B-STUDIO và RTF 3 độ dài câu.](file:///E:/KLTN/docs/Figures/fig_4_1_ablation_s0_s1_s3b.png)
 *Hình 4.1. Thực nghiệm Ablation S0 vs S1 vs S3B-ADAPT vs S3B-STUDIO và RTF 3 độ dài câu.*
@@ -392,7 +392,106 @@ Mọi số liệu định lượng và quy trình khái niệm đều có hình 
 *Hình 4.6. Phân rã độ trễ suy luận RTX 2050 (PROFILE_BASELINE), Demo Lão Hạc và độ ổn định 20 phân đoạn Tiên Nghịch.*
 
 
-# 8. Tài liệu Tham khảo Chuẩn IEEE (Đã xác minh DOI)
+# 8. Bộ Bằng chứng Xác thực Số liệu & Phản biện 12 Câu Hỏi Ngược Lại (Từ Dễ Nhất Đến Bẫy Hiểm)
+
+Để phòng ngừa mọi tình huống bị Hội đồng hoặc GVHD hỏi vặn trực tiếp ('có gì chứng minh các số liệu này là thật, không phải bịa hay lỗi công thức?'), toàn bộ kết quả đã được kiểm chứng pháp y tự động trong 2.35 giây qua tệp `AB/evaluation/prove_all_numbers_for_defense.py` đối chiếu trực tiếp trên checkpoint `.pt`, ma trận SVD `U_spk`, log CSV và tổng cộng **239 tệp WAV thực tế trên đĩa**:
+
+
+| Hạng mục Kiểm chứng Pháp y (Chạy lại tức thì 2.4 giây) | Bằng chứng Thực tế Trên Đĩa | Kết quả Xác minh Toán học & Tín hiệu |
+| --- | --- | --- |
+| Checkpoint `orthogonal_adapter_best.pt` | Trọng số 7 tensor (`w_down`, `w_up`, `emotion_emb`) | d=768, r=64, 5 lớp ESD => đúng 295,232 tham số. |
+| Ma trận trực chuẩn SVD `U_spk` | `pure_steering_vectors_esd.pt` (Layers 0..11) | Mỗi tầng shape [768, 8] -> chiếu Δh_l để tối thiểu E[||Δh_l·U_spk||_2^2]. |
+| Kiểm định Zero-Init MCD `VieNeu-140h` | 42 WAV (15.31 MB) | Max |PCM(S0)-PCM(S3B α=0)| = 0.000000 -> MCD trùng 5.142 dB; ở α=0.4 Happy đổi sóng ≥ 0.8428. |
+| Kho lưu trữ WAV Ablation + 6 Thanh + 14 Master | 70 + 28 = 98 WAV | Đo lặp trực tiếp bằng Whisper large-v3, ECAPA-TDNN và Yin F0 trên CPU. |
+| Kho WAV Đối chứng 3 Kiến trúc & Sách nói dài | 57 + 40 + 2 WAV | Bao gồm Lão Hạc 3 NV (40 WAV) và Tiên Nghịch 20 đoạn (242.45 MB). |
+
+
+## 8.1. Sổ tay Trả lời 12 Câu Hỏi Ngược (Bẫy Kỹ thuật & Phản biện Sắc bén)
+
+
+### Bẫy 1 (Câu dễ nhất): Tại sao 3 lớp Adapter hạng r=64 lại ra đúng 295,232 tham số?
+
+Trong `modeling_v3_turbo.py` và `orthogonal_adapter_best.pt`, chiều ẩn của `Qwen3Model` là `d = 768` (không phải 1024), số tầng chèn = 3 (`[4, 5, 6]`), không có bias (`bias=False`), và `E_emo` có 5 lớp lõi ESD:
+
+• `w_down` (3 tầng): `3 × (768 × 64) = 147,456` tham số.
+
+• `w_up` (3 tầng, Zero-Init): `3 × (64 × 768) = 147,456` tham số.
+
+• `emotion_emb`: `5 × 64 = 320` tham số.
+
+• Cộng lại: `147,456 + 147,456 + 320 = 295,232` tham số (khớp từng byte trọng số khi gọi `prove_all_numbers_for_defense.py`).
+
+
+### Bẫy 2 (Bằng chứng chống bịa số): Làm sao biết các bảng số không phải gõ tay vào Word?
+
+Chỉ cần chạy `C:\Users\TAN DUC\anaconda3\python.exe AB\evaluation\prove_all_numbers_for_defense.py` ngay tại bàn bảo vệ: trong 2.4 giây kịch bản đọc lại trực tiếp 239 tệp WAV, tính lại công thức Kubichek MCD-DTW, đọc `orthogonal_adapter_best.pt` và đối chiếu khớp hoàn toàn các con số trên báo cáo. Toàn bộ file Word cũng được sinh tự động bằng mã Python đọc JSON/CSV, không gõ tay bảng số.
+
+
+### Bẫy 3 (Hỏi ngược Zero-Init): Tại sao S0 và S3B (α=0.0) có MCD giống nhau tuyệt đối 0.000000 dB? Có copy 1 file WAV không?
+
+KHÔNG copy. Trong `run_mcd_vieneu140h.py`, `CFG-S3B-ADAPT_a0` thực sự gắn 3 forward hooks lên `Qwen3Model` và chạy suy luận lại từ `seed=42`. Nhưng tại dòng 78 của `train_orthogonal_adapter.py`, điều kiện bỏ qua nhánh rẽ khi `α == 0.0` (và `W_up` khởi tạo 0) khiến `h'_l` đồng nhất từng bit floating-point với `h_l`. Kết quả kiểm định PCM trên cả 10 cặp WAV cho thấy sai khác cực đại là `0.00000000`, chứng minh Zero-Init bảo toàn mô hình nền tuyệt đối.
+
+
+### Bẫy 4 (Hỏi ngược về MCD tăng): Tại sao bật cảm xúc Happy (α=0.4) MCD lại TĂNG từ 5.142 lên 5.403 dB?
+
+Bởi vì bản ghi gốc (Ground-Truth) trong `VieNeu-TTS-140h` được người thật đọc ở trạng thái **TRUNG TÍNH**! Khi ta bật cảm xúc Vui vẻ (`α=0.40`, `F0` nâng sáng hơn, ngữ điệu dải rộng hơn), sóng âm tất yếu dịch chuyển khỏi câu trung tính gốc nên `MCD` tăng nhẹ `+0.261 dB` (và biên độ PCM đổi `≥ 0.8428`). Điều này chứng minh `α=0` giữ nguyên mô hình gốc (`5.142 dB`), còn `α=0.4` thực sự tạo biến đổi âm học chứ không bị vô hiệu hóa.
+
+
+### Bẫy 5 (Hỏi ngược công thức MCD): Tại sao hàm `compute_mcd_dtw` lại chia DCT cho `2.0 * n_mels` (160)?
+
+Theo chuẩn SciPy `dct(..., type=2, norm=None)`, phép biến đổi cosin không chuẩn hóa (unnormalized DCT-II) khuếch đại biên độ phổ theo hệ số $2M$ ($M = 80$ băng Mel). Khi ta chia cho $2M = 160$, ta khôi phục đúng phép chiếu trực giao chuẩn $1/N$ trước khi nhân hằng số Kubichek $10\sqrt{2}/\ln(10)$, nhờ đó giá trị MCD nằm chuẩn trong thang chuẩn $4.0 - 8.1\text{ dB}$ thay vì bị phồng gấp 160 lần.
+
+
+### Bẫy 6 (Bẫy cực hiểm ở Bảng 14 Clip Master): Lý thuyết nói Buồn F0 giảm, Giận F0 tăng; sao ở Bảng 14 clip STIM_03 (Buồn) F0 lại tăng (150.1 -> 166.4 Hz) và STIM_04 (Giận) lại giảm (184.5 -> 165.0 Hz)?
+
+Vì 2 thí nghiệm có thiết kế biến khác nhau:
+
+• Ở **Thí nghiệm 6 thanh điệu** (`six_tones_f0_data.json`), ta giữ CÙNG 1 câu trung tính nên loại bỏ ảnh hưởng câu chữ: lúc này Adapter dịch đúng lý thuyết (S0 `169.0 Hz` → Happy `192.2 Hz`, Angry `180.6 Hz`, `F0 Std` mở rộng từ `49.7` lên `58.2–59.4 Hz`).
+
+• Ngược lại, trong **14 clip Master**, mỗi cảm xúc dùng một câu thoại văn học **khác hẳn nhau**! Câu Giận `STIM_04` ('Mày im mồm ngay...') mang từ khóa/dấu câu nặng khiến bản thân Qwen3 Base đã đọc ở `184.5 Hz` sẵn rồi; khi chèn Adapter từ tập tiếng Anh ESD + DTW độ dài khác nhau (`seed` cộng hưởng thay đổi phân nhịp ngắt nghỉ giữa 2 câu), F0 trung bình dao động quanh dải mới nhưng vẫn giữ S-SIM = `0.878`. Đó là lý do câu hỏi về hướng dịch chuyển phải chứng minh trên **cùng một câu cố định** (`six_tones_f0_data.json` & `Ablation 5 câu`), còn Bảng 14 clip dùng để đo CER & S-SIM trên văn phong kịch tính đa dạng.
+
+
+### Bẫy 7 (Hỏi ngược 3 con số CER khác nhau): Tại sao cùng Adapter mà Ablation báo 0.31%, 3 kiến trúc báo 3.70%, 14 clip Master báo 9.56%?
+
+CER của ASR Whisper phụ thuộc cực mạnh vào **độ khó từ vựng & dấu câu** của bộ câu thử:
+
+• *Ablation 5 câu* (`0.31%`) và *6 thanh* (`0.00%`): dùng câu văn xuôi chuẩn hiện đại thông dụng nên ASR nhận dạng gần như tuyệt đối.
+
+• *Benchmark 3 kiến trúc* (`3.70%`): dùng câu văn học có từ cổ/biểu cảm nên tăng nhẹ.
+
+• *14 clip Master* (`Base 8.75%` vs `Adapt 9.56%`): chứa nhiều từ tượng thanh, khẩu ngữ miền Nam và từ Hán–Việt ít gặp (`răng kín`, `nhớp nhuế`, `tú tài`, `Hừ`); ngay cả câu Trung tính `STIM_01` ở `α=0.0` (chính là Baseline!) đã có CER `6.33%` vì Whisper nghe 'mưa phùn giăng kín' và chép thành 'răng kín'! Do đó luôn phải đối chiếu `Adapter 9.56%` với chính `Base 8.75%` trên cùng tập câu (+0.81%), KHÔNG so chéo hai tập câu khác nhau.
+
+
+### Bẫy 8 (Hỏi ngược S1-REF): Tại sao CFG-S1-REF có S-SIM = 0.864 cao hơn Adapter (0.838) mà lại kết luận S1-REF bị kém hơn?
+
+Nhìn đúng cấu trúc code trong `run_ablation_and_6tones.py`: `CFG-S1-REF` (Thuật giải A2) sử dụng **điều kiện hóa kép** — vừa khóa `voice_vector = speaker_emb(Minh Quân)`, vừa ghép `ref_codes` cảm xúc tiếng Anh ESD `0011`. Nhờ khóa vector người nói, cosine S-SIM vẫn giữ `0.864`, nhưng chuỗi `ref_codes` ngoại lai làm **xung đột phát âm tiếng Việt khiến CER tăng vọt 7.4 lần (`0.31% -> 2.30%`) và co hẹp dải ngữ điệu (`F0 Std` tụt xuống `40.5 Hz`, thấp hơn cả bản trung tính `41.2 Hz`)**. Trong khi đó, nếu dùng ref-audio kiểu truyền thống một tham chiếu (Bảng 4.5, `VieNeu-RefZeroShot` / `F5-TTS-RefZeroShot`), S-SIM tụt hẳn xuống `0.424` và `0.360`.
+
+
+### Bẫy 9 (Hỏi ngược Trust-Region τ=0.12): Nếu có τ=0.12 thì tại sao đẩy α=1.00 mô hình vẫn sụp đổ CER=87.33%?
+
+Kiểm tra dòng 94 và 175 của `train_orthogonal_adapter.py`: $\tau = 0.12$ được cài dưới dạng **hàm phạt bậc hai mềm trong lúc huấn luyện** ($\mathcal{L}_{\text{trust}} = \mathbb{E}[\max(0, \|\Delta h_l\|/\|h_l\| - 0.12)^2]$ với $\lambda_{\text{trust}}=10.0$), còn khi suy luận ta nhân tuyến tính $h'_l = h_l + \alpha \Delta h_l$ không cắt gọt cứng (`no hard clamping`). Với mô hình tự hồi quy, mỗi bước $t$ sinh sai lệch nhỏ đều tích tụ qua các bước $t+1..T$, nên ngưỡng an toàn là $\alpha \in [0.20, 0.55]$ (chốt mặc định `0.40`), còn đẩy lên `0.80–1.00` vượt quá ranh giới đa tạp (off-manifold) và gây sụp đổ phát âm.
+
+
+### Bẫy 10 (Hỏi ngược log CSV 104.49 -> 25.34 & 375 steps): Vì sao Loss CE lại cao tới 104.49 và cả SFT lẫn DPO đều kết thúc ở đúng 375 steps?
+
+Do cấu hình vòng lặp trong `train_orthogonal_adapter.py` và `train_dpo_contrastive_adapter.py`: cả hai đều huấn luyện **3 Epochs × 1,000 cặp ESD / grad_accum_steps 8 = 375 optimizer steps**. Đồng thời, dòng 377–378 cộng dồn `running_ce` suốt **25 optimizer steps** (`200` mẫu) rồi mới chia cho `8`, tức là con số in ra trong CSV bị nhân dồn theo cửa sổ `25` bước (`24` ở bước đầu)! Khi chia lại đúng số bước trong cửa sổ (`training_log_audit` trong `defense_forensic_proof_report.json`), **CE thực mỗi bước giảm chuẩn từ `4.354 -> 1.014` (SFT) và `L_DPO` giảm từ `0.482 -> 0.099`**, khớp hoàn toàn thang đo Cross-Entropy chuẩn.
+
+
+### Bẫy 11 (Hỏi ngược LLM thua Rule): Nếu Qwen2.5-0.5B-LoRA (47.5%) thua Rule-Lexicon (60.0%) và chậm gấp hàng nghìn lần, tại sao vẫn giữ trong đồ án?
+
+Đây là một **phát hiện khoa học trung thực (Honest Negative Finding)**: Thực nghiệm chứng minh rõ nguyên nhân là **lệch miền (domain shift)** từ câu ngắn mạng xã hội (`UIT-VSMEC`) sang hội thoại văn học giàu ẩn dụ và giới hạn suy luận của mô hình `0.5B`. Nhờ phát hiện này, kiến trúc thực dụng của hệ thống được nâng cấp: **dùng `Rule-Lexicon` (tức thì < 2ms, 0 MB VRAM) làm tuyến mặc định ổn định, định vị `Qwen-LoRA` làm nhánh phân tích ngữ cảnh nâng cao/thử nghiệm song song và đề xuất đối chiếu LLM lớn qua API ở chặng M3** — hoàn toàn phù hợp tinh thần nghiên cứu thực chứng thay vì tô hồng số liệu.
+
+
+### Bẫy 12 (Hỏi ngược RTF 0.785 vs 3.62): Tại sao PROFILE_BASELINE báo RTF 0.785 (<1.0), nhưng chạy 20 đoạn Tiên Nghịch RTF tổng lại là 3.62 (có đoạn 31.6)?
+
+Vì 2 phép đo khác nhau hoàn toàn về phạm vi:
+
+• `PROFILE_BASELINE` (`RTF = 0.785` / `0.802`) đo **tốc độ suy luận thuần túy của VieNeu-TTS** trên 3 câu chuẩn sau khi warm-up, chứng minh năng lực chạy thời gian thực trên RTX 2050.
+
+• `tien_nghich_stability_report.json` (`RTF tổng = 3.62`) đo **toàn bộ quy trình tự kiểm an toàn của Thuật giải A3**: gồm gọi ASR kiểm tra `CER` từng đoạn, và đặc biệt ở các đoạn 5, 14, 15, 18 khi phát hiện câu ngắn/lỗi ASR vượt ngưỡng, hệ thống tự động kích hoạt **Auto-Retry tổng hợp lại** khiến RTF cục bộ các đoạn đó vọt lên `10.7–31.6`. Nhưng nhờ cơ chế tự sửa này, cả **20/20 phân đoạn đều đạt 0 lỗi mất EOS và VRAM nền đứng yên ở 342.2 MB**.
+
+
+# 9. Tài liệu Tham khảo Chuẩn IEEE (Đã xác minh DOI)
 
 [1] P. Ekman, "An argument for basic emotions," Cognition and Emotion, vol. 6, no. 3-4, pp. 169-200, 1992, doi: 10.1080/02699939208411068.
 

@@ -67,6 +67,7 @@ def main():
         "ablation_s0_s1_s3b_report.json",
         "six_tones_f0_data.json",
         "unified_3arch_report.json",
+        "defense_forensic_proof_report.json",
     ]
     for jname in req_jsons:
         jp = EVAL_DIR / jname

@@ -1,0 +1,167 @@
+{
+  "verified_at": "2026-11-27 13:57:15",
+  "elapsed_s": 2.35,
+  "checkpoint_audit": {
+    "path": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\artifacts\\direction_b\\orthogonal_adapter_best.pt",
+    "target_layers": [
+      4,
+      5,
+      6
+    ],
+    "hidden_size": 768,
+    "bottleneck_r": 64,
+    "emotions_map": {
+      "angry": 0,
+      "happy": 1,
+      "neutral": 2,
+      "sad": 3,
+      "surprise": 4
+    },
+    "total_params": 295232,
+    "w_down_params": 147456,
+    "w_up_params": 147456,
+    "emotion_emb_params": 320,
+    "tensor_shapes": {
+      "emotion_emb.weight": [
+        5,
+        64
+      ],
+      "w_down.0.weight": [
+        64,
+        768
+      ],
+      "w_down.1.weight": [
+        64,
+        768
+      ],
+      "w_down.2.weight": [
+        64,
+        768
+      ],
+      "w_up.0.weight": [
+        768,
+        64
+      ],
+      "w_up.1.weight": [
+        768,
+        64
+      ],
+      "w_up.2.weight": [
+        768,
+        64
+      ]
+    }
+  },
+  "svd_speaker_bases_shapes": {
+    "0": [
+      768,
+      8
+    ],
+    "1": [
+      768,
+      8
+    ],
+    "2": [
+      768,
+      8
+    ],
+    "3": [
+      768,
+      8
+    ],
+    "4": [
+      768,
+      8
+    ],
+    "5": [
+      768,
+      8
+    ],
+    "6": [
+      768,
+      8
+    ],
+    "7": [
+      768,
+      8
+    ],
+    "8": [
+      768,
+      8
+    ],
+    "9": [
+      768,
+      8
+    ],
+    "10": [
+      768,
+      8
+    ],
+    "11": [
+      768,
+      8
+    ]
+  },
+  "mcd_wav_forensics": {
+    "n_utterances": 10,
+    "max_abs_pcm_diff_s0_vs_s3b_alpha0": 0.0,
+    "min_abs_pcm_diff_s0_vs_s3b_alpha04_happy": 0.8428,
+    "recomputed_mcd_s0_mean_db": 5.142,
+    "recomputed_mcd_s0_std_db": 1.195,
+    "recomputed_mcd_a0_mean_db": 5.142,
+    "recomputed_mcd_a04_mean_db": 5.403,
+    "recomputed_mcd_a04_std_db": 1.143
+  },
+  "wav_inventory_total": 239,
+  "wav_inventories": {
+    "mcd_vieneu140h_wavs": {
+      "folder": "E:\\KLTN\\AB\\evaluation\\mcd_vieneu140h_wavs",
+      "wav_count": 42,
+      "total_mb": 15.31
+    },
+    "ablation_wavs": {
+      "folder": "E:\\KLTN\\AB\\evaluation\\ablation_wavs",
+      "wav_count": 70,
+      "total_mb": 19.11
+    },
+    "unified_3arch_benchmark": {
+      "folder": "E:\\Báo cáo\\So_Sanh_Cong_Bang_3_Kien_Truc_TTS",
+      "wav_count": 57,
+      "total_mb": 17.44
+    },
+    "eval_14_master_clips": {
+      "folder": "E:\\KLTN\\AB\\experiments\\linear_probing_steering\\artifacts\\direction_b\\eval_14_master_clips",
+      "wav_count": 28,
+      "total_mb": 11.73
+    },
+    "m2_integrated_demo": {
+      "folder": "E:\\KLTN\\Web\\backend\\outputs\\m2_integrated_demo",
+      "wav_count": 40,
+      "total_mb": 12.88
+    },
+    "tien_nghich_stability_demo": {
+      "folder": "E:\\KLTN\\Web\\backend\\outputs\\tien_nghich_stability_demo",
+      "wav_count": 2,
+      "total_mb": 242.45
+    }
+  },
+  "training_log_audit": {
+    "sft_raw_ce_window_sum_start": 104.4897,
+    "sft_raw_ce_window_sum_end": 25.3448,
+    "sft_per_sample_ce_start": 4.3537,
+    "sft_per_sample_ce_end": 1.0138,
+    "dpo_per_sample_ce_start": 4.2153,
+    "dpo_per_sample_ce_end": 0.9574,
+    "dpo_raw_loss_window_sum_start": 11.5699,
+    "dpo_raw_loss_window_sum_end": 2.4801,
+    "dpo_per_sample_loss_start": 0.4821,
+    "dpo_per_sample_loss_end": 0.0992
+  },
+  "cer_cross_benchmark": {
+    "Ablation_5_cau_trung_tinh (S3B-ADAPT)": 0.31,
+    "6_thanh_dieu (S3B-ADAPT Happy/Sad/Angry)": 0.0,
+    "Unified_3Arch_5_cau_Minh_Quan (VieNeu-M2-Adapter)": 3.7,
+    "14_Master_Clips_kich_tinh_Base_A (alpha=0)": 8.75,
+    "14_Master_Clips_kich_tinh_Adapter_B (alpha=0.4)": 9.56
+  }
+}
