@@ -61,7 +61,7 @@ export default function Header() {
               </span>
               <span className="text-gray-300">|</span>
               <span className="text-emerald-700 font-semibold">
-                Đệm RAM: {memoryInfo.allocated_buffer_ram_gb} GB (K={memoryInfo.optimal_window_size} câu)
+                Cache: SHA-256
               </span>
             </div>
           )}
@@ -73,7 +73,7 @@ export default function Header() {
           </div>
 
           <span className="bg-black text-white px-2.5 py-1 rounded font-semibold tracking-wider text-[11px]">
-            v4.0 LOCKED
+            RTX 2050 · 4 GB VRAM
           </span>
         </div>
       </div>

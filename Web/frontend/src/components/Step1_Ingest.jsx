@@ -147,7 +147,7 @@ export default function Step1_Ingest({ onComplete }) {
               ingestMode === 'url' ? 'bg-black text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
             }`}
           >
-            1. Cào từ Link Web (URL)
+            1. Trích xuất từ liên kết (URL)
           </button>
           <button
             onClick={() => setIngestMode('file')}
@@ -186,7 +186,7 @@ export default function Step1_Ingest({ onComplete }) {
                 disabled={isScraping}
                 className="px-5 py-2 text-sm font-semibold bg-black text-white rounded hover:bg-gray-800 transition disabled:opacity-50"
               >
-                {isScraping ? 'Đang cào...' : 'Cào Nội Dung'}
+                {isScraping ? 'Đang trích xuất...' : 'Trích xuất nội dung'}
               </button>
             </div>
 
